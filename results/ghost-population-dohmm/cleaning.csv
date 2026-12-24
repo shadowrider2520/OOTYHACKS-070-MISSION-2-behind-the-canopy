@@ -1,0 +1,7 @@
+table,raw,duplicates,clean
+sites,120,0,120
+species,10,0,10
+habitat_by_wave,492,12,480
+surveys,5864,104,5760
+detector_outputs,58637,1037,57600
+reference_occupancy,2400,0,2400

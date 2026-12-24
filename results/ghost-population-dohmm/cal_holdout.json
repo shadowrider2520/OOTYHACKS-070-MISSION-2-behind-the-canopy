@@ -1,0 +1,29 @@
+{
+  "folds": 5,
+  "cal_sites": 60,
+  "pairs": 600,
+  "occupancy_auroc": 0.9692357587167898,
+  "occupancy_brier": 0.06804452811581842,
+  "occupancy_accuracy_at_0_5": 0.9070833333333334,
+  "raw_sighting_accuracy": 0.745,
+  "true_mean_change_pp": -5.166666666666667,
+  "predicted_mean_change_pp": -5.306278113825527,
+  "raw_sighting_change_pp": 0.5000000000000004,
+  "true_w0_w3_losses": 101,
+  "loss_auroc": 0.918569812893113,
+  "loss_average_precision": 0.7487360573866636,
+  "endpoint_rule_75_25": {
+    "alerts": 54,
+    "true_positives": 41,
+    "precision": 0.7592592592592593,
+    "recall": 0.40594059405940597,
+    "f1": 0.5290322580645161
+  },
+  "joint_rule_0_5": {
+    "alerts": 89,
+    "true_positives": 64,
+    "precision": 0.7191011235955056,
+    "recall": 0.6336633663366337,
+    "f1": 0.6736842105263158
+  }
+}

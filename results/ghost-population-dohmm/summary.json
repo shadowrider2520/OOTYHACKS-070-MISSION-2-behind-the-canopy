@@ -1,0 +1,18 @@
+{
+  "model": "Dynamic HMM",
+  "blind_refits": 500,
+  "blind_change_pp": -8.528624478544065,
+  "ghosts_covered": 4,
+  "blind_status": {
+    "absent_both": 172,
+    "present_both": 162,
+    "uncertain": 150,
+    "loss": 76,
+    "gain": 40
+  },
+  "ghost": 18,
+  "false_persistence": 104,
+  "joint_review": 107,
+  "visits": 20,
+  "cost": 30
+}

@@ -1,0 +1,4 @@
+policy,visits,cost,optimum,shared_with_primary
+primary,20,30,529.3817311646235,20
+loss_focus,19,30,471.487908305506,18
+uncertainty_focus,20,30,606.2528866966311,18
