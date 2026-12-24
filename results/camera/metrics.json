@@ -1,0 +1,18 @@
+{
+  "score": "knn",
+  "threshold": 0.6322699785232544,
+  "n": 3547,
+  "n_known_pred": 2070,
+  "n_unknown_pred": 1477,
+  "n_clusters": 3,
+  "auroc_knn": 0.9420888147296522,
+  "auroc_msp": 0.9311723150908395,
+  "auroc_energy": 0.8746833253634764,
+  "fpr_at_95tpr": 0.3134866937302661,
+  "known_flagged_unknown": 0.04285714285714286,
+  "closed_set_acc_on_known": 0.9458646616541353,
+  "open_set_acc": 0.7451367352692416,
+  "unknown_recall": 0.6405051871898962,
+  "cluster_ari": 0.2342667110899204,
+  "cluster_nmi": 0.4622453519302155
+}

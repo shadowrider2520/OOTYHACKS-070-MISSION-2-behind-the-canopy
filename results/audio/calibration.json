@@ -1,0 +1,8 @@
+{
+ "T_gate": 1.744946837425232,
+ "T_species": 1.1276299953460693,
+ "noise gate (top class) ECE before": 0.005174171361472727,
+ "noise gate (top class) ECE after": 0.0032766716241372706,
+ "species head (top-1 species) ECE before": 0.1429127911765818,
+ "species head (top-1 species) ECE after": 0.13797868034974273
+}

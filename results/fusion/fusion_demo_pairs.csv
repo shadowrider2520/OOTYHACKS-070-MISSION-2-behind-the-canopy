@@ -1,0 +1,841 @@
+audio_decision,image_decision,audio_item,image_item,audio_truth,image_truth,site_realm,any_model_wrong,rule,decision,species,conf,p_unknown,review,clusters,why,eco_flag,decision_before_eco,priority,rule_core
+known,known,A17190,I1769,plapri1,bos_taurus,IND,True,F5+E,ambiguous,"plapri1, aepyceros_melampus",0.014477597061253268,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: aepyceros_melampus",not native to IND: aepyceros_melampus,known,50.0,F5
+known,known,A6198,I2450,grnwar1,crax_rubra,PAL,False,F6,known,grnwar1,0.6894480166712006,,True,,"same class, different species: audio wins, crax_rubra kept for review",,known,30.0,F6
+known,known,A8476,I493,comsan,bos_taurus,PAL,True,F5+E,ambiguous,"comsan, syncerus_caffer",0.1451953911151999,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: syncerus_caffer",not native to PAL: syncerus_caffer,known,50.0,F5
+known,known,A39602,I3371,lblwar1,tayassu_pecari,PAL,False,F5+E,ambiguous,"lblwar1, tayassu_pecari",0.387753379910227,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: tayassu_pecari",not native to PAL: tayassu_pecari,known,50.0,F5
+known,known,A12784,I2651,rossta2,equus_quagga,PAL,False,F5+E,ambiguous,"rossta2, equus_quagga",0.45006786801215437,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: equus_quagga",not native to PAL: equus_quagga,known,50.0,F5
+known,known,A1930,I2178,comros,cephalophus_nigrifrons,PAL,True,F5+E,ambiguous,"comros, mazama_temama",0.32747875597102044,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: mazama_temama",not native to PAL: mazama_temama,known,50.0,F5
+known,known,A13510,I2813,bcnher,loxodonta_africana,NEO,True,F5+E,ambiguous,"brwowl1, loxodonta_africana",0.3106713948100839,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to NEO: loxodonta_africana; audio: species far from its training recordings: brwowl1",not native to NEO: loxodonta_africana; audio: species far from its training recordings: brwowl1,known,50.0,F5
+known,known,A8656,I2945,comsan,loxodonta_africana,PAL,True,F5+E,ambiguous,"grnsan, loxodonta_africana",0.43533492089391557,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: loxodonta_africana",not native to PAL: loxodonta_africana,known,50.0,F5
+known,known,A31846,I3466,brwowl1,tayassu_pecari,,True,F5,known,"litegr, tayassu_pecari",0.17922938589465331,,False,,"a bird call and a different-class animal on camera: two animals, not a conflict",,known,0.0,F5
+known,known,A26338,I3394,ashpri1,tayassu_pecari,IND,False,F5+E,ambiguous,"ashpri1, tayassu_pecari",0.42257551099094925,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A6689,I2330,litswi1,cephalophus_nigrifrons,AFR,True,F5+E,ambiguous,"litswi1, mazama_temama",0.06841648441729663,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to AFR: mazama_temama",not native to AFR: mazama_temama,known,50.0,F5
+known,known,A15580,I2600,lirplo,equus_quagga,PAL,False,F5+E,ambiguous,"lirplo, equus_quagga",0.29656339049372854,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: equus_quagga",not native to PAL: equus_quagga,known,50.0,F5
+known,known,A41725,I2114,forwag1,cephalophus_nigrifrons,IND,True,F5+E,ambiguous,"forwag1, mazama_temama",0.2318629793601537,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: mazama_temama",not native to IND: mazama_temama,known,50.0,F5
+known,known,A29815,I3066,categr,meleagris_ocellata,AFR,False,F6+E,ambiguous,meleagris_ocellata,0.3256157242105047,,True,,"same class, different species: image wins, categr kept for review; not native to AFR: meleagris_ocellata",not native to AFR: meleagris_ocellata,known,50.0,F6
+known,known,A16092,I3505,whbwag1,tayassu_pecari,IND,False,F5+E,ambiguous,"whbwag1, tayassu_pecari",0.17772802524728018,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A38411,I433,kenplo1,bos_taurus,PAL,True,F5+E,ambiguous,"kenplo1, syncerus_caffer",0.18027045570324332,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: syncerus_caffer",not native to PAL: syncerus_caffer,known,50.0,F5
+known,known,A29885,I26,categr,aepyceros_melampus,PAL,True,F5+E,ambiguous,"categr, loxodonta_africana",0.004524252111815064,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: loxodonta_africana",not native to PAL: loxodonta_africana,known,50.0,F5
+known,known,A10700,I2056,brcful1,bos_taurus,IND,True,F5+E,ambiguous,"brcful1, syncerus_caffer",0.07852210820553401,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F5
+known,known,A18331,I2695,yebbul3,equus_quagga,IND,False,F5+E,ambiguous,"yebbul3, equus_quagga",0.2627138100540274,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: equus_quagga",not native to IND: equus_quagga,known,50.0,F5
+known,known,A31844,I157,brwowl1,aepyceros_melampus,,False,F5,known,"brwowl1, aepyceros_melampus",0.5326826462998341,,False,,"a bird call and a different-class animal on camera: two animals, not a conflict",,known,0.0,F5
+known,known,A44505,I2695,putbab1,equus_quagga,IND,False,F5+E,ambiguous,"putbab1, equus_quagga",0.44302543931510036,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: equus_quagga",not native to IND: equus_quagga,known,50.0,F5
+known,known,A24375,I3338,tibfly3,tayassu_pecari,IND,True,F5+E,ambiguous,"blrwar1, tayassu_pecari",0.34783208821821987,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari; audio: species far from its training recordings: blrwar1",not native to IND: tayassu_pecari; audio: species far from its training recordings: blrwar1,known,50.0,F5
+known,known,A35942,I107,grnsan,aepyceros_melampus,IND,False,F5+E,ambiguous,"grnsan, aepyceros_melampus",0.4231955863022433,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: aepyceros_melampus",not native to IND: aepyceros_melampus,known,50.0,F5
+known,known,A7363,I3273,asbfly,syncerus_caffer,IND,False,F5+E,ambiguous,"asbfly, syncerus_caffer",0.4263617275161259,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F5
+known,known,A26940,I3404,indrol2,tayassu_pecari,IND,False,F5+E,ambiguous,"indrol2, tayassu_pecari",0.11935031529554492,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A39755,I3127,lblwar1,meleagris_ocellata,IND,False,F6,known,lblwar1,0.6915406458426028,,True,,"same class, different species: audio wins, meleagris_ocellata kept for review",,known,30.0,F6
+known,known,A34523,I2466,litspi1,crax_rubra,IND,True,F6,known,litspi1,0.9878974759873871,,True,,"same class, different species: audio wins, meleagris_ocellata kept for review",,known,30.0,F6
+known,known,A35817,I3043,grnsan,mazama_temama,PAL,False,F5+E,ambiguous,"grnsan, mazama_temama",0.40263907375564406,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: mazama_temama",not native to PAL: mazama_temama,known,50.0,F5
+known,known,A40362,I706,eaywag1,bos_taurus,PAL,True,F5+E,ambiguous,"eaywag1, syncerus_caffer",0.2978868270556017,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: syncerus_caffer; audio: species far from its training recordings: eaywag1",not native to PAL: syncerus_caffer; audio: species far from its training recordings: eaywag1,known,50.0,F5
+known,known,A37706,I2786,blnmon1,loxodonta_africana,IND,False,F5+E,ambiguous,"blnmon1, loxodonta_africana",0.27374703586314714,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F5
+known,known,A33408,I2810,moipig1,loxodonta_africana,IND,False,F5+E,ambiguous,"moipig1, loxodonta_africana",0.397959100074965,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F5
+known,known,A24248,I3488,gybpri1,tayassu_pecari,IND,True,F5+E,ambiguous,"bladro1, tayassu_pecari",0.08821483367709909,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A38921,I2102,bladro1,cephalophus_nigrifrons,IND,True,F5+E,ambiguous,"bladro1, tapirus_bairdii",0.0067779988611357,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tapirus_bairdii",not native to IND: tapirus_bairdii,known,50.0,F5
+known,known,A41625,I3278,forwag1,syncerus_caffer,PAL,False,F5+E,ambiguous,"forwag1, syncerus_caffer",0.18422351025625944,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: syncerus_caffer",not native to PAL: syncerus_caffer,known,50.0,F5
+known,known,A21001,I2559,thbwar1,dasyprocta_punctata,IND,False,F5+E,ambiguous,"thbwar1, dasyprocta_punctata",0.4000928383177584,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: dasyprocta_punctata",not native to IND: dasyprocta_punctata,known,50.0,F5
+known,known,A4726,I3428,shikra1,tayassu_pecari,AFR,True,F5+E,ambiguous,"rewbul, tayassu_pecari",0.08974625434235767,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to AFR: tayassu_pecari; audio: species far from its training recordings: rewbul",not native to AFR: tayassu_pecari; audio: species far from its training recordings: rewbul,known,50.0,F5
+known,known,A17647,I3499,insbab1,tayassu_pecari,IND,False,F5+E,ambiguous,"insbab1, tayassu_pecari",0.3377331847972219,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A24688,I156,tibfly3,aepyceros_melampus,IND,False,F5+E,ambiguous,"tibfly3, aepyceros_melampus",0.35043803644405896,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: aepyceros_melampus",not native to IND: aepyceros_melampus,known,50.0,F5
+known,known,A33982,I2152,whtkin2,cephalophus_nigrifrons,PAL,True,F5+E,ambiguous,"whtkin2, mazama_temama",0.027114811525084184,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: mazama_temama",not native to PAL: mazama_temama,known,50.0,F5
+known,known,A41969,I2283,rorpar,cephalophus_nigrifrons,AFR,True,F5+E,ambiguous,"rorpar, cricetomys_gambianus",0.1616699168475889,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; audio: species far from its training recordings: rorpar",audio: species far from its training recordings: rorpar,known,50.0,F5
+known,known,A8003,I2737,gargan,leopardus_pardalis,PAL,False,F5+E,ambiguous,"gargan, leopardus_pardalis",0.41154012412092145,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: leopardus_pardalis",not native to PAL: leopardus_pardalis,known,50.0,F5
+known,known,A26943,I3497,indrol2,tayassu_pecari,IND,False,F5+E,ambiguous,"indrol2, tayassu_pecari",0.42863432295498755,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A14675,I2450,whbwoo2,crax_rubra,IND,False,F6,known,whbwoo2,0.6894480166712006,,True,,"same class, different species: audio wins, crax_rubra kept for review",,known,30.0,F6
+known,known,A16294,I968,comgre,bos_taurus,AFR,True,F5+E,ambiguous,"bladro1, syncerus_caffer",0.06801763751745936,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; audio: species far from its training recordings: bladro1",audio: species far from its training recordings: bladro1,known,50.0,F5
+known,known,A28374,I2790,piekin1,loxodonta_africana,PAL,True,F5+E,ambiguous,"comgre, loxodonta_africana",0.2658827252749679,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: loxodonta_africana",not native to PAL: loxodonta_africana,known,50.0,F5
+known,known,A29420,I2538,hoopoe,cricetomys_gambianus,PAL,False,F5+E,ambiguous,"hoopoe, cricetomys_gambianus",0.4546544285351037,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: cricetomys_gambianus",not native to PAL: cricetomys_gambianus,known,50.0,F5
+known,known,A17661,I1720,insbab1,bos_taurus,IND,True,F5+E,ambiguous,"insbab1, equus_quagga",0.2825000801974514,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: equus_quagga",not native to IND: equus_quagga,known,50.0,F5
+known,known,A11780,I2653,junbab2,equus_quagga,IND,False,F5+E,ambiguous,"junbab2, equus_quagga",0.4540282668968261,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: equus_quagga",not native to IND: equus_quagga,known,50.0,F5
+known,known,A13611,I2744,bcnher,leopardus_pardalis,PAL,True,F5+E,ambiguous,"compea, leopardus_pardalis",0.13050045442840835,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: leopardus_pardalis",not native to PAL: leopardus_pardalis,known,50.0,F5
+known,known,A40949,I2446,sqtbul1,crax_rubra,IND,True,F6+E,ambiguous,crax_rubra,0.4858439287143669,,True,,"same class, different species: image wins, revbul kept for review; not native to IND: crax_rubra",not native to IND: crax_rubra,known,50.0,F6
+known,known,A35944,I3205,grnsan,syncerus_caffer,IND,False,F5+E,ambiguous,"grnsan, syncerus_caffer",0.41828379660979675,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F5
+known,known,A35645,I2558,grnsan,dasyprocta_punctata,PAL,False,F5+E,ambiguous,"grnsan, dasyprocta_punctata",0.44712426500462854,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: dasyprocta_punctata",not native to PAL: dasyprocta_punctata,known,50.0,F5
+known,known,A10701,I2494,brcful1,crax_rubra,IND,False,F6,known,brcful1,0.8121097174477915,,True,,"same class, different species: audio wins, crax_rubra kept for review",,known,30.0,F6
+known,known,A12579,I3437,whrmun,tayassu_pecari,IND,False,F5+E,ambiguous,"whrmun, tayassu_pecari",0.4000928383177584,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A2610,I3453,grejun2,tayassu_pecari,IND,False,F5+E,ambiguous,"grejun2, tayassu_pecari",0.15852018703758058,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A30837,I855,aspfly1,bos_taurus,IND,True,F5+E,ambiguous,"aspfly1, loxodonta_africana",0.1188871342914453,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F5
+known,known,A36041,I3043,copbar1,mazama_temama,IND,False,F5+E,ambiguous,"copbar1, mazama_temama",0.35601947692152136,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: mazama_temama",not native to IND: mazama_temama,known,50.0,F5
+known,known,A38980,I3340,bladro1,tayassu_pecari,IND,True,F5+E,ambiguous,"ashdro1, tayassu_pecari",0.1301957015775712,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F5
+known,known,A34043,I143,whtkin2,aepyceros_melampus,PAL,False,F5+E,ambiguous,"whtkin2, aepyceros_melampus",0.11280134847441567,,True,,"a bird call and a different-class animal on camera: two animals, not a conflict; not native to PAL: aepyceros_melampus; audio: species far from its training recordings: whtkin2",not native to PAL: aepyceros_melampus; audio: species far from its training recordings: whtkin2,known,50.0,F5
+known,known,A25212,I2500,greegr,crax_rubra,PAL,False,F6,known,greegr,0.5596579494846766,,True,,"same class, different species: audio wins, crax_rubra kept for review",,known,30.0,F6
+known,unfamiliar,A9728,I1416,bkwsti,bos_taurus,PAL,False,F7,known,bkwsti,0.9324617967586789,,False,I2,"image never learnt bkwsti, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A33570,I1073,woosan,bos_taurus,PAL,False,F7,known,woosan,0.9324617967586789,,False,I2,"image never learnt woosan, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A31813,I1527,brwowl1,bos_taurus,IND,True,F7,known,sbeowl1,0.9101802455174324,,False,I2,"image never learnt sbeowl1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A6750,I900,litswi1,bos_taurus,IND,False,F7,known,litswi1,0.9324617967586789,,False,I2,"image never learnt litswi1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A36119,I1603,copbar1,bos_taurus,IND,False,F7,known,copbar1,0.9324617967586789,,False,I1,"image never learnt copbar1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A38411,I1655,kenplo1,bos_taurus,PAL,False,F7,known,kenplo1,0.9324617967586789,,False,I2,"image never learnt kenplo1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A32582,I789,barswa,bos_taurus,PAL,False,F7,known,barswa,0.9324617967586789,,False,I1,"image never learnt barswa, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A32159,I1233,brwowl1,bos_taurus,IND,True,F7+E,ambiguous,purher1,0.21564089169178852,,True,I1,"image never learnt purher1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: purher1",audio: species far from its training recordings: purher1,known,50.0,F7
+known,unfamiliar,A28255,I1261,whcbar1,bos_taurus,IND,False,F7,known,whcbar1,0.8451510219818985,,False,I2,"image never learnt whcbar1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A38467,I904,kenplo1,bos_taurus,PAL,True,F7,known,bkwsti,0.43681888522342793,,True,I2,"image never learnt bkwsti, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A24202,I1324,gybpri1,bos_taurus,IND,False,F7,known,gybpri1,0.2053135290555154,,True,I1,"image never learnt gybpri1, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A31477,I1051,placuc3,bos_taurus,IND,False,F7,known,placuc3,0.7958186004411885,,True,I1,"image never learnt placuc3, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A28803,I972,rewbul,bos_taurus,IND,True,F7,known,spodov,0.2183841958983042,,True,I2,"image never learnt spodov, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A12132,I652,litgre1,bos_taurus,AFR,False,F7+E,ambiguous,litgre1,0.46623089837933945,,True,I2,"image never learnt litgre1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: litgre1",audio: species far from its training recordings: litgre1,known,50.0,F7
+known,unfamiliar,A6624,I1031,litswi1,bos_taurus,AFR,False,F7,known,litswi1,0.9324617967586789,,False,I1,"image never learnt litswi1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A24182,I1625,gybpri1,bos_taurus,IND,True,F7+E,ambiguous,blrwar1,0.19131331778697777,,True,I2,"image never learnt blrwar1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: blrwar1",audio: species far from its training recordings: blrwar1,known,50.0,F7
+known,unfamiliar,A33203,I882,mawthr1,bos_taurus,IND,False,F7,known,mawthr1,0.31362046528305915,,True,I2,"image never learnt mawthr1, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A31605,I2699,ashwoo2,equus_quagga,IND,True,F7,known,ashwoo2,0.9324617967586789,,False,I1,"image never learnt ashwoo2, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A28254,I551,whcbar1,bos_taurus,IND,False,F7,known,whcbar1,0.6607244222560806,,True,I2,"image never learnt whcbar1, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A16092,I1984,whbwag1,bos_taurus,IND,False,F7,known,whbwag1,0.35545605049456036,,True,I1,"image never learnt whbwag1, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A23813,I1643,pursun4,bos_taurus,IND,True,F7+E,ambiguous,pursun3,0.46623089837933945,,True,I2,"image never learnt pursun3, so its 'unfamiliar' is consistent; audio: species far from its training recordings: pursun3",audio: species far from its training recordings: pursun3,known,50.0,F7
+known,unfamiliar,A1478,I954,junmyn1,bos_taurus,IND,True,F7,known,commyn,0.41018628263251805,,True,I1,"image never learnt commyn, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A5630,I1513,laudov1,bos_taurus,PAL,False,F7+E,ambiguous,laudov1,0.46623089837933945,,True,I2,"image never learnt laudov1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: laudov1",audio: species far from its training recordings: laudov1,known,50.0,F7
+known,unfamiliar,A31446,I494,placuc3,bos_taurus,IND,False,F7,known,placuc3,0.17365692993374202,,True,I2,"image never learnt placuc3, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A1327,I2585,indrob1,dasyprocta_punctata,IND,True,F7,known,pursun4,0.588885954191043,,True,I0,"image never learnt pursun4, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A4761,I588,shikra1,bos_taurus,IND,True,F7,known,nutman,0.29565428157981893,,True,I1,"image never learnt nutman, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A28164,I1013,whcbar1,bos_taurus,IND,False,F7,known,whcbar1,0.9324617967586789,,False,I2,"image never learnt whcbar1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A17528,I259,insbab1,bos_taurus,IND,False,F7,known,insbab1,0.9324617967586789,,False,I2,"image never learnt insbab1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A25533,I2783,pabflo1,loxodonta_africana,IND,True,F7,known,pabflo1,0.8612254542211285,,False,I1,"image never learnt pabflo1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A41777,I1638,rorpar,bos_taurus,PAL,False,F7,known,rorpar,0.9324617967586789,,False,I2,"image never learnt rorpar, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A11110,I686,yebbab1,bos_taurus,IND,False,F7,known,yebbab1,0.9324617967586789,,False,I2,"image never learnt yebbab1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A44244,I1049,putbab1,bos_taurus,IND,False,F7,known,putbab1,0.9324617967586789,,False,I1,"image never learnt putbab1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A10843,I1477,purher1,bos_taurus,PAL,True,F7,known,graher1,0.9324617967586789,,False,I2,"image never learnt graher1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A11833,I513,junbab2,bos_taurus,IND,False,F7,known,junbab2,0.2128519398906278,,True,I2,"image never learnt junbab2, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A14674,I1987,whbwoo2,bos_taurus,IND,False,F7,known,whbwoo2,0.8942485300092571,,False,I2,"image never learnt whbwoo2, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A24194,I507,gybpri1,bos_taurus,IND,False,F7,known,gybpri1,0.5561968028683052,,True,I2,"image never learnt gybpri1, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A44904,I2155,sbeowl1,cephalophus_nigrifrons,IND,False,F7+E,ambiguous,sbeowl1,0.2202969814216966,,True,I0,"image never learnt sbeowl1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: sbeowl1",audio: species far from its training recordings: sbeowl1,known,50.0,F7
+known,unfamiliar,A11854,I1960,junbab2,bos_taurus,IND,False,F7,known,junbab2,0.5335132274629831,,True,I2,"image never learnt junbab2, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A546,I1918,rewlap1,bos_taurus,PAL,True,F7+E,ambiguous,litgre1,0.17944743208830438,,True,I2,"image never learnt litgre1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: litgre1",audio: species far from its training recordings: litgre1,known,50.0,F7
+known,unfamiliar,A5510,I1312,gyhcaf1,bos_taurus,IND,False,F7,known,gyhcaf1,0.9324617967586789,,False,I2,"image never learnt gyhcaf1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A5623,I1585,laudov1,bos_taurus,AFR,False,F7+E,ambiguous,laudov1,0.46623089837933945,,True,I1,"image never learnt laudov1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: laudov1",audio: species far from its training recordings: laudov1,known,50.0,F7
+known,unfamiliar,A30202,I883,blhori1,bos_taurus,IND,False,F7,known,blhori1,0.9324617967586789,,False,I2,"image never learnt blhori1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A49789,I1518,Branta_canadensis,bos_taurus,,True,F7,known,gloibi,0.548486096653164,,True,I1,"image never learnt gloibi, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A29083,I263,rewbul,bos_taurus,,False,F7,known,rewbul,0.7729825376857514,,True,I2,"image never learnt rewbul, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A28706,I1666,bwfshr1,bos_taurus,IND,False,F7,known,bwfshr1,0.8095548910491105,,False,I2,"image never learnt bwfshr1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A32259,I951,gloibi,bos_taurus,PAL,False,F7,known,gloibi,0.5667242737666041,,True,I1,"image never learnt gloibi, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A27242,I901,wemhar1,bos_taurus,PAL,True,F7+E,ambiguous,shikra1,0.15647417178343453,,True,I2,"image never learnt shikra1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: shikra1",audio: species far from its training recordings: shikra1,known,50.0,F7
+known,unfamiliar,A31607,I1873,ashwoo2,bos_taurus,IND,False,F7,known,ashwoo2,0.9324617967586789,,False,I1,"image never learnt ashwoo2, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A27068,I278,indrol2,bos_taurus,IND,False,F7,known,indrol2,0.2895071468277458,,True,I1,"image never learnt indrol2, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A21973,I1256,inbrob1,bos_taurus,IND,True,F7,known,grewar3,0.1867560738160594,,True,I1,"image never learnt grewar3, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A26836,I669,zitcis1,bos_taurus,PAL,False,F7,known,zitcis1,0.819946536522354,,False,I2,"image never learnt zitcis1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A28225,I1295,whcbar1,bos_taurus,IND,False,F7,known,whcbar1,0.9324617967586789,,False,I2,"image never learnt whcbar1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A25881,I389,pursun3,bos_taurus,IND,False,F7,known,pursun3,0.40207489906707655,,True,I1,"image never learnt pursun3, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A12784,I1277,rossta2,bos_taurus,PAL,False,F7,known,rossta2,0.9324617967586789,,False,I1,"image never learnt rossta2, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A49779,I1294,Sturnus_vulgaris,bos_taurus,,True,F7,known,rossta2,0.25288293161844266,,True,I2,"image never learnt rossta2, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A44967,I1471,sbeowl1,bos_taurus,IND,False,F7+E,ambiguous,sbeowl1,0.18406637766506054,,True,I2,"image never learnt sbeowl1, so its 'unfamiliar' is consistent; audio: species far from its training recordings: sbeowl1",audio: species far from its training recordings: sbeowl1,known,50.0,F7
+known,unfamiliar,A25881,I751,pursun3,bos_taurus,IND,False,F7,known,pursun3,0.40207489906707655,,True,I2,"image never learnt pursun3, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A10298,I517,cohcuc1,bos_taurus,IND,False,F7,known,cohcuc1,0.5520235274291205,,True,I2,"image never learnt cohcuc1, so its 'unfamiliar' is consistent",,known,30.0,F7
+known,unfamiliar,A20097,I710,houspa,bos_taurus,PAL,False,F7,known,houspa,0.9324617967586789,,False,I1,"image never learnt houspa, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,unfamiliar,A44435,I1305,putbab1,bos_taurus,IND,False,F7,known,putbab1,0.8451510219818985,,False,I1,"image never learnt putbab1, so its 'unfamiliar' is consistent",,known,0.0,F7
+known,missing,A13832,,purswa3,,IND,True,F1,known,ruftre2,0.41414267830838486,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A1657,,comros,,PAL,False,F1,known,comros,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A7929,,gargan,,PAL,False,F1,known,gargan,0.6052179754464372,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A26279,,ashpri1,,IND,False,F1,known,ashpri1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A5162,,comkin1,,PAL,False,F1,known,comkin1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A41869,,rorpar,,PAL,False,F1,known,rorpar,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A35873,,grnsan,,IND,False,F1+E,ambiguous,grnsan,0.21150193038759713,,True,,only audio evidence: known; audio: species far from its training recordings: grnsan,audio: species far from its training recordings: grnsan,known,50.0,F1
+known,missing,A31848,,brwowl1,,,False,F1,known,brwowl1,0.39808252724787,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A20134,,houspa,,NEA,False,F1+E,ambiguous,houspa,0.46623089837933945,,True,,only audio evidence: known; audio: species far from its training recordings: houspa,audio: species far from its training recordings: houspa,known,50.0,F1
+known,missing,A38410,,kenplo1,,PAL,False,F1,known,kenplo1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A24129,,gybpri1,,IND,False,F1,known,gybpri1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A17664,,insbab1,,IND,True,F1,known,whcbar1,0.8256132212575401,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A31532,,placuc3,,IND,False,F1,known,placuc3,0.8256132212575401,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A33052,,bkrfla1,,IND,True,F1,known,commyn,0.3700948418929511,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A36974,,bkskit1,,PAL,False,F1,known,bkskit1,0.8814774340106392,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A14953,,whbwoo2,,IND,False,F1,known,whbwoo2,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A37334,,grywag,,PAL,False,F1,known,grywag,0.5096325490918272,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A26699,,zitcis1,,PAL,False,F1,known,zitcis1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A37738,,blnmon1,,IND,False,F1,known,blnmon1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A47897,,Pandion_haliaetus,,,True,F1,known,blakit1,0.38128602707360315,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A352,,labcro1,,IND,True,F1+E,ambiguous,isbduc1,0.16243171505862775,,True,,only audio evidence: known; audio: species far from its training recordings: isbduc1,audio: species far from its training recordings: isbduc1,known,50.0,F1
+known,missing,A24686,,tibfly3,,IND,True,F1,known,pursun4,0.17009129292967926,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A24180,,gybpri1,,IND,False,F1,known,gybpri1,0.33477941031528224,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A40685,,junowl1,,IND,False,F1,known,junowl1,0.7487011250862424,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A15973,,aspswi1,,IND,False,F1,known,aspswi1,0.9101802455174324,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A35717,,grnsan,,PAL,False,F1,known,grnsan,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A17661,,insbab1,,IND,False,F1,known,insbab1,0.5650001603949028,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A44425,,putbab1,,IND,False,F1,known,putbab1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A6206,,grnwar1,,IND,True,F1,known,copbar1,0.4214507862046843,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A31685,,ashwoo2,,IND,False,F1,known,ashwoo2,0.8146071719937958,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A35948,,grnsan,,IND,False,F1,known,grnsan,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A13835,,purswa3,,IND,True,F1+E,ambiguous,categr,0.14580724941807688,,True,,only audio evidence: known; audio: species far from its training recordings: categr,audio: species far from its training recordings: categr,known,50.0,F1
+known,missing,A13023,,rossta2,,PAL,False,F1,known,rossta2,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A33967,,whtkin2,,IND,False,F1,known,whtkin2,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A28926,,rewbul,,,True,F1+E,ambiguous,insbab1,0.1300005519623957,,True,,only audio evidence: known; audio: species far from its training recordings: insbab1,audio: species far from its training recordings: insbab1,known,50.0,F1
+known,missing,A11562,,junbab2,,IND,False,F1,known,junbab2,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A23882,,gybpri1,,IND,False,F1,known,gybpri1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A37742,,blnmon1,,IND,False,F1,known,blnmon1,0.7383425867204234,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A11802,,junbab2,,IND,True,F1,known,indrol2,0.7916361651797479,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A42398,,graher1,,PAL,False,F1,known,graher1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A22911,,grefla1,,IND,False,F1,known,grefla1,0.3862375961511484,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A32184,,brwowl1,,IND,False,F1,known,brwowl1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A42191,,graher1,,PAL,False,F1,known,graher1,0.8001856766355168,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A10578,,brcful1,,IND,True,F1,known,inbrob1,0.2726971675049845,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A32061,,brwowl1,,IND,False,F1,known,brwowl1,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A11595,,junbab2,,IND,True,F1,known,indrol2,0.9101802455174324,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A37742,,blnmon1,,IND,False,F1,known,blnmon1,0.7383425867204234,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A22368,,eucdov,,PAL,False,F1,known,eucdov,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A5847,,laudov1,,PAL,False,F1+E,ambiguous,laudov1,0.46623089837933945,,True,,only audio evidence: known; audio: species far from its training recordings: laudov1,audio: species far from its training recordings: laudov1,known,50.0,F1
+known,missing,A4011,,oripip1,,IND,False,F1,known,oripip1,0.21964359599607786,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A43163,,grecou1,,IND,False,F1+E,ambiguous,grecou1,0.4550901227587162,,True,,only audio evidence: known; audio: species far from its training recordings: grecou1,audio: species far from its training recordings: grecou1,known,50.0,F1
+known,missing,A22402,,eucdov,,PAL,False,F1,known,eucdov,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A29938,,categr,,,True,F1+E,ambiguous,whbwat1,0.26354272762599046,,True,,only audio evidence: known; audio: species far from its training recordings: whbwat1,audio: species far from its training recordings: whbwat1,known,50.0,F1
+known,missing,A11853,,junbab2,,IND,False,F1,known,junbab2,0.6327594447551649,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A47118,,Sturnus_vulgaris,,,True,F1,known,orihob2,0.9324617967586789,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A4262,,brodro1,,IND,True,F1,known,bladro1,0.19490247477499767,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A14231,,asikoe2,,IND,False,F1,known,asikoe2,0.9101802455174324,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A5446,,gyhcaf1,,IND,False,F1,known,gyhcaf1,0.8942485300092571,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A21529,,revbul,,IND,True,F1,known,grnwar1,0.3509012002935642,,False,,only audio evidence: known,,known,0.0,F1
+known,missing,A5862,,laudov1,,PAL,False,F1+E,ambiguous,laudov1,0.46623089837933945,,True,,only audio evidence: known; audio: species far from its training recordings: laudov1,audio: species far from its training recordings: laudov1,known,50.0,F1
+unfamiliar,known,A50485,I1235,rfcx_16,bos_taurus,NEO,True,F7+E,ambiguous,syncerus_caffer,0.24981013170383123,,True,A68,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50620,I3044,rfcx_9,mazama_temama,NEO,False,F7,known,mazama_temama,0.8355601653812348,,False,A68,"audio never learnt mazama_temama, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A28476,I112,piekin1,aepyceros_melampus,PAL,True,F7+E,ambiguous,loxodonta_africana,0.004501791899952216,,True,A4,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent; not native to PAL: loxodonta_africana",not native to PAL: loxodonta_africana,known,50.0,F7
+unfamiliar,known,A26747,I2200,zitcis1,cephalophus_nigrifrons,AFR,True,F7+E,ambiguous,tapirus_bairdii,0.057828007698859984,,True,A33,"audio never learnt tapirus_bairdii, so its 'unfamiliar' is consistent; not native to AFR: tapirus_bairdii",not native to AFR: tapirus_bairdii,known,50.0,F7
+unfamiliar,known,A50526,I2456,rfcx_15,crax_rubra,NEO,False,F7,known,crax_rubra,0.7997235994149571,,True,A66,"audio never learnt crax_rubra, so its 'unfamiliar' is consistent",,known,30.0,F7
+unfamiliar,known,A15,I2589,grynig2,dasyprocta_punctata,IND,False,F7+E,ambiguous,dasyprocta_punctata,0.4552985093007048,,True,A14,"audio never learnt dasyprocta_punctata, so its 'unfamiliar' is consistent; not native to IND: dasyprocta_punctata",not native to IND: dasyprocta_punctata,known,50.0,F7
+unfamiliar,known,A50215,I1270,rfcx_3,bos_taurus,NEO,True,F7+E,ambiguous,syncerus_caffer,0.12150697003986537,,True,A2,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50468,I1796,rfcx_19,bos_taurus,NEO,True,F7+E,ambiguous,syncerus_caffer,0.04709639197744758,,True,A15,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50443,I2760,rfcx_15,leopardus_pardalis,NEO,False,F7,known,leopardus_pardalis,0.843637344940097,,False,A65,"audio never learnt leopardus_pardalis, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A50227,I3254,rfcx_5,syncerus_caffer,NEO,False,F7+E,ambiguous,syncerus_caffer,0.44504050094597747,,True,A64,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A46716,I2895,rooster,loxodonta_africana,,False,F7,known,loxodonta_africana,0.862460022409101,,False,A40,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A50480,I255,rfcx_8,bos_taurus,NEO,True,F7+E,ambiguous,syncerus_caffer,0.25908996229789033,,True,A69,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50155,I3514,rfcx_7,urocyon_cinereoargenteus,NEO,False,F7,known,urocyon_cinereoargenteus,0.8049953080312895,,False,A66,"audio never learnt urocyon_cinereoargenteus, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A49541,I3257,Corvus_brachyrhynchos,syncerus_caffer,,False,F7,known,syncerus_caffer,0.9126171390492769,,False,A32,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A2,I3267,grynig2,syncerus_caffer,IND,False,F7+E,ambiguous,syncerus_caffer,0.433286939554529,,True,A13,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50467,I3097,rfcx_7,meleagris_ocellata,NEO,False,F7,known,meleagris_ocellata,0.9080816387397478,,False,A62,"audio never learnt meleagris_ocellata, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A20696,I705,piebus1,bos_taurus,IND,True,F7+E,ambiguous,equus_quagga,0.005805267132434389,,True,A54,"audio never learnt equus_quagga, so its 'unfamiliar' is consistent; not native to IND: equus_quagga",not native to IND: equus_quagga,known,50.0,F7
+unfamiliar,known,A50205,I3370,rfcx_13,tayassu_pecari,NEO,False,F7,known,tayassu_pecari,0.8024760879584628,,False,A37,"audio never learnt tayassu_pecari, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A50189,I186,rfcx_0,agouti_paca,NEO,False,F7,known,agouti_paca,0.8704305900759345,,False,A72,"audio never learnt agouti_paca, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A50130,I2448,rfcx_1,crax_rubra,NEO,False,F7,known,crax_rubra,0.8699618558566032,,False,A64,"audio never learnt crax_rubra, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A22,I3160,grynig2,panthera_onca,IND,False,F7+E,ambiguous,panthera_onca,0.4397971503002468,,True,A13,"audio never learnt panthera_onca, so its 'unfamiliar' is consistent; not native to IND: panthera_onca",not native to IND: panthera_onca,known,50.0,F7
+unfamiliar,known,A50176,I145,rfcx_4,aepyceros_melampus,NEO,False,F7+E,ambiguous,aepyceros_melampus,0.38815890050764884,,True,A67,"audio never learnt aepyceros_melampus, so its 'unfamiliar' is consistent; not native to NEO: aepyceros_melampus",not native to NEO: aepyceros_melampus,known,50.0,F7
+unfamiliar,known,A13834,I1614,purswa3,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.041408509559470216,,True,A24,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A15524,I1245,isbduc1,bos_taurus,IND,True,F7+E,ambiguous,loxodonta_africana,0.47422282963574236,,True,A51,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F7
+unfamiliar,known,A27129,I643,indrol2,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.11421977274582691,,True,A55,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50136,I186,rfcx_5,agouti_paca,NEO,False,F7,known,agouti_paca,0.8704305900759345,,False,,"audio never learnt agouti_paca, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A27132,I1429,indrol2,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.020841590499342394,,True,,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A28380,I2072,piekin1,cephalophus_nigrifrons,PAL,True,F7+E,ambiguous,mazama_temama,0.41398518282811475,,True,A5,"audio never learnt mazama_temama, so its 'unfamiliar' is consistent; not native to PAL: mazama_temama",not native to PAL: mazama_temama,known,50.0,F7
+unfamiliar,known,A35737,I3395,grnsan,tayassu_pecari,PAL,True,F7+E,ambiguous,tayassu_pecari,0.40811035107296234,,True,,"audio never learnt tayassu_pecari, so its 'unfamiliar' is consistent; not native to PAL: tayassu_pecari",not native to PAL: tayassu_pecari,known,50.0,F7
+unfamiliar,known,A39869,I2180,spodov,cephalophus_nigrifrons,,True,F7,known,mazama_temama,0.41854245107972177,,True,A28,"audio never learnt mazama_temama, so its 'unfamiliar' is consistent",,known,30.0,F7
+unfamiliar,known,A50420,I2847,rfcx_21,loxodonta_africana,NEO,False,F7+E,ambiguous,loxodonta_africana,0.061787846274410106,,True,A74,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent; not native to NEO: loxodonta_africana",not native to NEO: loxodonta_africana,known,50.0,F7
+unfamiliar,known,A49614,I1270,Anas_acuta,bos_taurus,,True,F7,known,syncerus_caffer,0.24301394007973073,,True,A21,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent",,known,30.0,F7
+unfamiliar,known,A26714,I1542,zitcis1,bos_taurus,PAL,True,F7+E,ambiguous,syncerus_caffer,0.023446417585058252,,True,,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to PAL: syncerus_caffer",not native to PAL: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A26719,I2334,zitcis1,cephalophus_nigrifrons,PAL,True,F7+E,ambiguous,mazama_temama,0.012338716179639338,,True,,"audio never learnt mazama_temama, so its 'unfamiliar' is consistent; not native to PAL: mazama_temama",not native to PAL: mazama_temama,known,50.0,F7
+unfamiliar,known,A37569,I2891,blnmon1,loxodonta_africana,IND,True,F7+E,ambiguous,loxodonta_africana,0.4108494564774376,,True,A9,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F7
+unfamiliar,known,A48332,I2591,Pandion_haliaetus,dasyprocta_punctata,,False,F7,known,dasyprocta_punctata,0.9381695127069659,,False,A18,"audio never learnt dasyprocta_punctata, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A15520,I202,isbduc1,agouti_paca,IND,True,F7+E,ambiguous,agouti_paca,0.4290729976156138,,True,A51,"audio never learnt agouti_paca, so its 'unfamiliar' is consistent; not native to IND: agouti_paca",not native to IND: agouti_paca,known,50.0,F7
+unfamiliar,known,A50462,I2079,rfcx_6,cephalophus_nigrifrons,NEO,True,F7,known,mazama_temama,0.2822801774070853,,True,A3,"audio never learnt mazama_temama, so its 'unfamiliar' is consistent",,known,30.0,F7
+unfamiliar,known,A50551,I481,rfcx_1,bos_taurus,NEO,True,F7+E,ambiguous,equus_quagga,0.19067830375604058,,True,A74,"audio never learnt equus_quagga, so its 'unfamiliar' is consistent; not native to NEO: equus_quagga",not native to NEO: equus_quagga,known,50.0,F7
+unfamiliar,known,A102,I2863,houcro1,loxodonta_africana,,False,F7,known,loxodonta_africana,0.9316293582885594,,False,,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A50412,I2971,rfcx_0,madoqua_guentheri,NEO,False,F7+E,ambiguous,madoqua_guentheri,0.06716265226377194,,True,A72,"audio never learnt madoqua_guentheri, so its 'unfamiliar' is consistent; not native to NEO: madoqua_guentheri",not native to NEO: madoqua_guentheri,known,50.0,F7
+unfamiliar,known,A50263,I3082,rfcx_2,meleagris_ocellata,NEO,False,F7,known,meleagris_ocellata,0.807341678837429,,False,A2,"audio never learnt meleagris_ocellata, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A12,I1952,grynig2,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.27555632855057205,,True,A14,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A564,I2042,rewlap1,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.03053536873258588,,True,A30,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50145,I3377,rfcx_6,tayassu_pecari,NEO,False,F7,known,tayassu_pecari,0.8763878053166706,,False,A3,"audio never learnt tayassu_pecari, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A36255,I2815,copbar1,loxodonta_africana,IND,True,F7+E,ambiguous,loxodonta_africana,0.4342650383381782,,True,A49,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F7
+unfamiliar,known,A614,I64,rewlap1,aepyceros_melampus,IND,False,F7+E,ambiguous,aepyceros_melampus,0.02549767854598193,,True,A29,"audio never learnt aepyceros_melampus, so its 'unfamiliar' is consistent; not native to IND: aepyceros_melampus",not native to IND: aepyceros_melampus,known,50.0,F7
+unfamiliar,known,A28380,I3456,piekin1,tayassu_pecari,PAL,True,F7+E,ambiguous,tayassu_pecari,0.43043788966120006,,True,A5,"audio never learnt tayassu_pecari, so its 'unfamiliar' is consistent; not native to PAL: tayassu_pecari",not native to PAL: tayassu_pecari,known,50.0,F7
+unfamiliar,known,A14500,I967,spoowl1,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.03851121252008504,,True,A36,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50394,I2591,rfcx_1,dasyprocta_punctata,NEO,False,F7,known,dasyprocta_punctata,0.9381695127069659,,False,A73,"audio never learnt dasyprocta_punctata, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A1,I502,grynig2,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.050682164419030784,,True,A13,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A50151,I3137,rfcx_11,panthera_onca,NEO,False,F7,known,panthera_onca,0.8232350823656431,,False,A66,"audio never learnt panthera_onca, so its 'unfamiliar' is consistent",,known,0.0,F7
+unfamiliar,known,A50225,I2713,rfcx_14,equus_quagga,NEO,False,F7+E,ambiguous,equus_quagga,0.4489733442393776,,True,,"audio never learnt equus_quagga, so its 'unfamiliar' is consistent; not native to NEO: equus_quagga",not native to NEO: equus_quagga,known,50.0,F7
+unfamiliar,known,A50449,I3523,rfcx_8,urocyon_cinereoargenteus,NEO,False,F7,known,urocyon_cinereoargenteus,0.7353479122391284,,True,A69,"audio never learnt urocyon_cinereoargenteus, so its 'unfamiliar' is consistent",,known,30.0,F7
+unfamiliar,known,A0,I2499,grynig2,crax_rubra,IND,False,F7+E,ambiguous,crax_rubra,0.41561765023233477,,True,A13,"audio never learnt crax_rubra, so its 'unfamiliar' is consistent; not native to IND: crax_rubra",not native to IND: crax_rubra,known,50.0,F7
+unfamiliar,known,A43030,I2795,grecou1,loxodonta_africana,IND,True,F7+E,ambiguous,loxodonta_africana,0.3336997756176523,,True,,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F7
+unfamiliar,known,A79,I2912,houcro1,loxodonta_africana,PAL,False,F7+E,ambiguous,loxodonta_africana,0.45435365009770684,,True,A31,"audio never learnt loxodonta_africana, so its 'unfamiliar' is consistent; not native to PAL: loxodonta_africana",not native to PAL: loxodonta_africana,known,50.0,F7
+unfamiliar,known,A32103,I1781,brwowl1,bos_taurus,IND,True,F7+E,ambiguous,syncerus_caffer,0.17907629990070678,,True,,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F7
+unfamiliar,known,A2038,I3360,indpit1,tayassu_pecari,IND,True,F7+E,ambiguous,tayassu_pecari,0.43778794770919416,,True,A49,"audio never learnt tayassu_pecari, so its 'unfamiliar' is consistent; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F7
+unfamiliar,known,A50216,I968,rfcx_8,bos_taurus,NEO,True,F7+E,ambiguous,syncerus_caffer,0.06801763751745936,,True,A70,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F7
+unfamiliar,unfamiliar,A536,I1623,rewlap1,bos_taurus,IND,False,F9,unfamiliar,,0.9969860349839488,0.9969860349839488,True,"A29, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.8,F9
+unfamiliar,unfamiliar,A36714,I1259,eurbla2,bos_taurus,IND,True,F9,unfamiliar,,0.997784183676594,0.997784183676594,True,"A60, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A50594,I2091,rfcx_17,cephalophus_nigrifrons,NEO,False,F9,unfamiliar,,0.9990699512592884,0.9990699512592884,True,"A63, I0",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A35716,I1012,grnsan,bos_taurus,PAL,True,F9,unfamiliar,,0.9980504573875941,0.9980504573875941,True,"A7, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A523,I964,rewlap1,bos_taurus,PAL,False,F9,unfamiliar,,0.9994671210534204,0.9994671210534204,True,I1,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A0,I1954,grynig2,bos_taurus,IND,False,F9,unfamiliar,,0.9976814171386096,0.9976814171386096,True,"A13, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A48091,I2765,Clangula_hyemalis,loxodonta_africana,,True,F9,unfamiliar,,0.9920900901422239,0.9920900901422239,True,"A20, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.6,F9
+unfamiliar,unfamiliar,A50615,I1529,rfcx_23,bos_taurus,NEO,False,F9,unfamiliar,,0.9979928231974962,0.9979928231974962,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A20700,I1522,piebus1,bos_taurus,IND,True,F9,unfamiliar,,0.9964286176193542,0.9964286176193542,True,"A54, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.8,F9
+unfamiliar,unfamiliar,A49572,I1583,Sturnus_vulgaris,bos_taurus,,False,F9,unfamiliar,,0.9976087391968215,0.9976087391968215,True,"A42, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A48264,I550,Anas_acuta,bos_taurus,,False,F9,unfamiliar,,0.9840719370917801,0.9840719370917801,True,"A21, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.2,F9
+unfamiliar,unfamiliar,A50458,I339,rfcx_0,bos_taurus,NEO,False,F9,unfamiliar,,0.9994744140905102,0.9994744140905102,True,I1,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A28923,I1960,rewbul,bos_taurus,,True,F9,unfamiliar,,0.9783056454813726,0.9783056454813726,True,"A27, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.9,F9
+unfamiliar,unfamiliar,A50516,I973,rfcx_4,bos_taurus,NEO,False,F9,unfamiliar,,0.9990152747146591,0.9990152747146591,True,"A67, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A37509,I1509,blnmon1,bos_taurus,IND,True,F9,unfamiliar,,0.9897239443966211,0.9897239443966211,True,"A54, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.5,F9
+unfamiliar,unfamiliar,A7859,I919,gargan,bos_taurus,PAL,True,F9,unfamiliar,,0.9964009860109531,0.9964009860109531,True,"A20, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.8,F9
+unfamiliar,unfamiliar,A30599,I1075,marsan,bos_taurus,PAL,True,F9,unfamiliar,,0.9903398638921356,0.9903398638921356,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.5,F9
+unfamiliar,unfamiliar,A11,I1324,grynig2,bos_taurus,,False,F9,unfamiliar,,0.9934889871584905,0.9934889871584905,True,"A10, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.7,F9
+unfamiliar,unfamiliar,A42666,I1232,nutman,bos_taurus,IND,True,F9,unfamiliar,,0.9780693628150827,0.9780693628150827,True,I1,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.9,F9
+unfamiliar,unfamiliar,A18854,I1924,vefnut1,bos_taurus,,True,F9,unfamiliar,,0.9977078668792269,0.9977078668792269,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A50234,I1012,rfcx_14,bos_taurus,NEO,False,F9,unfamiliar,,0.9990384280107617,0.9990384280107617,True,"A74, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A705,I1959,insowl1,bos_taurus,IND,False,F9,unfamiliar,,0.9996209842480203,0.9996209842480203,True,"A12, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A14381,I782,asikoe2,bos_taurus,IND,True,F9,unfamiliar,,0.9783779457197168,0.9783779457197168,True,"A23, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.9,F9
+unfamiliar,unfamiliar,A50369,I900,rfcx_1,bos_taurus,NEO,False,F9,unfamiliar,,0.9900445722989945,0.9900445722989945,True,"A73, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.5,F9
+unfamiliar,unfamiliar,A48019,I1029,Corvus_brachyrhynchos,bos_taurus,,False,F9,unfamiliar,,0.9975387905658417,0.9975387905658417,True,"A32, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A36714,I1555,eurbla2,bos_taurus,IND,True,F9,unfamiliar,,0.9520657472966174,0.9520657472966174,True,"A60, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,77.6,F9
+unfamiliar,unfamiliar,A50365,I1276,rfcx_6,bos_taurus,NEO,False,F9,unfamiliar,,0.9994583617817115,0.9994583617817115,True,"A3, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A28299,I2320,piekin1,cephalophus_nigrifrons,PAL,True,F9,unfamiliar,,0.9804441909710413,0.9804441909710413,True,"A4, I0",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.0,F9
+unfamiliar,unfamiliar,A50356,I2039,rfcx_0,bos_taurus,NEO,False,F9,unfamiliar,,0.9967295906098008,0.9967295906098008,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.8,F9
+unfamiliar,unfamiliar,A50361,I1012,rfcx_15,bos_taurus,NEO,False,F9,unfamiliar,,0.9991359938634247,0.9991359938634247,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A49573,I995,Sturnus_vulgaris,bos_taurus,,False,F9,unfamiliar,,0.9747752793771387,0.9747752793771387,True,"A42, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.7,F9
+unfamiliar,unfamiliar,A50498,I901,rfcx_13,bos_taurus,NEO,False,F9,unfamiliar,,0.999265409708638,0.999265409708638,True,"A37, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A34281,I2419,tilwar1,cephalophus_nigrifrons,PAL,True,F9,unfamiliar,,0.9849124612170004,0.9849124612170004,True,"A20, I0",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.2,F9
+unfamiliar,unfamiliar,A49035,I1628,Corvus_corax,bos_taurus,,False,F9,unfamiliar,,0.9653240979020925,0.9653240979020925,True,"A39, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.3,F9
+unfamiliar,unfamiliar,A46725,I996,insects,bos_taurus,,False,F9,unfamiliar,,0.9981492049240256,0.9981492049240256,True,"A35, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A49569,I748,Sturnus_vulgaris,bos_taurus,,False,F9,unfamiliar,,0.9990444687969449,0.9990444687969449,True,"A42, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A14380,I573,asikoe2,bos_taurus,IND,True,F9,unfamiliar,,0.9978928850427096,0.9978928850427096,True,"A23, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A50534,I581,rfcx_8,bos_taurus,NEO,False,F9,unfamiliar,,0.9995181648395263,0.9995181648395263,True,I1,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A50416,I1541,rfcx_6,bos_taurus,NEO,False,F9,unfamiliar,,0.9683636178616226,0.9683636178616226,True,"A3, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.4,F9
+unfamiliar,unfamiliar,A13914,I498,spepic1,bos_taurus,IND,True,F9,unfamiliar,,0.9992773182295593,0.9992773182295593,True,"A1, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A23357,I961,grbeat1,bos_taurus,PAL,True,F9,unfamiliar,,0.9550893214305923,0.9550893214305923,True,"A55, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,77.8,F9
+unfamiliar,unfamiliar,A8421,I496,commyn,bos_taurus,,True,F9,unfamiliar,,0.9891875985289543,0.9891875985289543,True,"A22, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.5,F9
+unfamiliar,unfamiliar,A8194,I551,commyn,bos_taurus,IND,True,F9,unfamiliar,,0.9959740600280611,0.9959740600280611,True,"A56, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.8,F9
+unfamiliar,unfamiliar,A49611,I2360,Anas_acuta,cephalophus_nigrifrons,,False,F9,unfamiliar,,0.9844020075255929,0.9844020075255929,True,"A21, I0",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.2,F9
+unfamiliar,unfamiliar,A50428,I1327,rfcx_2,bos_taurus,NEO,False,F9,unfamiliar,,0.9993342902894059,0.9993342902894059,True,"A2, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A50514,I1029,rfcx_13,bos_taurus,NEO,False,F9,unfamiliar,,0.9982482087034813,0.9982482087034813,True,"A37, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A50279,I1762,rfcx_22,bos_taurus,NEO,False,F9,unfamiliar,,0.9840369318134906,0.9840369318134906,True,"A58, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.2,F9
+unfamiliar,unfamiliar,A14500,I1895,spoowl1,bos_taurus,IND,True,F9,unfamiliar,,0.9997078113110629,0.9997078113110629,True,"A36, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A539,I1507,rewlap1,bos_taurus,IND,False,F9,unfamiliar,,0.9982195742098836,0.9982195742098836,True,"A29, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A50414,I580,rfcx_14,bos_taurus,NEO,False,F9,unfamiliar,,0.9993999031139109,0.9993999031139109,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A47027,I742,Cyanocitta_cristata,bos_taurus,,False,F9,unfamiliar,,0.9802269174536168,0.9802269174536168,True,"A1, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.0,F9
+unfamiliar,unfamiliar,A26717,I1652,zitcis1,bos_taurus,PAL,True,F9,unfamiliar,,0.9992326534801984,0.9992326534801984,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A49447,I1315,Corvus_brachyrhynchos,bos_taurus,,False,F9,unfamiliar,,0.9997348279423012,0.9997348279423012,True,"A32, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,80.0,F9
+unfamiliar,unfamiliar,A50691,I1232,rfcx_16,bos_taurus,NEO,False,F9,unfamiliar,,0.9824198192937643,0.9824198192937643,True,"A68, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.1,F9
+unfamiliar,unfamiliar,A10723,I1626,brcful1,bos_taurus,IND,True,F9,unfamiliar,,0.9923222246732802,0.9923222246732802,True,"A53, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.6,F9
+unfamiliar,unfamiliar,A7776,I899,smamin1,bos_taurus,IND,True,F9,unfamiliar,,0.9734185271005187,0.9734185271005187,True,I2,both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.7,F9
+unfamiliar,unfamiliar,A349,I577,labcro1,bos_taurus,IND,False,F9,unfamiliar,,0.9980787556231918,0.9980787556231918,True,"A24, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,unfamiliar,A48332,I1685,Pandion_haliaetus,bos_taurus,,False,F9,unfamiliar,,0.9873445632945933,0.9873445632945933,True,"A18, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.4,F9
+unfamiliar,unfamiliar,A614,I1091,rewlap1,bos_taurus,IND,False,F9,unfamiliar,,0.9961505431688908,0.9961505431688908,True,"A29, I1",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.8,F9
+unfamiliar,unfamiliar,A50554,I2754,rfcx_11,leopardus_pardalis,NEO,True,F9,unfamiliar,,0.9974370395685317,0.9974370395685317,True,"A66, I0",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9,F9
+unfamiliar,missing,A21403,,revbul,,IND,True,F1,unfamiliar,,0.3413570304972359,0.3413570304972359,False,A51,only audio evidence: unfamiliar,,unfamiliar,17.1,F1
+unfamiliar,missing,A46639,,fireworks,,,True,F1,unfamiliar,,0.41667541701805905,0.41667541701805905,False,A18,only audio evidence: unfamiliar,,unfamiliar,20.8,F1
+unfamiliar,missing,A36718,,eurbla2,,IND,True,F1,unfamiliar,,0.48175084590163114,0.48175084590163114,False,A59,only audio evidence: unfamiliar,,unfamiliar,24.1,F1
+unfamiliar,missing,A40171,,eaywag1,,PAL,True,F1,unfamiliar,,0.4627158563272407,0.4627158563272407,False,A12,only audio evidence: unfamiliar,,unfamiliar,23.1,F1
+unfamiliar,missing,A705,,insowl1,,IND,False,F1,unfamiliar,,0.8384194701831073,0.8384194701831073,False,A12,only audio evidence: unfamiliar,,unfamiliar,41.9,F1
+unfamiliar,missing,A50227,,rfcx_5,,NEO,False,F1,unfamiliar,,0.7643698148664009,0.7643698148664009,False,A64,only audio evidence: unfamiliar,,unfamiliar,38.2,F1
+unfamiliar,missing,A49033,,Corvus_corax,,,False,F1,unfamiliar,,0.4623560646477238,0.4623560646477238,False,A31,only audio evidence: unfamiliar,,unfamiliar,23.1,F1
+unfamiliar,missing,A50586,,rfcx_3,,NEO,False,F1,unfamiliar,,0.6477418610744753,0.6477418610744753,False,,only audio evidence: unfamiliar,,unfamiliar,32.4,F1
+unfamiliar,missing,A50581,,rfcx_8,,NEO,False,F1,unfamiliar,,0.4707205685510064,0.4707205685510064,False,A69,only audio evidence: unfamiliar,,unfamiliar,23.5,F1
+unfamiliar,missing,A359,,labcro1,,,False,F1,unfamiliar,,0.41808319024396823,0.41808319024396823,False,A24,only audio evidence: unfamiliar,,unfamiliar,20.9,F1
+unfamiliar,missing,A1158,,sttwoo1,,IND,False,F1,unfamiliar,,0.4278556822024938,0.4278556822024938,False,A8,only audio evidence: unfamiliar,,unfamiliar,21.4,F1
+unfamiliar,missing,A50605,,rfcx_20,,NEO,False,F1,unfamiliar,,0.8992362408912076,0.8992362408912076,False,A26,only audio evidence: unfamiliar,,unfamiliar,45.0,F1
+unfamiliar,missing,A36670,,eurbla2,,IND,True,F1,unfamiliar,,0.3374271255482517,0.3374271255482517,False,,only audio evidence: unfamiliar,,unfamiliar,16.9,F1
+unfamiliar,missing,A50334,,rfcx_11,,NEO,False,F1,unfamiliar,,0.6596450734491454,0.6596450734491454,False,A62,only audio evidence: unfamiliar,,unfamiliar,33.0,F1
+unfamiliar,missing,A50497,,rfcx_23,,NEO,False,F1,unfamiliar,,0.8148753842560181,0.8148753842560181,False,A71,only audio evidence: unfamiliar,,unfamiliar,40.7,F1
+unfamiliar,missing,A50658,,rfcx_16,,NEO,False,F1,unfamiliar,,0.6309842947979316,0.6309842947979316,False,A68,only audio evidence: unfamiliar,,unfamiliar,31.5,F1
+unfamiliar,missing,A49572,,Sturnus_vulgaris,,,False,F1,unfamiliar,,0.4501090847345784,0.4501090847345784,False,A42,only audio evidence: unfamiliar,,unfamiliar,22.5,F1
+unfamiliar,missing,A50151,,rfcx_11,,NEO,False,F1,unfamiliar,,0.6101244397060511,0.6101244397060511,False,A66,only audio evidence: unfamiliar,,unfamiliar,30.5,F1
+unfamiliar,missing,A18854,,vefnut1,,,True,F1,unfamiliar,,0.5423469129591388,0.5423469129591388,False,,only audio evidence: unfamiliar,,unfamiliar,27.1,F1
+unfamiliar,missing,A5,,grynig2,,,False,F1,unfamiliar,,0.4240808661301592,0.4240808661301592,False,A10,only audio evidence: unfamiliar,,unfamiliar,21.2,F1
+unfamiliar,missing,A702,,insowl1,,IND,False,F1,unfamiliar,,0.7728348323777599,0.7728348323777599,False,A12,only audio evidence: unfamiliar,,unfamiliar,38.6,F1
+unfamiliar,missing,A26743,,zitcis1,,AFR,True,F1,unfamiliar,,0.3763367556123426,0.3763367556123426,False,A33,only audio evidence: unfamiliar,,unfamiliar,18.8,F1
+unfamiliar,missing,A50603,,rfcx_10,,NEO,False,F1,unfamiliar,,0.8349698832203467,0.8349698832203467,False,A9,only audio evidence: unfamiliar,,unfamiliar,41.7,F1
+unfamiliar,missing,A50611,,rfcx_3,,NEO,False,F1,unfamiliar,,0.550079422492469,0.550079422492469,False,,only audio evidence: unfamiliar,,unfamiliar,27.5,F1
+unfamiliar,missing,A8169,,commyn,,,True,F1,unfamiliar,,0.45596665653037294,0.45596665653037294,False,A27,only audio evidence: unfamiliar,,unfamiliar,22.8,F1
+unfamiliar,missing,A46770,,crickets,,,False,F1,unfamiliar,,0.985867538406606,0.985867538406606,False,A11,only audio evidence: unfamiliar,,unfamiliar,49.3,F1
+unfamiliar,missing,A50691,,rfcx_16,,NEO,False,F1,unfamiliar,,0.5548902928778363,0.5548902928778363,False,A68,only audio evidence: unfamiliar,,unfamiliar,27.7,F1
+unfamiliar,missing,A50405,,rfcx_20,,NEO,False,F1,unfamiliar,,0.892687644648321,0.892687644648321,False,A26,only audio evidence: unfamiliar,,unfamiliar,44.6,F1
+unfamiliar,missing,A50577,,rfcx_23,,NEO,False,F1,unfamiliar,,0.6268560459177009,0.6268560459177009,False,A61,only audio evidence: unfamiliar,,unfamiliar,31.3,F1
+unfamiliar,missing,A50380,,rfcx_1,,NEO,False,F1,unfamiliar,,0.5412291044957787,0.5412291044957787,False,A73,only audio evidence: unfamiliar,,unfamiliar,27.1,F1
+unfamiliar,missing,A26033,,pursun3,,IND,True,F1,unfamiliar,,0.39047767712580284,0.39047767712580284,False,A28,only audio evidence: unfamiliar,,unfamiliar,19.5,F1
+unfamiliar,missing,A101,,houcro1,,,False,F1,unfamiliar,,0.6503060410423872,0.6503060410423872,False,,only audio evidence: unfamiliar,,unfamiliar,32.5,F1
+unfamiliar,missing,A698,,insowl1,,IND,False,F1,unfamiliar,,0.4125382712392372,0.4125382712392372,False,A16,only audio evidence: unfamiliar,,unfamiliar,20.6,F1
+unfamiliar,missing,A50341,,rfcx_16,,NEO,False,F1,unfamiliar,,0.5790085447436043,0.5790085447436043,False,A68,only audio evidence: unfamiliar,,unfamiliar,29.0,F1
+unfamiliar,missing,A14386,,asikoe2,,IND,True,F1,unfamiliar,,0.7060077904368909,0.7060077904368909,False,A23,only audio evidence: unfamiliar,,unfamiliar,35.3,F1
+unfamiliar,missing,A50619,,rfcx_5,,NEO,False,F1,unfamiliar,,0.9217355363429385,0.9217355363429385,False,,only audio evidence: unfamiliar,,unfamiliar,46.1,F1
+unfamiliar,missing,A8194,,commyn,,IND,True,F1,unfamiliar,,0.4381597856348427,0.4381597856348427,False,A56,only audio evidence: unfamiliar,,unfamiliar,21.9,F1
+unfamiliar,missing,A37506,,blnmon1,,IND,True,F1,unfamiliar,,0.5020048160023783,0.5020048160023783,False,A54,only audio evidence: unfamiliar,,unfamiliar,25.1,F1
+unfamiliar,missing,A536,,rewlap1,,IND,False,F1,unfamiliar,,0.6603667835184908,0.6603667835184908,False,A29,only audio evidence: unfamiliar,,unfamiliar,33.0,F1
+unfamiliar,missing,A19,,grynig2,,IND,False,F1,unfamiliar,,0.8945526322631697,0.8945526322631697,False,A14,only audio evidence: unfamiliar,,unfamiliar,44.7,F1
+unfamiliar,missing,A50672,,rfcx_6,,NEO,False,F1,unfamiliar,,0.5542944435441801,0.5542944435441801,False,A3,only audio evidence: unfamiliar,,unfamiliar,27.7,F1
+unfamiliar,missing,A49540,,Corvus_brachyrhynchos,,,False,F1,unfamiliar,,0.7180417575881733,0.7180417575881733,False,A32,only audio evidence: unfamiliar,,unfamiliar,35.9,F1
+unfamiliar,missing,A14384,,asikoe2,,IND,True,F1,unfamiliar,,0.5679561235535106,0.5679561235535106,False,A23,only audio evidence: unfamiliar,,unfamiliar,28.4,F1
+unfamiliar,missing,A17739,,insbab1,,IND,True,F1,unfamiliar,,0.5111691522861065,0.5111691522861065,False,A23,only audio evidence: unfamiliar,,unfamiliar,25.6,F1
+unfamiliar,missing,A50713,,rfcx_20,,NEO,False,F1,unfamiliar,,0.6063308861003481,0.6063308861003481,False,A26,only audio evidence: unfamiliar,,unfamiliar,30.3,F1
+unfamiliar,missing,A536,,rewlap1,,IND,False,F1,unfamiliar,,0.6603667835184908,0.6603667835184908,False,A29,only audio evidence: unfamiliar,,unfamiliar,33.0,F1
+unfamiliar,missing,A1203,,sttwoo1,,IND,False,F1,unfamiliar,,0.3764499924293579,0.3764499924293579,False,A8,only audio evidence: unfamiliar,,unfamiliar,18.8,F1
+unfamiliar,missing,A50351,,rfcx_13,,NEO,False,F1,unfamiliar,,0.7471288155530824,0.7471288155530824,False,A37,only audio evidence: unfamiliar,,unfamiliar,37.4,F1
+unfamiliar,missing,A49448,,Corvus_brachyrhynchos,,,False,F1,unfamiliar,,0.8739445390353696,0.8739445390353696,False,A32,only audio evidence: unfamiliar,,unfamiliar,43.7,F1
+unfamiliar,missing,A10787,,purher1,,PAL,True,F1,unfamiliar,,0.44240006491965617,0.44240006491965617,False,A7,only audio evidence: unfamiliar,,unfamiliar,22.1,F1
+unfamiliar,missing,A23356,,grbeat1,,PAL,True,F1,unfamiliar,,0.5329931919594084,0.5329931919594084,False,,only audio evidence: unfamiliar,,unfamiliar,26.6,F1
+unfamiliar,missing,A17739,,insbab1,,IND,True,F1,unfamiliar,,0.5111691522861065,0.5111691522861065,False,A23,only audio evidence: unfamiliar,,unfamiliar,25.6,F1
+unfamiliar,missing,A25595,,lobsun2,,IND,True,F1,unfamiliar,,0.3411401315881329,0.3411401315881329,False,,only audio evidence: unfamiliar,,unfamiliar,17.1,F1
+unfamiliar,missing,A46613,,siren,,,True,F1,unfamiliar,,0.8810812721860581,0.8810812721860581,False,A35,only audio evidence: unfamiliar,,unfamiliar,44.1,F1
+unfamiliar,missing,A590,,rewlap1,,IND,False,F1,unfamiliar,,0.3485880391153398,0.3485880391153398,False,,only audio evidence: unfamiliar,,unfamiliar,17.4,F1
+unfamiliar,missing,A50467,,rfcx_7,,NEO,False,F1,unfamiliar,,0.6994573204632768,0.6994573204632768,False,A62,only audio evidence: unfamiliar,,unfamiliar,35.0,F1
+unfamiliar,missing,A50642,,rfcx_2,,NEO,False,F1,unfamiliar,,0.6973911888330565,0.6973911888330565,False,A2,only audio evidence: unfamiliar,,unfamiliar,34.9,F1
+unfamiliar,missing,A48019,,Corvus_brachyrhynchos,,,False,F1,unfamiliar,,0.8124372123800236,0.8124372123800236,False,A32,only audio evidence: unfamiliar,,unfamiliar,40.6,F1
+unfamiliar,missing,A48867,,Carduelis_flammea,,,False,F1,unfamiliar,,0.716574370764447,0.716574370764447,False,A25,only audio evidence: unfamiliar,,unfamiliar,35.8,F1
+unfamiliar,missing,A41020,,brfowl1,,IND,True,F1,unfamiliar,,0.3697924835103151,0.3697924835103151,False,A6,only audio evidence: unfamiliar,,unfamiliar,18.5,F1
+ambiguous,known,A348,I2896,labcro1,loxodonta_africana,IND,False,F3+E,ambiguous,loxodonta_africana,0.4546111039395413,,True,,"audio unsure (hint: bcnher), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A10116,I1741,cohcuc1,bos_taurus,IND,True,F3+E,ambiguous,syncerus_caffer,0.060389728886773346,,True,,"audio unsure (hint: asikoe2), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A35907,I376,grnsan,bos_taurus,IND,True,F3+E,ambiguous,loxodonta_africana,0.08394096324320635,,True,,"audio unsure (hint: grnsan), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A50455,I401,rfcx_17,bos_taurus,NEO,True,F3+E,ambiguous,syncerus_caffer,0.20794810728723767,,True,,"audio unsure (hint: revbul), camera says known; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F3
+ambiguous,known,A16002,I3498,aspswi1,tayassu_pecari,IND,False,F3+E,ambiguous,tayassu_pecari,0.41630567737441204,,True,,"audio unsure (hint: aspswi1), camera says known; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F3
+ambiguous,known,A50476,I2108,rfcx_6,cephalophus_nigrifrons,NEO,True,F3,known,mazama_temama,0.7199910243150377,,False,,"audio unsure (hint: revbul), camera says known",,known,0.0,F3
+ambiguous,known,A4727,I3475,shikra1,tayassu_pecari,AFR,False,F3+E,ambiguous,tayassu_pecari,0.446024526769673,,True,,"audio unsure (hint: shikra1), camera says known; not native to AFR: tayassu_pecari",not native to AFR: tayassu_pecari,known,50.0,F3
+ambiguous,known,A23237,I2959,grbeat1,madoqua_guentheri,IND,False,F3+E,ambiguous,madoqua_guentheri,0.10351057083601607,,True,,"audio unsure (hint: whrmun), camera says known; not native to IND: madoqua_guentheri",not native to IND: madoqua_guentheri,known,50.0,F3
+ambiguous,known,A7933,I2772,gargan,loxodonta_africana,PAL,False,F3+E,ambiguous,loxodonta_africana,0.4455845936109096,,True,,"audio unsure (hint: lirplo), camera says known; not native to PAL: loxodonta_africana",not native to PAL: loxodonta_africana,known,50.0,F3
+ambiguous,known,A30425,I2333,blhori1,cephalophus_nigrifrons,IND,True,F3+E,ambiguous,mazama_temama,0.31971433074135835,,True,,"audio unsure (hint: blhori1), camera says known; not native to IND: mazama_temama",not native to IND: mazama_temama,known,50.0,F3
+ambiguous,known,A601,I2232,rewlap1,cephalophus_nigrifrons,,True,F3,known,mazama_temama,0.04144223838108181,,False,,"audio unsure (hint: grefla1), camera says known",,known,0.0,F3
+ambiguous,known,A8455,I3437,commyn,tayassu_pecari,IND,False,F3+E,ambiguous,tayassu_pecari,0.4394379203407285,,True,,"audio unsure (hint: commyn), camera says known; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F3
+ambiguous,known,A30425,I2264,blhori1,cephalophus_nigrifrons,IND,True,F3+E,ambiguous,mazama_temama,0.20581521107712192,,True,,"audio unsure (hint: blhori1), camera says known; not native to IND: mazama_temama",not native to IND: mazama_temama,known,50.0,F3
+ambiguous,known,A42668,I3225,nutman,syncerus_caffer,IND,False,F3+E,ambiguous,syncerus_caffer,0.42046901094633815,,True,,"audio unsure (hint: whrmun), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A36778,I1654,eurbla2,bos_taurus,IND,True,F3+E,ambiguous,syncerus_caffer,0.01273148670988777,,True,,"audio unsure (hint: brodro1), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A49520,I2702,Anas_platyrhynchos,equus_quagga,,False,F3,known,equus_quagga,0.8959005623956865,,False,,"audio unsure (hint: categr), camera says known",,known,0.0,F3
+ambiguous,known,A28758,I1347,rewbul,bos_taurus,,True,F3,known,syncerus_caffer,0.23598396084263057,,False,,"audio unsure (hint: rewbul), camera says known",,known,0.0,F3
+ambiguous,known,A9347,I1857,ashdro1,bos_taurus,IND,True,F3+E,ambiguous,equus_quagga,0.278614918190487,,True,,"audio unsure (hint: whbbul2), camera says known; not native to IND: equus_quagga",not native to IND: equus_quagga,known,50.0,F3
+ambiguous,known,A50200,I28,rfcx_20,aepyceros_melampus,NEO,False,F3+E,ambiguous,aepyceros_melampus,0.2764009417259476,,True,,"audio unsure (hint: whiter2), camera says known; not native to NEO: aepyceros_melampus",not native to NEO: aepyceros_melampus,known,50.0,F3
+ambiguous,known,A8309,I3514,commyn,urocyon_cinereoargenteus,AFR,False,F3+E,ambiguous,urocyon_cinereoargenteus,0.40249765401564475,,True,,"audio unsure (hint: commyn), camera says known; not native to AFR: urocyon_cinereoargenteus",not native to AFR: urocyon_cinereoargenteus,known,50.0,F3
+ambiguous,known,A36708,I2638,eurbla2,equus_quagga,IND,False,F3+E,ambiguous,equus_quagga,0.4398523186469985,,True,,"audio unsure (hint: tibfly3), camera says known; not native to IND: equus_quagga",not native to IND: equus_quagga,known,50.0,F3
+ambiguous,known,A49788,I3479,Branta_canadensis,tayassu_pecari,,False,F3,known,tayassu_pecari,0.8272261132984692,,False,,"audio unsure (hint: gloibi), camera says known",,known,0.0,F3
+ambiguous,known,A563,I3505,rewlap1,tayassu_pecari,IND,False,F3+E,ambiguous,tayassu_pecari,0.3977464063032399,,True,,"audio unsure (hint: grefla1), camera says known; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F3
+ambiguous,known,A26178,I2815,ashpri1,loxodonta_africana,IND,False,F3+E,ambiguous,loxodonta_africana,0.4342650383381782,,True,,"audio unsure (hint: tilwar1), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A41019,I492,brfowl1,bos_taurus,IND,True,F3+E,ambiguous,syncerus_caffer,0.031133699211929194,,True,,"audio unsure (hint: brfowl1), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A35061,I2979,ruftre2,madoqua_guentheri,IND,False,F3+E,ambiguous,madoqua_guentheri,0.33443872596853874,,True,,"audio unsure (hint: ruftre2), camera says known; not native to IND: madoqua_guentheri",not native to IND: madoqua_guentheri,known,50.0,F3
+ambiguous,known,A44406,I153,putbab1,aepyceros_melampus,IND,False,F3+E,ambiguous,aepyceros_melampus,0.3419428132120567,,True,,"audio unsure (hint: putbab1), camera says known; not native to IND: aepyceros_melampus",not native to IND: aepyceros_melampus,known,50.0,F3
+ambiguous,known,A12874,I2726,rossta2,leopardus_pardalis,PAL,False,F3+E,ambiguous,leopardus_pardalis,0.4238499410963579,,True,,"audio unsure (hint: comros), camera says known; not native to PAL: leopardus_pardalis",not native to PAL: leopardus_pardalis,known,50.0,F3
+ambiguous,known,A540,I3090,rewlap1,meleagris_ocellata,IND,True,F3+E,ambiguous,crax_rubra,0.009811049133967084,,True,,"audio unsure but its guess is the same class as the photo; audio unsure (hint: grefla1), camera says known; not native to IND: crax_rubra",not native to IND: crax_rubra,known,50.0,F3
+ambiguous,known,A27494,I2652,wemhar1,equus_quagga,PAL,False,F3+E,ambiguous,equus_quagga,0.4401469940890568,,True,,"audio unsure (hint: wemhar1), camera says known; not native to PAL: equus_quagga",not native to PAL: equus_quagga,known,50.0,F3
+ambiguous,known,A40422,I3377,eaywag1,tayassu_pecari,PAL,False,F3+E,ambiguous,tayassu_pecari,0.4381939026583353,,True,,"audio unsure (hint: eaywag1), camera says known; not native to PAL: tayassu_pecari",not native to PAL: tayassu_pecari,known,50.0,F3
+ambiguous,known,A17270,I1495,plapri1,bos_taurus,IND,True,F3+E,ambiguous,syncerus_caffer,0.020242450581020414,,True,,"audio unsure (hint: plapri1), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A9471,I3193,ashdro1,puma_concolor,IND,False,F3+E,ambiguous,puma_concolor,0.4362730215329475,,True,,"audio unsure (hint: grecou1), camera says known; not native to IND: puma_concolor",not native to IND: puma_concolor,known,50.0,F3
+ambiguous,known,A28759,I144,rewbul,aepyceros_melampus,,False,F3,known,aepyceros_melampus,0.6864137910966475,,False,,"audio unsure (hint: rewbul), camera says known",,known,0.0,F3
+ambiguous,known,A305,I501,labcro1,bos_taurus,IND,True,F3+E,ambiguous,syncerus_caffer,0.03473093982234265,,True,,"audio unsure (hint: bladro1), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A6481,I2479,litswi1,crax_rubra,AFR,False,F3+E,ambiguous,crax_rubra,0.40896568494654045,,True,,"audio unsure but its guess is the same class as the photo; audio unsure (hint: piekin1), camera says known; not native to AFR: crax_rubra",not native to AFR: crax_rubra,known,50.0,F3
+ambiguous,known,A31443,I1255,placuc3,bos_taurus,IND,True,F3+E,ambiguous,syncerus_caffer,0.2704087407552826,,True,,"audio unsure (hint: gyhcaf1), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A8416,I2221,commyn,cephalophus_nigrifrons,,True,F3,known,mazama_temama,0.7341009022715141,,False,,"audio unsure (hint: commyn), camera says known",,known,0.0,F3
+ambiguous,known,A37708,I2841,blnmon1,loxodonta_africana,IND,False,F3+E,ambiguous,loxodonta_africana,0.4520109600422622,,True,,"audio unsure (hint: cregos1), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A1368,I3242,indrob1,syncerus_caffer,IND,False,F3+E,ambiguous,syncerus_caffer,0.2865532318487578,,True,,"audio unsure (hint: blhori1), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A35736,I2263,grnsan,cephalophus_nigrifrons,PAL,True,F3+E,ambiguous,mazama_temama,0.018383212643176786,,True,,"audio unsure (hint: litgre1), camera says known; not native to PAL: mazama_temama",not native to PAL: mazama_temama,known,50.0,F3
+ambiguous,known,A28925,I2860,rewbul,loxodonta_africana,,False,F3,known,loxodonta_africana,0.8592149013014673,,False,,"audio unsure (hint: asbfly), camera says known",,known,0.0,F3
+ambiguous,known,A35621,I2843,dafbab1,loxodonta_africana,IND,False,F3+E,ambiguous,loxodonta_africana,0.4315280299610755,,True,,"audio unsure (hint: copbar1), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A26744,I545,zitcis1,bos_taurus,AFR,True,F3,known,syncerus_caffer,0.06640864611964066,,False,,"audio unsure (hint: zitcis1), camera says known",,known,0.0,F3
+ambiguous,known,A35904,I3428,grnsan,tayassu_pecari,IND,False,F3+E,ambiguous,tayassu_pecari,0.42959345351050915,,True,,"audio unsure (hint: cregos1), camera says known; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F3
+ambiguous,known,A30158,I3099,blhori1,meleagris_ocellata,IND,False,F3+E,ambiguous,meleagris_ocellata,0.13010296906314484,,True,,"audio unsure but its guess is the same class as the photo; audio unsure (hint: blhori1), camera says known; not native to IND: meleagris_ocellata",not native to IND: meleagris_ocellata,known,50.0,F3
+ambiguous,known,A1321,I2355,indrob1,cephalophus_nigrifrons,IND,True,F3+E,ambiguous,mazama_temama,0.047118915748119924,,True,,"audio unsure (hint: ashdro1), camera says known; not native to IND: mazama_temama",not native to IND: mazama_temama,known,50.0,F3
+ambiguous,known,A25514,I288,pabflo1,bos_taurus,IND,True,F3+E,ambiguous,loxodonta_africana,0.22124387649267963,,True,,"audio unsure (hint: pabflo1), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A47898,I2789,Pandion_haliaetus,loxodonta_africana,,False,F3,known,loxodonta_africana,0.8877757602126768,,False,,"audio unsure (hint: eucdov), camera says known",,known,0.0,F3
+ambiguous,known,A36733,I3267,eurbla2,syncerus_caffer,IND,False,F3+E,ambiguous,syncerus_caffer,0.433286939554529,,True,,"audio unsure (hint: chbeat1), camera says known; not native to IND: syncerus_caffer",not native to IND: syncerus_caffer,known,50.0,F3
+ambiguous,known,A21407,I3379,revbul,tayassu_pecari,IND,False,F3+E,ambiguous,tayassu_pecari,0.4276656213139161,,True,,"audio unsure (hint: brnshr), camera says known; not native to IND: tayassu_pecari",not native to IND: tayassu_pecari,known,50.0,F3
+ambiguous,known,A26744,I1857,zitcis1,bos_taurus,AFR,True,F3,known,equus_quagga,0.557229836380974,,False,,"audio unsure (hint: zitcis1), camera says known",,known,0.0,F3
+ambiguous,known,A28474,I857,piekin1,bos_taurus,PAL,True,F3+E,ambiguous,syncerus_caffer,0.017760522113414796,,True,,"audio unsure (hint: grywag), camera says known; not native to PAL: syncerus_caffer",not native to PAL: syncerus_caffer,known,50.0,F3
+ambiguous,known,A8211,I2866,commyn,loxodonta_africana,,True,F3,known,aepyceros_melampus,0.5690207807836415,,False,,"audio unsure (hint: commyn), camera says known",,known,0.0,F3
+ambiguous,known,A7933,I3008,gargan,madoqua_guentheri,PAL,False,F3+E,ambiguous,madoqua_guentheri,0.40721017082871735,,True,,"audio unsure (hint: lirplo), camera says known; not native to PAL: madoqua_guentheri",not native to PAL: madoqua_guentheri,known,50.0,F3
+ambiguous,known,A24246,I2843,gybpri1,loxodonta_africana,IND,False,F3+E,ambiguous,loxodonta_africana,0.4315280299610755,,True,,"audio unsure (hint: gybpri1), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A7691,I112,smamin1,aepyceros_melampus,IND,True,F3+E,ambiguous,loxodonta_africana,0.004501791899952216,,True,,"audio unsure (hint: revbul), camera says known; not native to IND: loxodonta_africana",not native to IND: loxodonta_africana,known,50.0,F3
+ambiguous,known,A9338,I3524,ashdro1,urocyon_cinereoargenteus,IND,False,F3+E,ambiguous,urocyon_cinereoargenteus,0.3790427022860446,,True,,"audio unsure (hint: gyhcaf1), camera says known; not native to IND: urocyon_cinereoargenteus",not native to IND: urocyon_cinereoargenteus,known,50.0,F3
+ambiguous,known,A15523,I2286,isbduc1,cephalophus_nigrifrons,IND,True,F3+E,ambiguous,mazama_temama,0.3806957965995166,,True,,"audio unsure (hint: whbwag1), camera says known; not native to IND: mazama_temama",not native to IND: mazama_temama,known,50.0,F3
+ambiguous,known,A42617,I1157,nutman,bos_taurus,,True,F3,known,syncerus_caffer,0.10279685269664059,,False,,"audio unsure (hint: nutman), camera says known",,known,0.0,F3
+ambiguous,unfamiliar,A40422,I1181,eaywag1,bos_taurus,PAL,False,F3,ambiguous,,0.9374381572291339,0.9374381572291339,True,I1,"audio unsure (hint: eaywag1), camera says unfamiliar",,ambiguous,76.9,F3
+ambiguous,unfamiliar,A32021,I377,brwowl1,bos_taurus,IND,False,F3,ambiguous,,0.9801145059605176,0.9801145059605176,True,I1,"audio unsure (hint: piekin1), camera says unfamiliar",,ambiguous,79.0,F3
+ambiguous,unfamiliar,A25596,I1920,lobsun2,bos_taurus,IND,False,F3,ambiguous,,0.9936797673281402,0.9936797673281402,True,I2,"audio unsure (hint: pursun3), camera says unfamiliar",,ambiguous,79.7,F3
+ambiguous,unfamiliar,A27940,I1324,whcbar1,bos_taurus,IND,False,F3,ambiguous,,0.9528413101488155,0.9528413101488155,True,I1,"audio unsure (hint: compea), camera says unfamiliar",,ambiguous,77.6,F3
+ambiguous,unfamiliar,A28301,I2380,piekin1,cephalophus_nigrifrons,PAL,False,F3,ambiguous,,0.9639641413844249,0.9639641413844249,True,I0,"audio unsure (hint: piekin1), camera says unfamiliar",,ambiguous,78.2,F3
+ambiguous,unfamiliar,A20703,I807,piebus1,bos_taurus,IND,False,F3,ambiguous,,0.9902440948056858,0.9902440948056858,True,I1,"audio unsure (hint: brnshr), camera says unfamiliar",,ambiguous,79.5,F3
+ambiguous,unfamiliar,A15585,I2213,lirplo,cephalophus_nigrifrons,PAL,False,F3,ambiguous,,0.941174219450311,0.941174219450311,True,I0,"audio unsure (hint: bkwsti), camera says unfamiliar",,ambiguous,77.1,F3
+ambiguous,unfamiliar,A10697,I1524,brcful1,bos_taurus,IND,False,F3,ambiguous,,0.9884147852231696,0.9884147852231696,True,I2,"audio unsure (hint: rewbul), camera says unfamiliar",,ambiguous,79.4,F3
+ambiguous,unfamiliar,A9180,I95,ashdro1,aepyceros_melampus,IND,True,F3,ambiguous,,0.9867922487999502,0.9867922487999502,True,I1,"audio unsure (hint: putbab1), camera says unfamiliar",,ambiguous,79.3,F3
+ambiguous,unfamiliar,A6395,I1165,litswi1,bos_taurus,AFR,False,F3,ambiguous,,0.9941491450162893,0.9941491450162893,True,I1,"audio unsure (hint: asbfly), camera says unfamiliar",,ambiguous,79.7,F3
+ambiguous,unfamiliar,A544,I353,rewlap1,bos_taurus,PAL,False,F3,ambiguous,,0.9859488421120041,0.9859488421120041,True,I1,"audio unsure (hint: grefla1), camera says unfamiliar",,ambiguous,79.3,F3
+ambiguous,unfamiliar,A8407,I976,commyn,bos_taurus,IND,False,F3,ambiguous,,0.9639463513541812,0.9639463513541812,True,I2,"audio unsure (hint: commyn), camera says unfamiliar",,ambiguous,78.2,F3
+ambiguous,unfamiliar,A15582,I2049,lirplo,bos_taurus,PAL,False,F3,ambiguous,,0.9969963907925695,0.9969963907925695,True,I2,"audio unsure (hint: grefla1), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A34052,I1988,whtkin2,bos_taurus,IND,False,F3,ambiguous,,0.9893932492739457,0.9893932492739457,True,I2,"audio unsure (hint: whtkin2), camera says unfamiliar",,ambiguous,79.5,F3
+ambiguous,unfamiliar,A8416,I1490,commyn,bos_taurus,,False,F3,ambiguous,,0.9360679817912412,0.9360679817912412,True,I2,"audio unsure (hint: commyn), camera says unfamiliar",,ambiguous,76.8,F3
+ambiguous,unfamiliar,A8211,I506,commyn,bos_taurus,,False,F3,ambiguous,,0.9326573911292295,0.9326573911292295,True,I2,"audio unsure (hint: commyn), camera says unfamiliar",,ambiguous,76.6,F3
+ambiguous,unfamiliar,A28417,I1013,piekin1,bos_taurus,IND,False,F3,ambiguous,,0.9896464338266585,0.9896464338266585,True,I2,"audio unsure (hint: comsan), camera says unfamiliar",,ambiguous,79.5,F3
+ambiguous,unfamiliar,A14957,I1319,whbwoo2,bos_taurus,IND,False,F3,ambiguous,,0.9950363711762622,0.9950363711762622,True,I2,"audio unsure (hint: whbwoo2), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A40946,I824,sqtbul1,bos_taurus,IND,False,F3,ambiguous,,0.9952053571542351,0.9952053571542351,True,I1,"audio unsure (hint: goflea1), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A28373,I1414,piekin1,bos_taurus,PAL,False,F3,ambiguous,,0.9952976574126439,0.9952976574126439,True,I2,"audio unsure (hint: comgre), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A34052,I92,whtkin2,aepyceros_melampus,IND,True,F3,ambiguous,,0.963858535733845,0.963858535733845,True,I1,"audio unsure (hint: whtkin2), camera says unfamiliar",,ambiguous,78.2,F3
+ambiguous,unfamiliar,A108,I95,houcro1,aepyceros_melampus,AFR,True,F3,ambiguous,,0.9867922487999502,0.9867922487999502,True,I1,"audio unsure (hint: brakit1), camera says unfamiliar",,ambiguous,79.3,F3
+ambiguous,unfamiliar,A12874,I1979,rossta2,bos_taurus,PAL,False,F3,ambiguous,,0.9935003904624548,0.9935003904624548,True,I2,"audio unsure (hint: comros), camera says unfamiliar",,ambiguous,79.7,F3
+ambiguous,unfamiliar,A38149,I1603,blakit1,bos_taurus,,False,F3,ambiguous,,0.9337303942133746,0.9337303942133746,True,I1,"audio unsure (hint: dafbab1), camera says unfamiliar",,ambiguous,76.7,F3
+ambiguous,unfamiliar,A17264,I711,plapri1,bos_taurus,IND,False,F3,ambiguous,,0.9883770758123225,0.9883770758123225,True,I1,"audio unsure (hint: grbeat1), camera says unfamiliar",,ambiguous,79.4,F3
+ambiguous,unfamiliar,A15416,I1422,brasta1,bos_taurus,IND,False,F3,ambiguous,,0.9955226868387452,0.9955226868387452,True,I2,"audio unsure (hint: pursun3), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A46853,I659,sea_waves,bos_taurus,,False,F3,ambiguous,,0.990623028913593,0.990623028913593,True,I1,"audio unsure (hint: categr), camera says unfamiliar",,ambiguous,79.5,F3
+ambiguous,unfamiliar,A44409,I2419,putbab1,cephalophus_nigrifrons,IND,False,F3,ambiguous,,0.9539184061721012,0.9539184061721012,True,I0,"audio unsure (hint: whcbar1), camera says unfamiliar",,ambiguous,77.7,F3
+ambiguous,unfamiliar,A27933,I1984,whcbar1,bos_taurus,IND,False,F3,ambiguous,,0.998189507717874,0.998189507717874,True,I1,"audio unsure (hint: whcbar1), camera says unfamiliar",,ambiguous,79.9,F3
+ambiguous,unfamiliar,A44332,I504,putbab1,bos_taurus,IND,False,F3,ambiguous,,0.9768196930545019,0.9768196930545019,True,I2,"audio unsure (hint: brcful1), camera says unfamiliar",,ambiguous,78.8,F3
+ambiguous,unfamiliar,A15587,I1827,lirplo,bos_taurus,PAL,False,F3,ambiguous,,0.975444776173674,0.975444776173674,True,I1,"audio unsure (hint: bcnher), camera says unfamiliar",,ambiguous,78.8,F3
+ambiguous,unfamiliar,A47250,I1958,Sturnus_vulgaris,bos_taurus,,False,F3,ambiguous,,0.9925694535437823,0.9925694535437823,True,I2,"audio unsure (hint: ingori1), camera says unfamiliar",,ambiguous,79.6,F3
+ambiguous,unfamiliar,A6481,I1638,litswi1,bos_taurus,AFR,False,F3,ambiguous,,0.9862156535189234,0.9862156535189234,True,I2,"audio unsure (hint: piekin1), camera says unfamiliar",,ambiguous,79.3,F3
+ambiguous,unfamiliar,A24436,I997,tibfly3,bos_taurus,IND,False,F3,ambiguous,,0.9953454906856889,0.9953454906856889,True,I2,"audio unsure (hint: asbfly), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A16146,I1516,whbwag1,bos_taurus,IND,False,F3,ambiguous,,0.9971347802941236,0.9971347802941236,True,I2,"audio unsure (hint: whbwag1), camera says unfamiliar",,ambiguous,79.9,F3
+ambiguous,unfamiliar,A6611,I665,litswi1,bos_taurus,AFR,False,F3,ambiguous,,0.9704655382390517,0.9704655382390517,True,I2,"audio unsure (hint: houspa), camera says unfamiliar",,ambiguous,78.5,F3
+ambiguous,unfamiliar,A562,I1585,rewlap1,bos_taurus,IND,False,F3,ambiguous,,0.999071567856874,0.999071567856874,True,I1,"audio unsure (hint: grefla1), camera says unfamiliar",,ambiguous,80.0,F3
+ambiguous,unfamiliar,A6199,I2310,grnwar1,cephalophus_nigrifrons,IND,False,F3,ambiguous,,0.9989365075803233,0.9989365075803233,True,I0,"audio unsure (hint: rorpar), camera says unfamiliar",,ambiguous,79.9,F3
+ambiguous,unfamiliar,A10431,I1550,brcful1,bos_taurus,IND,False,F3,ambiguous,,0.9977595034812052,0.9977595034812052,True,I2,"audio unsure (hint: brodro1), camera says unfamiliar",,ambiguous,79.9,F3
+ambiguous,unfamiliar,A17269,I880,plapri1,bos_taurus,IND,False,F3,ambiguous,,0.984429422324891,0.984429422324891,True,I2,"audio unsure (hint: plapri1), camera says unfamiliar",,ambiguous,79.2,F3
+ambiguous,unfamiliar,A34388,I1744,litspi1,bos_taurus,IND,False,F3,ambiguous,,0.9663850698610097,0.9663850698610097,True,I2,"audio unsure (hint: barswa), camera says unfamiliar",,ambiguous,78.3,F3
+ambiguous,unfamiliar,A32483,I1568,chbeat1,bos_taurus,IND,False,F3,ambiguous,,0.952207870710461,0.952207870710461,True,I2,"audio unsure (hint: kenplo1), camera says unfamiliar",,ambiguous,77.6,F3
+ambiguous,unfamiliar,A26178,I1560,ashpri1,bos_taurus,IND,False,F3,ambiguous,,0.996087605127434,0.996087605127434,True,I2,"audio unsure (hint: tilwar1), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A8458,I1662,commyn,bos_taurus,IND,False,F3,ambiguous,,0.9862157629081976,0.9862157629081976,True,I2,"audio unsure (hint: commyn), camera says unfamiliar",,ambiguous,79.3,F3
+ambiguous,unfamiliar,A13492,I1541,bcnher,bos_taurus,PAL,False,F3,ambiguous,,0.9215421430560568,0.9215421430560568,True,I1,"audio unsure (hint: comgre), camera says unfamiliar",,ambiguous,76.1,F3
+ambiguous,unfamiliar,A21407,I1319,revbul,bos_taurus,IND,False,F3,ambiguous,,0.9950363711762622,0.9950363711762622,True,I2,"audio unsure (hint: brnshr), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A332,I1315,labcro1,bos_taurus,IND,False,F3,ambiguous,,0.9965709010787029,0.9965709010787029,True,I2,"audio unsure (hint: bcnher), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A27939,I1645,whcbar1,bos_taurus,IND,False,F3,ambiguous,,0.9971239625649458,0.9971239625649458,True,I2,"audio unsure (hint: whcbar1), camera says unfamiliar",,ambiguous,79.9,F3
+ambiguous,unfamiliar,A42369,I914,graher1,bos_taurus,PAL,False,F3,ambiguous,,0.9937777670614668,0.9937777670614668,True,I2,"audio unsure (hint: litgre1), camera says unfamiliar",,ambiguous,79.7,F3
+ambiguous,unfamiliar,A33440,I358,moipig1,bos_taurus,IND,False,F3,ambiguous,,0.998834105654773,0.998834105654773,True,I1,"audio unsure (hint: grehor1), camera says unfamiliar",,ambiguous,79.9,F3
+ambiguous,unfamiliar,A36733,I1158,eurbla2,bos_taurus,IND,False,F3,ambiguous,,0.9641652887407848,0.9641652887407848,True,I1,"audio unsure (hint: chbeat1), camera says unfamiliar",,ambiguous,78.2,F3
+ambiguous,unfamiliar,A25598,I259,lobsun2,bos_taurus,IND,False,F3,ambiguous,,0.9964584226335766,0.9964584226335766,True,I2,"audio unsure (hint: pursun3), camera says unfamiliar",,ambiguous,79.8,F3
+ambiguous,unfamiliar,A42744,I651,nutman,bos_taurus,,False,F3,ambiguous,,0.9911575359414119,0.9911575359414119,True,I2,"audio unsure (hint: nutman), camera says unfamiliar",,ambiguous,79.6,F3
+ambiguous,unfamiliar,A1357,I903,indrob1,bos_taurus,IND,False,F3,ambiguous,,0.9592130522206231,0.9592130522206231,True,I2,"audio unsure (hint: pursun3), camera says unfamiliar",,ambiguous,78.0,F3
+ambiguous,unfamiliar,A32020,I508,brwowl1,bos_taurus,IND,False,F3,ambiguous,,0.969433495103123,0.969433495103123,True,I2,"audio unsure (hint: piekin1), camera says unfamiliar",,ambiguous,78.5,F3
+ambiguous,unfamiliar,A34391,I1273,litspi1,bos_taurus,IND,False,F3,ambiguous,,0.9732575973503588,0.9732575973503588,True,I1,"audio unsure (hint: bladro1), camera says unfamiliar",,ambiguous,78.7,F3
+ambiguous,unfamiliar,A32474,I1666,chbeat1,bos_taurus,IND,False,F3,ambiguous,,0.9942368546839421,0.9942368546839421,True,I2,"audio unsure (hint: litspi1), camera says unfamiliar",,ambiguous,79.7,F3
+ambiguous,unfamiliar,A32108,I1048,brwowl1,bos_taurus,IND,False,F3,ambiguous,,0.9938895651248949,0.9938895651248949,True,I1,"audio unsure (hint: brwowl1), camera says unfamiliar",,ambiguous,79.7,F3
+ambiguous,unfamiliar,A35904,I1543,grnsan,bos_taurus,IND,False,F3,ambiguous,,0.9895900272958169,0.9895900272958169,True,I2,"audio unsure (hint: cregos1), camera says unfamiliar",,ambiguous,79.5,F3
+ambiguous,unfamiliar,A316,I1737,labcro1,bos_taurus,IND,False,F3,ambiguous,,0.991339500345859,0.991339500345859,True,I1,"audio unsure (hint: grecou1), camera says unfamiliar",,ambiguous,79.6,F3
+ambiguous,missing,A21407,,revbul,,IND,False,F1,ambiguous,,0.09490281309343192,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A47896,,Pandion_haliaetus,,,False,F1,ambiguous,,0.3268100193300201,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A24122,,gybpri1,,IND,False,F1,ambiguous,,0.15693493380200435,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A38149,,blakit1,,,False,F1,ambiguous,,0.1328487041406582,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A36671,,eurbla2,,IND,False,F1,ambiguous,,0.4424254760215091,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A28927,,rewbul,,,False,F1,ambiguous,,0.1542386731732253,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A1373,,indrob1,,IND,False,F1,ambiguous,,0.3620290133822835,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A696,,insowl1,,IND,False,F1,ambiguous,,0.12906790871984572,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A10691,,brcful1,,IND,False,F1,ambiguous,,0.23567048636728682,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A28373,,piekin1,,PAL,False,F1,ambiguous,,0.4422205573316961,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A11485,,ingori1,,PAL,False,F1,ambiguous,,0.29935738528752015,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A23689,,pursun4,,IND,False,F1,ambiguous,,0.3736678420748154,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A1733,,comros,,PAL,False,F1,ambiguous,,0.06088214412924873,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A27940,,whcbar1,,IND,False,F1,ambiguous,,0.0973018933244517,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A42194,,graher1,,PAL,False,F1,ambiguous,,0.1303147205548257,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A10697,,brcful1,,IND,False,F1,ambiguous,,0.05919344599160449,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A28295,,piekin1,,PAL,False,F1,ambiguous,,0.14501369609814427,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A21409,,revbul,,IND,False,F1,ambiguous,,0.09409190295475225,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A34389,,litspi1,,IND,False,F1,ambiguous,,0.23045736111652795,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A13492,,bcnher,,PAL,False,F1,ambiguous,,0.1886617330108847,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A15587,,lirplo,,PAL,False,F1,ambiguous,,0.05176769675598902,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A36816,,eurbla2,,IND,False,F1,ambiguous,,0.7542744858355734,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A28260,,piekin1,,PAL,False,F1,ambiguous,,0.4432487465019648,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A17740,,insbab1,,IND,False,F1,ambiguous,,0.6028572084717561,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A24877,,lewduc1,,IND,False,F1,ambiguous,,0.11865485524844269,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A62,,houcro1,,IND,False,F1,ambiguous,,0.15431275595982327,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A28417,,piekin1,,IND,False,F1,ambiguous,,0.22428389344125368,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A316,,labcro1,,IND,False,F1,ambiguous,,0.0851548556033054,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A8290,,commyn,,NEO,False,F1,ambiguous,,0.1576540385500686,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A28293,,piekin1,,PAL,False,F1,ambiguous,,0.5103568069377182,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A10784,,purher1,,PAL,False,F1,ambiguous,,0.5209826273773962,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A75,,houcro1,,PAL,False,F1,ambiguous,,0.06333909728986391,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A15587,,lirplo,,PAL,False,F1,ambiguous,,0.05176769675598902,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A6474,,litswi1,,AFR,False,F1,ambiguous,,0.4496143006848305,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A30519,,marsan,,PAL,False,F1,ambiguous,,0.7729825376857514,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A37270,,grywag,,PAL,False,F1,ambiguous,,0.12147617150505115,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A41801,,rorpar,,NEO,False,F1,ambiguous,,0.7008681106200894,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A25877,,pursun3,,IND,False,F1,ambiguous,,0.2759481877487039,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A30914,,aspfly1,,IND,False,F1,ambiguous,,0.6510461617115562,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A34393,,litspi1,,IND,False,F1,ambiguous,,0.2906671542321967,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A24122,,gybpri1,,IND,False,F1,ambiguous,,0.15693493380200435,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A543,,rewlap1,,PAL,False,F1,ambiguous,,0.15822494411687907,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A37272,,grywag,,PAL,False,F1,ambiguous,,0.1541892882834741,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A28758,,rewbul,,,False,F1,ambiguous,,0.8706698417878311,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A10690,,brcful1,,IND,False,F1,ambiguous,,0.0982365905462972,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A32562,,chbeat1,,IND,False,F1,ambiguous,,0.39794245995769184,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A8309,,commyn,,AFR,False,F1,ambiguous,,0.7487011250862424,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A9471,,ashdro1,,IND,False,F1,ambiguous,,0.17970319362016687,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A13507,,bcnher,,NEO,False,F1,ambiguous,,0.20810189162753617,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A112,,houcro1,,AFR,False,F1,ambiguous,,0.1515264157120875,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A1325,,indrob1,,IND,False,F1,ambiguous,,0.12495205648039762,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A1354,,indrob1,,IND,False,F1,ambiguous,,0.11793178244838552,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A42616,,nutman,,,False,F1,ambiguous,,0.4507095403066112,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A34394,,litspi1,,IND,False,F1,ambiguous,,0.12464909639583743,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A35715,,grnsan,,PAL,False,F1,ambiguous,,0.6632720290145534,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A35057,,ruftre2,,IND,False,F1,ambiguous,,0.5975210604512016,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A579,,rewlap1,,IND,False,F1,ambiguous,,0.09312310158734097,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A50455,,rfcx_17,,NEO,False,F1,ambiguous,,0.10917030872029249,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A33412,,moipig1,,IND,False,F1,ambiguous,,0.14366341760392468,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+ambiguous,missing,A9015,,brnshr,,IND,False,F1,ambiguous,,0.8942485300092571,,True,,only audio evidence: ambiguous,,ambiguous,30.0,F1
+noise,known,A46659,I2644,helicopter,equus_quagga,,False,F2,known,equus_quagga,0.8771445047247439,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46828,I2882,crackling_fire,loxodonta_africana,,False,F2,known,loxodonta_africana,0.263646825925927,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46850,I1852,clock_tick,bos_taurus,,True,F2,known,syncerus_caffer,0.2022612234752603,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46937,I3428,snoring,tayassu_pecari,,False,F2,known,tayassu_pecari,0.8591869070210183,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46772,I2944,church_bells,loxodonta_africana,,False,F2,known,loxodonta_africana,0.79631853460023,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46834,I2909,snoring,loxodonta_africana,,False,F2,known,loxodonta_africana,0.9126709385711079,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A50290,I1493,rfcx_3,bos_taurus,NEO,True,F2+E,ambiguous,syncerus_caffer,0.026669651827445833,,True,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known; not native to NEO: syncerus_caffer",not native to NEO: syncerus_caffer,known,50.0,F2
+noise,known,A46842,I2597,brushing_teeth,equus_quagga,,False,F2,known,equus_quagga,0.8914747178918396,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46850,I1740,clock_tick,bos_taurus,,True,F2,known,syncerus_caffer,0.22188875018771764,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46700,I2589,crackling_fire,dasyprocta_punctata,,False,F2,known,dasyprocta_punctata,0.9105970186014096,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46615,I1255,wind,bos_taurus,,True,F2,known,syncerus_caffer,0.5408174815105652,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A47002,I3246,footsteps,syncerus_caffer,,False,F2,known,syncerus_caffer,0.8702184798666773,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46994,I102,footsteps,aepyceros_melampus,,False,F2,known,aepyceros_melampus,0.526795730365209,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46976,I2855,glass_breaking,loxodonta_africana,,False,F2,known,loxodonta_africana,0.80328904296498,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46696,I2888,rain,loxodonta_africana,,False,F2,known,loxodonta_africana,0.6924286396355501,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46873,I2307,mouse_click,cephalophus_nigrifrons,,True,F2,known,mazama_temama,0.5769436903088072,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46691,I3361,door_wood_creaks,tayassu_pecari,,False,F2,known,tayassu_pecari,0.8548579095802806,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46691,I2985,door_wood_creaks,madoqua_guentheri,,False,F2,known,madoqua_guentheri,0.8628909200666272,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46985,I3327,glass_breaking,tapirus_bairdii,,False,F2,known,tapirus_bairdii,0.8850121769765639,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A50427,I3403,rfcx_5,tayassu_pecari,NEO,True,F2,known,tayassu_pecari,0.8098424345561923,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46970,I400,clapping,bos_taurus,,True,F2,known,syncerus_caffer,0.25619608596397864,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46799,I1496,coughing,bos_taurus,,True,F2,known,syncerus_caffer,0.020884702436327344,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46615,I5,wind,aepyceros_melampus,,False,F2,known,aepyceros_melampus,0.8514707046913292,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46870,I3073,keyboard_typing,meleagris_ocellata,,False,F2,known,meleagris_ocellata,0.8988969513809902,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46756,I2152,church_bells,cephalophus_nigrifrons,,True,F2,known,mazama_temama,0.05422962305016837,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46667,I2644,car_horn,equus_quagga,,False,F2,known,equus_quagga,0.8771445047247439,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46784,I2554,drinking_sipping,cricetomys_gambianus,,False,F2,known,cricetomys_gambianus,0.9063460273419962,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46856,I2138,brushing_teeth,cephalophus_nigrifrons,,True,F2,known,mazama_temama,0.8451777081836621,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46835,I2393,chainsaw,cephalophus_nigrifrons,,True,F2,known,mazama_temama,0.46060080748276494,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46648,I3196,chainsaw,puma_concolor,,False,F2,known,puma_concolor,0.9282239313062103,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46795,I3162,engine,puma_concolor,,True,F2,known,urocyon_cinereoargenteus,0.05197956914331606,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46959,I26,can_opening,aepyceros_melampus,,True,F2,known,loxodonta_africana,0.009048504223630127,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A8136,I200,commyn,agouti_paca,,True,F2,known,agouti_paca,0.8897811238609918,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46775,I3457,pouring_water,tayassu_pecari,,False,F2,known,tayassu_pecari,0.8954600680394845,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46804,I3034,clock_tick,mazama_temama,,False,F2,known,mazama_temama,0.875451778023609,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46641,I3203,fireworks,syncerus_caffer,,False,F2,known,syncerus_caffer,0.894286969024806,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46676,I2581,rain,dasyprocta_punctata,,False,F2,known,dasyprocta_punctata,0.2378687521981489,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46801,I2141,brushing_teeth,cephalophus_nigrifrons,,True,F2,known,tapirus_bairdii,0.051757163994829804,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46836,I149,chainsaw,aepyceros_melampus,,False,F2,known,aepyceros_melampus,0.7462890587602267,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46771,I3196,coughing,puma_concolor,,False,F2,known,puma_concolor,0.9282239313062103,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46798,I3266,clock_alarm,syncerus_caffer,,False,F2,known,syncerus_caffer,0.8145077534697489,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46678,I853,vacuum_cleaner,bos_taurus,,True,F2,known,syncerus_caffer,0.08189374817954763,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46817,I2723,pouring_water,leopardus_pardalis,,False,F2,known,leopardus_pardalis,0.7230503186450523,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46947,I489,door_wood_knock,bos_taurus,,True,F2,known,syncerus_caffer,0.6064829416017933,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46965,I1614,hand_saw,bos_taurus,,True,F2,known,syncerus_caffer,0.08281701911894043,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46985,I1400,glass_breaking,bos_taurus,,True,F2,known,syncerus_caffer,0.2905246314098817,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46771,I2180,coughing,cephalophus_nigrifrons,,True,F2,known,mazama_temama,0.41854245107972177,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46615,I724,wind,bos_taurus,,True,F2,known,syncerus_caffer,0.3518820241730479,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A50314,I2985,rfcx_1,madoqua_guentheri,NEO,True,F2+E,ambiguous,madoqua_guentheri,0.4314454600333136,,True,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known; not native to NEO: madoqua_guentheri",not native to NEO: madoqua_guentheri,known,50.0,F2
+noise,known,A46745,I2763,train,loxodonta_africana,,False,F2,known,loxodonta_africana,0.9383320990961124,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46745,I2731,train,leopardus_pardalis,,False,F2,known,leopardus_pardalis,0.815172714654606,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A32105,I3149,brwowl1,panthera_onca,IND,True,F2+E,ambiguous,panthera_onca,0.4218450044127567,,True,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known; not native to IND: panthera_onca",not native to IND: panthera_onca,known,50.0,F2
+noise,known,A46872,I2985,clock_alarm,madoqua_guentheri,,False,F2,known,madoqua_guentheri,0.8628909200666272,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A50314,I219,rfcx_1,agouti_paca,NEO,True,F2,known,agouti_paca,0.8706755410505154,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46615,I3180,wind,puma_concolor,,False,F2,known,puma_concolor,0.9062657360169696,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A50687,I3458,rfcx_22,tayassu_pecari,NEO,True,F2,known,tayassu_pecari,0.8692750349955556,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A50523,I145,rfcx_19,aepyceros_melampus,NEO,True,F2+E,ambiguous,aepyceros_melampus,0.38815890050764884,,True,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known; not native to NEO: aepyceros_melampus",not native to NEO: aepyceros_melampus,known,50.0,F2
+noise,known,A46835,I2431,chainsaw,cephalophus_nigrifrons,,True,F2,known,mazama_temama,0.0827827389292307,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46821,I3489,keyboard_typing,tayassu_pecari,,False,F2,known,tayassu_pecari,0.8635679331897984,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,known,A46665,I1272,wind,bos_taurus,,True,F2,known,syncerus_caffer,0.20475878628455577,,False,,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",,known,0.0,F2
+noise,unfamiliar,A46959,I572,can_opening,bos_taurus,,False,F2,unfamiliar,,0.9554562062085689,0.9554562062085689,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,47.8,F2
+noise,unfamiliar,A46771,I1515,coughing,bos_taurus,,False,F2,unfamiliar,,0.9955196783743895,0.9955196783743895,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.8,F2
+noise,unfamiliar,A46631,I2347,thunderstorm,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9929406765496042,0.9929406765496042,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.6,F2
+noise,unfamiliar,A46817,I904,pouring_water,bos_taurus,,False,F2,unfamiliar,,0.9938750594479068,0.9938750594479068,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.7,F2
+noise,unfamiliar,A42193,I1004,graher1,bos_taurus,PAL,True,F2,unfamiliar,,0.995126766146927,0.995126766146927,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.8,F2
+noise,unfamiliar,A46804,I885,clock_tick,bos_taurus,,False,F2,unfamiliar,,0.9511251262397746,0.9511251262397746,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,47.6,F2
+noise,unfamiliar,A46899,I801,clock_tick,bos_taurus,,False,F2,unfamiliar,,0.9576133209239565,0.9576133209239565,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,47.9,F2
+noise,unfamiliar,A46722,I1399,train,bos_taurus,,False,F2,unfamiliar,,0.9878043227282779,0.9878043227282779,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.4,F2
+noise,unfamiliar,A46827,I2388,pouring_water,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9169800745575974,0.9169800745575974,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,45.8,F2
+noise,unfamiliar,A46645,I999,door_wood_creaks,bos_taurus,,False,F2,unfamiliar,,0.9878194322543994,0.9878194322543994,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.4,F2
+noise,unfamiliar,A46798,I1092,clock_alarm,bos_taurus,,False,F2,unfamiliar,,0.9974701560610542,0.9974701560610542,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.9,F2
+noise,unfamiliar,A46665,I1960,wind,bos_taurus,,False,F2,unfamiliar,,0.9638537701744423,0.9638537701744423,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.2,F2
+noise,unfamiliar,A46871,I1557,mouse_click,bos_taurus,,False,F2,unfamiliar,,0.9977233709829229,0.9977233709829229,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.9,F2
+noise,unfamiliar,A46989,I2344,water_drops,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.947647783548775,0.947647783548775,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,47.4,F2
+noise,unfamiliar,A46817,I1243,pouring_water,bos_taurus,,False,F2,unfamiliar,,0.9310276171125205,0.9310276171125205,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,46.6,F2
+noise,unfamiliar,A46966,I363,hand_saw,bos_taurus,,False,F2,unfamiliar,,0.980347604564849,0.980347604564849,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.0,F2
+noise,unfamiliar,A46622,I563,crying_baby,bos_taurus,,False,F2,unfamiliar,,0.9912648077765318,0.9912648077765318,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.6,F2
+noise,unfamiliar,A46652,I499,cat,bos_taurus,,True,F2,unfamiliar,,0.9974759173752861,0.9974759173752861,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.9,F2
+noise,unfamiliar,A46828,I882,crackling_fire,bos_taurus,,False,F2,unfamiliar,,0.9970876305582016,0.9970876305582016,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.9,F2
+noise,unfamiliar,A46628,I579,thunderstorm,bos_taurus,,False,F2,unfamiliar,,0.9856747405835632,0.9856747405835632,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.3,F2
+noise,unfamiliar,A46810,I2234,breathing,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9997598428592541,0.9997598428592541,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,50.0,F2
+noise,unfamiliar,A46871,I1958,mouse_click,bos_taurus,,False,F2,unfamiliar,,0.9925694535437823,0.9925694535437823,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.6,F2
+noise,unfamiliar,A46801,I649,brushing_teeth,bos_taurus,,False,F2,unfamiliar,,0.9802537652055117,0.9802537652055117,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.0,F2
+noise,unfamiliar,A46836,I1508,chainsaw,bos_taurus,,False,F2,unfamiliar,,0.9608988332061476,0.9608988332061476,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.0,F2
+noise,unfamiliar,A46641,I1637,fireworks,bos_taurus,,False,F2,unfamiliar,,0.9616552864735471,0.9616552864735471,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.1,F2
+noise,unfamiliar,A47354,I2732,Parus_montanus,leopardus_pardalis,,True,F2,unfamiliar,,0.9800017403478153,0.9800017403478153,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.0,F2
+noise,unfamiliar,A46706,I2273,rain,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9628927998787059,0.9628927998787059,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.1,F2
+noise,unfamiliar,A46952,I1424,door_wood_knock,bos_taurus,,False,F2,unfamiliar,,0.9321450124302928,0.9321450124302928,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,46.6,F2
+noise,unfamiliar,A8214,I598,commyn,bos_taurus,,True,F2,unfamiliar,,0.989957252562148,0.989957252562148,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.5,F2
+noise,unfamiliar,A46912,I2252,engine,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9968447660752954,0.9968447660752954,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.8,F2
+noise,unfamiliar,A46903,I426,snoring,bos_taurus,,False,F2,unfamiliar,,0.9756728797272877,0.9756728797272877,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.8,F2
+noise,unfamiliar,A46828,I1424,crackling_fire,bos_taurus,,False,F2,unfamiliar,,0.9321450124302928,0.9321450124302928,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,46.6,F2
+noise,unfamiliar,A46892,I1785,footsteps,bos_taurus,,False,F2,unfamiliar,,0.9162292418160531,0.9162292418160531,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,45.8,F2
+noise,unfamiliar,A46738,I2296,crying_baby,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9268771608131722,0.9268771608131722,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,46.3,F2
+noise,unfamiliar,A46771,I1613,coughing,bos_taurus,,False,F2,unfamiliar,,0.9857974760368196,0.9857974760368196,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.3,F2
+noise,unfamiliar,A46782,I491,drinking_sipping,bos_taurus,,False,F2,unfamiliar,,0.968423559231075,0.968423559231075,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.4,F2
+noise,unfamiliar,A46659,I1725,helicopter,bos_taurus,,False,F2,unfamiliar,,0.9954240253676603,0.9954240253676603,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.8,F2
+noise,unfamiliar,A46974,I595,door_wood_knock,bos_taurus,,False,F2,unfamiliar,,0.9833049931457868,0.9833049931457868,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.2,F2
+noise,unfamiliar,A46982,I1989,can_opening,bos_taurus,,False,F2,unfamiliar,,0.9900192103684174,0.9900192103684174,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.5,F2
+noise,unfamiliar,A46745,I1981,train,bos_taurus,,False,F2,unfamiliar,,0.9910956586382109,0.9910956586382109,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.6,F2
+noise,unfamiliar,A46868,I2175,keyboard_typing,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9926089248932647,0.9926089248932647,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.6,F2
+noise,unfamiliar,A46951,I2320,can_opening,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9685865732632218,0.9685865732632218,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.4,F2
+noise,unfamiliar,A46676,I1663,rain,bos_taurus,,False,F2,unfamiliar,,0.9932687782185424,0.9932687782185424,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.7,F2
+noise,unfamiliar,A46919,I955,laughing,bos_taurus,,False,F2,unfamiliar,,0.9443335540734225,0.9443335540734225,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,47.2,F2
+noise,unfamiliar,A46675,I2077,door_wood_creaks,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9996322931656086,0.9996322931656086,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,50.0,F2
+noise,unfamiliar,A46850,I495,clock_tick,bos_taurus,,False,F2,unfamiliar,,0.9906625078861029,0.9906625078861029,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.5,F2
+noise,unfamiliar,A46629,I2175,thunderstorm,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9926089248932647,0.9926089248932647,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.6,F2
+noise,unfamiliar,A46971,I264,water_drops,bos_taurus,,False,F2,unfamiliar,,0.9954904415403828,0.9954904415403828,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.8,F2
+noise,unfamiliar,A46947,I2388,door_wood_knock,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9169800745575974,0.9169800745575974,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,45.8,F2
+noise,unfamiliar,A46735,I1399,crying_baby,bos_taurus,,False,F2,unfamiliar,,0.9878043227282779,0.9878043227282779,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.4,F2
+noise,unfamiliar,A46745,I2310,train,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9989365075803233,0.9989365075803233,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.9,F2
+noise,unfamiliar,A8216,I1663,commyn,bos_taurus,,True,F2,unfamiliar,,0.9932687782185424,0.9932687782185424,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.7,F2
+noise,unfamiliar,A50378,I1745,rfcx_22,bos_taurus,NEO,True,F2,unfamiliar,,0.9956437165219352,0.9956437165219352,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.8,F2
+noise,unfamiliar,A46947,I1570,door_wood_knock,bos_taurus,,False,F2,unfamiliar,,0.9915951923117425,0.9915951923117425,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.6,F2
+noise,unfamiliar,A46931,I1233,keyboard_typing,bos_taurus,,False,F2,unfamiliar,,0.9571631462904625,0.9571631462904625,False,I1,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,47.9,F2
+noise,unfamiliar,A46982,I2349,can_opening,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.9950739943823206,0.9950739943823206,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.8,F2
+noise,unfamiliar,A46871,I653,mouse_click,bos_taurus,,False,F2,unfamiliar,,0.9760249081747401,0.9760249081747401,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.8,F2
+noise,unfamiliar,A46678,I265,vacuum_cleaner,bos_taurus,,False,F2,unfamiliar,,0.988597194732639,0.988597194732639,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.4,F2
+noise,unfamiliar,A46662,I1301,coughing,bos_taurus,,False,F2,unfamiliar,,0.9898087054833511,0.9898087054833511,False,I2,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,49.5,F2
+noise,unfamiliar,A46680,I2155,vacuum_cleaner,cephalophus_nigrifrons,,False,F2,unfamiliar,,0.974061278602464,0.974061278602464,False,I0,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: unfamiliar",,unfamiliar,48.7,F2
+noise,missing,A46884,,glass_breaking,,,False,F1,noise,,0.9978672944,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46756,,church_bells,,,False,F1,noise,,0.981170464,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46772,,church_bells,,,False,F1,noise,,0.9986873551,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46868,,keyboard_typing,,,False,F1,noise,,0.9992196546,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46622,,crying_baby,,,False,F1,noise,,0.9959459906,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46902,,airplane,,,False,F1,noise,,0.997908868,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46930,,engine,,,False,F1,noise,,0.9999990079958,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46697,,church_bells,,,False,F1,noise,,0.9982361576,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A50378,,rfcx_22,,NEO,True,F1,noise,,0.920619585,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46738,,crying_baby,,,False,F1,noise,,0.86662638,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46880,,mouse_click,,,False,F1,noise,,0.99976086555,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46771,,coughing,,,False,F1,noise,,0.997708804,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46736,,crying_baby,,,False,F1,noise,,0.986594698,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46872,,clock_alarm,,,False,F1,noise,,0.999927811885,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A32105,,brwowl1,,IND,True,F1,noise,,0.93791967,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A47354,,Parus_montanus,,,True,F1,noise,,0.51440492,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46696,,rain,,,False,F1,noise,,0.986259793,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46622,,crying_baby,,,False,F1,noise,,0.9959459906,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46677,,washing_machine,,,False,F1,noise,,0.9996368475,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46657,,helicopter,,,False,F1,noise,,0.9968177262,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46997,,laughing,,,False,F1,noise,,0.996704262,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46902,,airplane,,,False,F1,noise,,0.997908868,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A50711,,rfcx_23,,NEO,True,F1,noise,,0.60183582,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46821,,keyboard_typing,,,False,F1,noise,,0.99992934191,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46684,,brushing_teeth,,,False,F1,noise,,0.9929520627,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46665,,wind,,,False,F1,noise,,0.99984488741,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46890,,footsteps,,,False,F1,noise,,0.999882589436,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46991,,breathing,,,False,F1,noise,,0.999986831429,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46809,,sea_waves,,,False,F1,noise,,0.9984719076,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46964,,hand_saw,,,False,F1,noise,,0.9979795627,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46659,,helicopter,,,False,F1,noise,,0.999981788858,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46971,,water_drops,,,False,F1,noise,,0.9982895437,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46606,,pig,,,True,F1,noise,,0.96029178,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46735,,crying_baby,,,False,F1,noise,,0.78687999,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46927,,drinking_sipping,,,False,F1,noise,,0.9923345386,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46994,,footsteps,,,False,F1,noise,,0.9934055377,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46773,,keyboard_typing,,,False,F1,noise,,0.99990925983,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46672,,car_horn,,,False,F1,noise,,0.995800093,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46912,,engine,,,False,F1,noise,,0.999986859194,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46793,,clapping,,,False,F1,noise,,0.9984855478,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A50288,,rfcx_22,,NEO,True,F1,noise,,0.72546032,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46772,,church_bells,,,False,F1,noise,,0.9986873551,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46677,,washing_machine,,,False,F1,noise,,0.9996368475,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46631,,thunderstorm,,,False,F1,noise,,0.9989198089,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46676,,rain,,,False,F1,noise,,0.81081039,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46705,,thunderstorm,,,False,F1,noise,,0.99912799976,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46768,,drinking_sipping,,,False,F1,noise,,0.99964734272,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46669,,car_horn,,,False,F1,noise,,0.9928891673,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46959,,can_opening,,,False,F1,noise,,0.9985819905,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46768,,drinking_sipping,,,False,F1,noise,,0.99964734272,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46817,,pouring_water,,,False,F1,noise,,0.99991507357,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A50660,,rfcx_6,,NEO,True,F1,noise,,0.76106107,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46825,,airplane,,,False,F1,noise,,0.9979974583,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46736,,crying_baby,,,False,F1,noise,,0.986594698,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46950,,clock_alarm,,,False,F1,noise,,0.9985339891,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46873,,mouse_click,,,False,F1,noise,,0.99967728154,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A8216,,commyn,,,True,F1,noise,,0.9956359905,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46827,,pouring_water,,,False,F1,noise,,0.994864852,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A8214,,commyn,,,True,F1,noise,,0.90598473,,False,,no animal: noise only,,noise,0.0,F1
+noise,missing,A46672,,car_horn,,,False,F1,noise,,0.995800093,,False,,no animal: noise only,,noise,0.0,F1
+missing,known,,I3090,,meleagris_ocellata,NEO,True,F1,known,crax_rubra,0.01962209826793417,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2808,,loxodonta_africana,AFR,False,F1,known,loxodonta_africana,0.8990903890909976,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I191,,agouti_paca,NEO,False,F1,known,agouti_paca,0.6862731961636901,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3077,,meleagris_ocellata,NEO,False,F1,known,meleagris_ocellata,0.6463565164323284,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1521,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.12415308727604511,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2813,,loxodonta_africana,AFR,False,F1,known,loxodonta_africana,0.8142801854238072,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I357,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.5251897846201073,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3040,,mazama_temama,,False,F1,known,mazama_temama,0.8225468542471472,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2651,,equus_quagga,AFR,False,F1,known,equus_quagga,0.9001357360243087,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3156,,panthera_onca,NEO,False,F1,known,panthera_onca,0.8319050585358524,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I149,,aepyceros_melampus,AFR,False,F1,known,aepyceros_melampus,0.7462890587602267,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I803,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.5760624771907052,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3520,,urocyon_cinereoargenteus,NEO,False,F1,known,urocyon_cinereoargenteus,0.7544679512544934,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2653,,equus_quagga,AFR,False,F1,known,equus_quagga,0.9080565337936523,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3497,,tayassu_pecari,NEO,False,F1,known,tayassu_pecari,0.8572686459099751,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1614,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.08281701911894043,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I704,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.5590290094985197,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1720,,bos_taurus,AFR,True,F1,known,equus_quagga,0.8034212938876397,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1786,,bos_taurus,AFR,True,F1,known,aepyceros_melampus,0.007906972568044663,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1789,,bos_taurus,,True,F1,known,syncerus_caffer,0.3605938267013078,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1952,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.5511126571011441,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3323,,tapirus_bairdii,,False,F1,known,tapirus_bairdii,0.9240367275345774,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2415,,cephalophus_nigrifrons,,True,F1,known,mazama_temama,0.778606786740815,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2161,,cephalophus_nigrifrons,,True,F1,known,mazama_temama,0.6634686986691479,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2495,,crax_rubra,NEO,False,F1,known,crax_rubra,0.4750651992949367,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2868,,loxodonta_africana,AFR,True,F1,known,aepyceros_melampus,0.21011705566494457,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I703,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.21904603960175104,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3451,,tayassu_pecari,NEO,False,F1,known,tayassu_pecari,0.8136178578674118,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1306,,bos_taurus,,True,F1,known,syncerus_caffer,0.06837082656480675,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1003,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.05180287769719595,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3205,,syncerus_caffer,AFR,False,F1,known,syncerus_caffer,0.8365675932195935,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I619,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.22634123487356061,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I480,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.03550238704819137,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3156,,panthera_onca,NEO,False,F1,known,panthera_onca,0.8319050585358524,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2700,,equus_quagga,AFR,False,F1,known,equus_quagga,0.8945333694020675,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1763,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.1994790230895919,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2618,,equus_quagga,AFR,False,F1,known,equus_quagga,0.902305509716674,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2354,,cephalophus_nigrifrons,,True,F1,known,mazama_temama,0.4225114950436498,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3249,,syncerus_caffer,AFR,False,F1,known,syncerus_caffer,0.8439254615424299,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I152,,aepyceros_melampus,AFR,False,F1,known,aepyceros_melampus,0.3046601941484448,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I288,,bos_taurus,AFR,True,F1,known,loxodonta_africana,0.44248775298535925,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2145,,cephalophus_nigrifrons,AFR,True,F1+E,ambiguous,mazama_temama,0.022238269807085913,,True,,only image evidence: known; not native to AFR: mazama_temama,not native to AFR: mazama_temama,known,50.0,F1
+missing,known,,I3502,,tayassu_pecari,NEO,False,F1,known,tayassu_pecari,0.8274394521027921,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2814,,loxodonta_africana,AFR,False,F1,known,loxodonta_africana,0.7805145174300325,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I593,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.01164034655054505,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I804,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.07971893869990154,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I155,,aepyceros_melampus,AFR,False,F1,known,aepyceros_melampus,0.24308656909771778,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3232,,syncerus_caffer,AFR,False,F1,known,syncerus_caffer,0.93342187317057,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1263,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.0446137208136428,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1479,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.22851870579874872,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3416,,tayassu_pecari,,False,F1,known,tayassu_pecari,0.8840679488303718,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3321,,tapirus_bairdii,NEO,False,F1,known,tapirus_bairdii,0.8473427501318163,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2559,,dasyprocta_punctata,NEO,False,F1,known,dasyprocta_punctata,0.8987440972035783,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1244,,bos_taurus,AFR,True,F1,known,loxodonta_africana,0.9137290360147383,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2769,,loxodonta_africana,AFR,False,F1,known,loxodonta_africana,0.775081902293893,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1486,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.042778547918585916,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I4,,aepyceros_melampus,AFR,False,F1,known,aepyceros_melampus,0.01285101742295858,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I3057,,mazama_temama,NEO,False,F1,known,mazama_temama,0.8362424223830144,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I2896,,loxodonta_africana,AFR,False,F1,known,loxodonta_africana,0.9092222078790826,,False,,only image evidence: known,,known,0.0,F1
+missing,known,,I1565,,bos_taurus,AFR,True,F1,known,syncerus_caffer,0.01300712552297784,,False,,only image evidence: known,,known,0.0,F1
+missing,unfamiliar,,I972,,bos_taurus,AFR,False,F1,unfamiliar,,0.9827571222139357,0.9827571222139357,False,I2,only image evidence: unfamiliar,,unfamiliar,49.1,F1
+missing,unfamiliar,,I1685,,bos_taurus,,False,F1,unfamiliar,,0.9698491713678618,0.9698491713678618,False,I1,only image evidence: unfamiliar,,unfamiliar,48.5,F1
+missing,unfamiliar,,I3540,,urocyon_cinereoargenteus,,True,F1,unfamiliar,,0.9926515313153134,0.9926515313153134,False,I0,only image evidence: unfamiliar,,unfamiliar,49.6,F1
+missing,unfamiliar,,I495,,bos_taurus,AFR,False,F1,unfamiliar,,0.9906625078861029,0.9906625078861029,False,I2,only image evidence: unfamiliar,,unfamiliar,49.5,F1
+missing,unfamiliar,,I587,,bos_taurus,AFR,False,F1,unfamiliar,,0.9807110155707149,0.9807110155707149,False,I1,only image evidence: unfamiliar,,unfamiliar,49.0,F1
+missing,unfamiliar,,I1305,,bos_taurus,,False,F1,unfamiliar,,0.9824236235094935,0.9824236235094935,False,I1,only image evidence: unfamiliar,,unfamiliar,49.1,F1
+missing,unfamiliar,,I2296,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9268771608131722,0.9268771608131722,False,I0,only image evidence: unfamiliar,,unfamiliar,46.3,F1
+missing,unfamiliar,,I2259,,cephalophus_nigrifrons,,False,F1,unfamiliar,,0.9986426625172369,0.9986426625172369,False,I0,only image evidence: unfamiliar,,unfamiliar,49.9,F1
+missing,unfamiliar,,I903,,bos_taurus,AFR,False,F1,unfamiliar,,0.9592130522206231,0.9592130522206231,False,I2,only image evidence: unfamiliar,,unfamiliar,48.0,F1
+missing,unfamiliar,,I2347,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9929406765496042,0.9929406765496042,False,I0,only image evidence: unfamiliar,,unfamiliar,49.6,F1
+missing,unfamiliar,,I961,,bos_taurus,AFR,False,F1,unfamiliar,,0.929182079335255,0.929182079335255,False,I1,only image evidence: unfamiliar,,unfamiliar,46.5,F1
+missing,unfamiliar,,I263,,bos_taurus,AFR,False,F1,unfamiliar,,0.9943832636489934,0.9943832636489934,False,I2,only image evidence: unfamiliar,,unfamiliar,49.7,F1
+missing,unfamiliar,,I1256,,bos_taurus,,False,F1,unfamiliar,,0.9317050570310028,0.9317050570310028,False,I1,only image evidence: unfamiliar,,unfamiliar,46.6,F1
+missing,unfamiliar,,I285,,bos_taurus,AFR,False,F1,unfamiliar,,0.9325866950977856,0.9325866950977856,False,I1,only image evidence: unfamiliar,,unfamiliar,46.6,F1
+missing,unfamiliar,,I1870,,bos_taurus,AFR,False,F1,unfamiliar,,0.9690501208918112,0.9690501208918112,False,I1,only image evidence: unfamiliar,,unfamiliar,48.5,F1
+missing,unfamiliar,,I1071,,bos_taurus,AFR,False,F1,unfamiliar,,0.9875893471789883,0.9875893471789883,False,I2,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I1619,,bos_taurus,AFR,False,F1,unfamiliar,,0.987928043557687,0.987928043557687,False,I2,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I1230,,bos_taurus,AFR,False,F1,unfamiliar,,0.9187376025741156,0.9187376025741156,False,I1,only image evidence: unfamiliar,,unfamiliar,45.9,F1
+missing,unfamiliar,,I1399,,bos_taurus,AFR,False,F1,unfamiliar,,0.9878043227282779,0.9878043227282779,False,I2,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I1577,,bos_taurus,AFR,False,F1,unfamiliar,,0.9935097289910144,0.9935097289910144,False,I2,only image evidence: unfamiliar,,unfamiliar,49.7,F1
+missing,unfamiliar,,I2380,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9639641413844249,0.9639641413844249,False,I0,only image evidence: unfamiliar,,unfamiliar,48.2,F1
+missing,unfamiliar,,I598,,bos_taurus,AFR,False,F1,unfamiliar,,0.989957252562148,0.989957252562148,False,I2,only image evidence: unfamiliar,,unfamiliar,49.5,F1
+missing,unfamiliar,,I1071,,bos_taurus,AFR,False,F1,unfamiliar,,0.9875893471789883,0.9875893471789883,False,I2,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I1286,,bos_taurus,,False,F1,unfamiliar,,0.9364246846054044,0.9364246846054044,False,I1,only image evidence: unfamiliar,,unfamiliar,46.8,F1
+missing,unfamiliar,,I1508,,bos_taurus,AFR,False,F1,unfamiliar,,0.9608988332061476,0.9608988332061476,False,I2,only image evidence: unfamiliar,,unfamiliar,48.0,F1
+missing,unfamiliar,,I2065,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9976662489840283,0.9976662489840283,False,I0,only image evidence: unfamiliar,,unfamiliar,49.9,F1
+missing,unfamiliar,,I2113,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9870630523945155,0.9870630523945155,False,I0,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I283,,bos_taurus,AFR,False,F1,unfamiliar,,0.9989748844917321,0.9989748844917321,False,I1,only image evidence: unfamiliar,,unfamiliar,49.9,F1
+missing,unfamiliar,,I2241,,cephalophus_nigrifrons,,False,F1,unfamiliar,,0.9751737107834376,0.9751737107834376,False,I0,only image evidence: unfamiliar,,unfamiliar,48.8,F1
+missing,unfamiliar,,I1974,,bos_taurus,AFR,False,F1,unfamiliar,,0.958291827714834,0.958291827714834,False,I2,only image evidence: unfamiliar,,unfamiliar,47.9,F1
+missing,unfamiliar,,I1095,,bos_taurus,AFR,False,F1,unfamiliar,,0.9947276031362072,0.9947276031362072,False,I1,only image evidence: unfamiliar,,unfamiliar,49.7,F1
+missing,unfamiliar,,I1416,,bos_taurus,AFR,False,F1,unfamiliar,,0.9740239154048572,0.9740239154048572,False,I2,only image evidence: unfamiliar,,unfamiliar,48.7,F1
+missing,unfamiliar,,I1477,,bos_taurus,AFR,False,F1,unfamiliar,,0.9915325602941717,0.9915325602941717,False,I2,only image evidence: unfamiliar,,unfamiliar,49.6,F1
+missing,unfamiliar,,I1850,,bos_taurus,AFR,False,F1,unfamiliar,,0.9810453352601332,0.9810453352601332,False,I1,only image evidence: unfamiliar,,unfamiliar,49.1,F1
+missing,unfamiliar,,I1315,,bos_taurus,AFR,False,F1,unfamiliar,,0.9965709010787029,0.9965709010787029,False,I2,only image evidence: unfamiliar,,unfamiliar,49.8,F1
+missing,unfamiliar,,I919,,bos_taurus,AFR,False,F1,unfamiliar,,0.9930191960402475,0.9930191960402475,False,I2,only image evidence: unfamiliar,,unfamiliar,49.7,F1
+missing,unfamiliar,,I998,,bos_taurus,AFR,False,F1,unfamiliar,,0.9954459173899687,0.9954459173899687,False,I2,only image evidence: unfamiliar,,unfamiliar,49.8,F1
+missing,unfamiliar,,I805,,bos_taurus,AFR,False,F1,unfamiliar,,0.9971304746228582,0.9971304746228582,False,I1,only image evidence: unfamiliar,,unfamiliar,49.9,F1
+missing,unfamiliar,,I92,,aepyceros_melampus,AFR,True,F1,unfamiliar,,0.963858535733845,0.963858535733845,False,I1,only image evidence: unfamiliar,,unfamiliar,48.2,F1
+missing,unfamiliar,,I2154,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9289256108230394,0.9289256108230394,False,I0,only image evidence: unfamiliar,,unfamiliar,46.4,F1
+missing,unfamiliar,,I641,,bos_taurus,AFR,False,F1,unfamiliar,,0.9705410760222987,0.9705410760222987,False,I1,only image evidence: unfamiliar,,unfamiliar,48.5,F1
+missing,unfamiliar,,I1487,,bos_taurus,AFR,False,F1,unfamiliar,,0.9852872651603026,0.9852872651603026,False,I2,only image evidence: unfamiliar,,unfamiliar,49.3,F1
+missing,unfamiliar,,I2368,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9875381863580704,0.9875381863580704,False,I0,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I711,,bos_taurus,AFR,False,F1,unfamiliar,,0.9883770758123225,0.9883770758123225,False,I1,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I2388,,cephalophus_nigrifrons,AFR,False,F1,unfamiliar,,0.9169800745575974,0.9169800745575974,False,I0,only image evidence: unfamiliar,,unfamiliar,45.8,F1
+missing,unfamiliar,,I745,,bos_taurus,AFR,False,F1,unfamiliar,,0.9898010034185114,0.9898010034185114,False,I2,only image evidence: unfamiliar,,unfamiliar,49.5,F1
+missing,unfamiliar,,I1071,,bos_taurus,AFR,False,F1,unfamiliar,,0.9875893471789883,0.9875893471789883,False,I2,only image evidence: unfamiliar,,unfamiliar,49.4,F1
+missing,unfamiliar,,I1746,,bos_taurus,AFR,False,F1,unfamiliar,,0.9912889005937938,0.9912889005937938,False,I2,only image evidence: unfamiliar,,unfamiliar,49.6,F1
+missing,unfamiliar,,I498,,bos_taurus,AFR,False,F1,unfamiliar,,0.9982889599004819,0.9982889599004819,False,I2,only image evidence: unfamiliar,,unfamiliar,49.9,F1
+missing,unfamiliar,,I1450,,bos_taurus,AFR,False,F1,unfamiliar,,0.9966238459793918,0.9966238459793918,False,I1,only image evidence: unfamiliar,,unfamiliar,49.8,F1
+missing,unfamiliar,,I1650,,bos_taurus,AFR,False,F1,unfamiliar,,0.9968072083931718,0.9968072083931718,False,I2,only image evidence: unfamiliar,,unfamiliar,49.8,F1
+missing,unfamiliar,,I1611,,bos_taurus,AFR,False,F1,unfamiliar,,0.9164065199080771,0.9164065199080771,False,I2,only image evidence: unfamiliar,,unfamiliar,45.8,F1
+missing,unfamiliar,,I1574,,bos_taurus,AFR,False,F1,unfamiliar,,0.9799421355745712,0.9799421355745712,False,I2,only image evidence: unfamiliar,,unfamiliar,49.0,F1
+missing,unfamiliar,,I2048,,bos_taurus,AFR,False,F1,unfamiliar,,0.9864228085503589,0.9864228085503589,False,I2,only image evidence: unfamiliar,,unfamiliar,49.3,F1
+missing,unfamiliar,,I1874,,bos_taurus,AFR,False,F1,unfamiliar,,0.9853067800200791,0.9853067800200791,False,I1,only image evidence: unfamiliar,,unfamiliar,49.3,F1
+missing,unfamiliar,,I661,,bos_taurus,,False,F1,unfamiliar,,0.9924696180643904,0.9924696180643904,False,I1,only image evidence: unfamiliar,,unfamiliar,49.6,F1
+missing,unfamiliar,,I1556,,bos_taurus,AFR,False,F1,unfamiliar,,0.9987520858538281,0.9987520858538281,False,I2,only image evidence: unfamiliar,,unfamiliar,49.9,F1
+missing,unfamiliar,,I1055,,bos_taurus,AFR,False,F1,unfamiliar,,0.9750285256780143,0.9750285256780143,False,I1,only image evidence: unfamiliar,,unfamiliar,48.8,F1
+missing,unfamiliar,,I1605,,bos_taurus,AFR,False,F1,unfamiliar,,0.9962877750749486,0.9962877750749486,False,I1,only image evidence: unfamiliar,,unfamiliar,49.8,F1
+missing,unfamiliar,,I1625,,bos_taurus,AFR,False,F1,unfamiliar,,0.9740554422877514,0.9740554422877514,False,I2,only image evidence: unfamiliar,,unfamiliar,48.7,F1

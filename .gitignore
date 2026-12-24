@@ -1,0 +1,20 @@
+# Raw datasets and large caches stay out of the repo
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.ogg
+*.wav
+*.mp3
+*.flac
+*.zip
+data/
+datasets/
+cache/
+kaggle_input/
+fusion_out/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

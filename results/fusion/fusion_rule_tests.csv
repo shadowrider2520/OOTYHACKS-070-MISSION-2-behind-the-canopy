@@ -1,0 +1,13 @@
+test,expected,got,decision,species,conf,review,why,pass
+"only audio, known",F1,F1,known,comkin1,0.9,False,only audio evidence: known,True
+"only camera, unfamiliar",F1,F1,unfamiliar,,0.9,False,only image evidence: unfamiliar,True
+audio noise + camera known,F2,F2,known,puma_concolor,0.9,False,"audio heard only noise, so the camera decides (animals can be silent); only image evidence: known",True
+audio ambiguous + camera known,F3,F3,known,crax_rubra,0.9,True,"audio unsure but its guess is the same class as the photo; audio unsure (hint: categr), camera says known",True
+same species (synthetic name),F4,F4,known,crax_rubra,0.94,False,both name the same species,True
+bird call + mammal photo,F5,F5,known,"comkin1, panthera_onca",0.9,False,"a bird call and a different-class animal on camera: two animals, not a conflict",True
+bird call + different bird photo,F6,F6,known,crax_rubra,0.857,True,"same class, different species: image wins, comkin1 kept for review",True
+"camera known, audio never learnt it",F7,F7,known,puma_concolor,0.95,False,"audio never learnt puma_concolor, so its 'unfamiliar' is consistent",True
+audio knows it but camera says unfamiliar,F8,F8,unfamiliar,,0.857,True,unfamiliar side is stronger: not forced into a species,True
+both unfamiliar,F9,F9,unfamiliar,,0.94,True,both unfamiliar: stronger together; clusters linked as a candidate pattern,True
+African elephant photo at an Indian site,F1+E,F1+E,ambiguous,loxodonta_africana,0.475,True,only image evidence: known; not native to IND: loxodonta_africana,True
+"camera saw a motorcycle, audio known",F2,F2,known,comkin1,0.9,False,"camera trigger was not an animal, so the audio decides; only audio evidence: known",True

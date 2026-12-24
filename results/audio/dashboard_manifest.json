@@ -1,0 +1,134 @@
+{
+ "test_decisions_plus.csv": {
+  "what": "one row per test window: decision, species, site, calibrated confidence, nearest species, GBIF flags",
+  "present": true
+ },
+ "reliability.png": {
+  "what": "calibration before/after (add-on 8)",
+  "present": true
+ },
+ "calibration.json": {
+  "what": "temperatures and ECE (add-on 8)",
+  "present": true
+ },
+ "noise_stress.png": {
+  "what": "accuracy vs noise level (add-on 9)",
+  "present": true
+ },
+ "noise_stress.csv": {
+  "what": "numbers behind the curve (add-on 9)",
+  "present": true
+ },
+ "priority_clusters.csv": {
+  "what": "ranked unfamiliar clusters with tags (add-ons 11-12)",
+  "present": true
+ },
+ "priority_windows.csv": {
+  "what": "ranked unusual windows (add-on 11)",
+  "present": true
+ },
+ "site_species_summary.csv": {
+  "what": "species x site x time counts (add-on 15)",
+  "present": true
+ },
+ "site_species_flags.csv": {
+  "what": "unusual patterns (add-on 15)",
+  "present": true
+ },
+ "explain_0_unfamiliar.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "explain_1_unfamiliar.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "explain_2_known.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "explain_3_known.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "explain_4_ambiguous.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "explain_5_ambiguous.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "explain_6_noise.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "explain_7_noise.png": {
+  "what": "heat-map explanation (add-on 10)",
+  "present": true
+ },
+ "spectrogram_known_54.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_known_55.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_known_56.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_unfamiliar_0.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_unfamiliar_1.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_unfamiliar_2.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_ambiguous_39.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_ambiguous_52.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_ambiguous_53.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_noise_139.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_noise_147.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "spectrogram_noise_7197.png": {
+  "what": "mel spectrogram of an example window (add-on 16)",
+  "present": true
+ },
+ "../test_decisions.csv": {
+  "what": "original v1 output (unchanged)",
+  "present": true
+ },
+ "../unknown_clusters.csv": {
+  "what": "original v1 output (unchanged)",
+  "present": true
+ },
+ "../unknown_clusters.png": {
+  "what": "original v1 output (unchanged)",
+  "present": true
+ },
+ "../decision_config.json": {
+  "what": "original v1 output (unchanged)",
+  "present": true
+ }
+}

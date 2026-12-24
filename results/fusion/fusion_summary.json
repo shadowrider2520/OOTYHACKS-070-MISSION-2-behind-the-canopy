@@ -1,0 +1,83 @@
+{
+ "species_overlap": {
+  "exact_name_overlap": [],
+  "genus_overlap": [],
+  "camera_birds_in_audio_list": {},
+  "shared_sites_or_times": "none: camera sites are iWildCam camera ids with no coordinates or times; audio has no time",
+  "non_animal_camera_classes": [
+   "motorcycle"
+  ],
+  "concept_match": "ESC-50 'cow' clips (audio calls them unfamiliar) vs camera 'bos_taurus' (held-out unknown)"
+ },
+ "per_modality_real_numbers": {
+  "audio": {
+   "windows": 9886,
+   "4-way accuracy (class, non-ambiguous)": 0.8903,
+   "4-way accuracy incl. species name (non-ambiguous)": 0.7531,
+   "ambiguous rate": 0.0975
+  },
+  "camera": {
+   "crops": 3547,
+   "open-set accuracy (class)": 0.7592,
+   "open-set accuracy incl. species name": 0.7451,
+   "closed-set accuracy on known crops": 0.9459,
+   "unknown recall": 0.6405
+  }
+ },
+ "calibration": {
+  "audio p_correct": {
+   "fit rows": 4660,
+   "eval rows": 4897,
+   "ECE before (eval half)": 0.2221,
+   "ECE after (eval half)": 0.028
+  },
+  "audio p_unknown": {
+   "fit rows": 4660,
+   "eval rows": 4897,
+   "ECE before (eval half)": null,
+   "ECE after (eval half)": 0.0188
+  },
+  "camera p_correct": {
+   "fit rows": 1767,
+   "eval rows": 1780,
+   "ECE before (eval half)": 0.3541,
+   "ECE after (eval half)": 0.061
+  },
+  "camera p_unknown": {
+   "fit rows": 1767,
+   "eval rows": 1780,
+   "ECE before (eval half)": null,
+   "ECE after (eval half)": 0.0317
+  }
+ },
+ "rule_tests_passed": "12/12",
+ "demo": {
+  "pairs": 840,
+  "rule_counts": {
+   "F1": 360,
+   "F7": 120,
+   "F3": 120,
+   "F2": 120,
+   "F9": 60,
+   "F5": 52,
+   "F6": 8
+  },
+  "missing_modality_answer_kept": 1.0,
+  "review_rate_both_present": 0.637,
+  "model_wrong_rate_if_review": 0.386,
+  "model_wrong_rate_if_not_review": 0.247,
+  "eco_flag_rate": 0.193
+ },
+ "cow_showcase_rules": {
+  "F9": 5,
+  "F7": 3
+ },
+ "camera_plausibility_check": {
+  "camera known crops checked (eval half, camera has a realm)": 931,
+  "flagged not native": 95,
+  "wrong-name rate when flagged": 1.0,
+  "wrong-name rate when not flagged": 0.298
+ },
+ "real_site_time_pairs": "audio items with site+time: 0, camera items with site+time: 0",
+ "note": "Demo pairs are random pairings of real test items; not field events. No fused accuracy is claimed."
+}

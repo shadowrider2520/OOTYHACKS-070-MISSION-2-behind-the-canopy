@@ -1,0 +1,9 @@
+audio_item,audio_decision,image_item,image_decision,rule,decision,species,conf,p_unknown,review,clusters,why,eco_flag,decision_before_eco,priority
+A46711,unfamiliar,I866,unfamiliar,F9,unfamiliar,[],0.9980936469721371,0.9980936469721371,True,"A41, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9
+A46712,unfamiliar,I555,known,F7,known,['syncerus_caffer'],0.1049630245356184,,True,A41,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent",,known,30.0
+A46713,unfamiliar,I1213,unfamiliar,F9,unfamiliar,[],0.9952695815175133,0.9952695815175133,True,"A41, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.8
+A46714,unfamiliar,I761,unfamiliar,F9,unfamiliar,[],0.9926249489362436,0.9926249489362436,True,"A41, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.6
+A46763,unfamiliar,I2033,unfamiliar,F9,unfamiliar,[],0.9978204006104826,0.9978204006104826,True,"A41, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,79.9
+A46916,unfamiliar,I758,known,F7,known,['syncerus_caffer'],0.043348924432355475,,True,A41,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent",,known,30.0
+A46960,unfamiliar,I648,known,F7,known,['syncerus_caffer'],0.3949363823377678,,True,A41,"audio never learnt syncerus_caffer, so its 'unfamiliar' is consistent",,known,30.0
+A46961,unfamiliar,I836,unfamiliar,F9,unfamiliar,[],0.9757765231208163,0.9757765231208163,True,"A41, I2",both unfamiliar: stronger together; clusters linked as a candidate pattern,,unfamiliar,78.8
