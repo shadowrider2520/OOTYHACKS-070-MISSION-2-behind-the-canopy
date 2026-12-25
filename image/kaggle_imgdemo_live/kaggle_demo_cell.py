@@ -3,8 +3,7 @@
 # 2) Set REGION to where the camera was deployed (used only for the GBIF range check)
 # 3) Run this cell, then download detection_bundle.zip and import it in the dashboard
 #    (Image & video > Run or import > Import a Kaggle detection bundle)
-DEMO_INPUTS = ['/kaggle/input/demo-media', '/kaggle/working/demo_in']  # folders searched for demo media
-DEMO_SKIP = ['ctp-checkpoint', 'ooty-hacks03', 'ooty_hacks03', 'fusion_datasets', 'fusion-datasets']  # project inputs, not demo media
+DEMO_INPUTS = [str(p) for p in __import__('pathlib').Path('/kaggle/input').rglob('*') if p.is_dir() and p.name.lower().startswith('demo')] + ['/kaggle/working/demo_in']  # folders searched for demo mediaDEMO_SKIP = ['ctp-checkpoint', 'ooty-hacks03', 'ooty_hacks03', 'fusion_datasets', 'fusion-datasets']  # project inputs, not demo media
 REGION = 'ASIA'          # AFRICA, ASIA, EUROPE, NORTH_AMERICA, SOUTH_AMERICA, OCEANIA or None (skip range check)
 SITE_NAME = 'demo-site'  # your own label for the camera location (becomes a DET-SITE id)
 CONF = 0.2               # MegaDetector box threshold, same as training
