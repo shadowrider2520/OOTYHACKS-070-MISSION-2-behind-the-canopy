@@ -15,7 +15,7 @@ new photo/video → Kaggle (GPU): MegaDetector v6 box → fine-tuned DINOv2 spec
 | File | Where |
 |---|---|
 | Notebook with the demo cell (cell 7) and sample outputs | `image/kaggle_iwildcam_with_demo.ipynb` |
-| Demo cell on its own | `kaggle-demo/kaggle_demo_cell.py` |
+| Demo cell on its own | `image/kaggle_imgdemo_live/kaggle_demo_cell.py` |
 | Pipeline code (the `ctpipe` package) | `image/camera-trap-pipeline/` |
 | Trained model checkpoint (about 1 GB, not in this repo) | Kaggle dataset `ctp-checkpoint` |
 | Dashboard | `ghost-population/local-app.zip` |
@@ -68,5 +68,5 @@ The range check uses GBIF records of wild sightings since 2015 (it falls back to
 ## Limits
 
 - **Detection runs on Kaggle, not the laptop.** The dashboard's "Run detection" button only replays results that were already recorded on Kaggle.
-- **No live audio yet.** Live audio needs the trained audio models (`gate.pt`, `species.pt`) saved from a full **Save & Run All** of the audio notebook. `kaggle-demo/kaggle_audio_demo_cell.py` is ready for when they are saved.
+- **No live audio yet.** Live audio needs the trained audio models (`gate.pt`, `species.pt`) saved from a full **Save & Run All** of the audio notebook.
 - **Capture time is left blank** unless the photo's EXIF data includes a time zone, so no UTC time is guessed.
