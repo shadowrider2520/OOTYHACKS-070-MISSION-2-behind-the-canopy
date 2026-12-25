@@ -1,0 +1,24 @@
+{
+  "winner": "dinov2_b",
+  "selected_by": "linear_macro_f1",
+  "results": {
+    "bioclip": {
+      "linear_acc": 0.7678193366266761,
+      "linear_macro_f1": 0.7713592064263515,
+      "knn_acc": 0.7614678899082569,
+      "silhouette": 0.02318398281931877,
+      "openset_auroc_msp": 0.7314996169014121,
+      "zeroshot_acc": 0.5172900494001411,
+      "zeroshot_macro_f1": 0.5210258661765551,
+      "dim": 512
+    },
+    "dinov2_b": {
+      "linear_acc": 0.858151023288638,
+      "linear_macro_f1": 0.8740690572513398,
+      "knn_acc": 0.8468595624558928,
+      "silhouette": 0.12427190691232681,
+      "openset_auroc_msp": 0.7869268362868691,
+      "dim": 1536
+    }
+  }
+}

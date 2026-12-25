@@ -1,0 +1,50 @@
+{
+  "n": 3547,
+  "status_counts": {
+    "not checked": 1871,
+    "ok": 1604,
+    "implausible": 72
+  },
+  "species_with_activity_profile": 17,
+  "flag_counts": {
+    "activity": 0,
+    "site": 0,
+    "range": 72,
+    "burst": 0,
+    "timestamp": 0
+  },
+  "named_crops": 2070,
+  "error_rate_if_flagged": 1.0,
+  "error_rate_if_ok": 0.38788788788788786,
+  "wrong_predictions_flagged": 0.08500590318772137,
+  "correct_predictions_flagged": 0.0,
+  "missed_unknowns_flagged": 0.08782936010037641,
+  "burst_majority_would_be_right": null,
+  "per_check": {
+    "activity": {
+      "wrong_flagged": 0.0,
+      "correct_flagged": 0.0,
+      "n_flagged": 0
+    },
+    "site": {
+      "wrong_flagged": 0.0,
+      "correct_flagged": 0.0,
+      "n_flagged": 0
+    },
+    "range": {
+      "wrong_flagged": 0.08500590318772137,
+      "correct_flagged": 0.0,
+      "n_flagged": 72
+    },
+    "burst": {
+      "wrong_flagged": 0.0,
+      "correct_flagged": 0.0,
+      "n_flagged": 0
+    },
+    "timestamp": {
+      "wrong_flagged": 0.0,
+      "correct_flagged": 0.0,
+      "n_flagged": 0
+    }
+  }
+}

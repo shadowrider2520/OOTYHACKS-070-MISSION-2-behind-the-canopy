@@ -1,0 +1,1627 @@
+[
+  {
+    "path": "/kaggle/working/work/crops/syncerus_caffer/94babcb6-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "syncerus_caffer",
+    "pred": "syncerus_caffer",
+    "msp": 0.9636722803115845,
+    "is_known": true,
+    "final_label": "syncerus_caffer",
+    "knn_sim": 0.9864197969436646,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "syncerus_caffer",
+        "prob": 0.9636722803115845
+      },
+      {
+        "label": "madoqua_guentheri",
+        "prob": 0.0026884733233600855
+      },
+      {
+        "label": "agouti_paca",
+        "prob": 0.0025599116925150156
+      },
+      {
+        "label": "tapirus_bairdii",
+        "prob": 0.00254603149369359
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.002521833637729287
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.9890101552009583,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/9485888e-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.9888548851013184,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/92fcd81e-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.9881786108016968,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/89a02b4a-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.9852809906005859,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/90572056-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.9807741045951843,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/97313eca-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (16% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.9732017151545733
+      },
+      "family": {
+        "taxon": "Bovidae",
+        "prob": 0.9685903820209205
+      },
+      "genus": {
+        "taxon": "Syncerus",
+        "prob": 0.9636722803115845
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "AFRICA",
+          "gbif_records": 14246,
+          "band": "very many records (1,000+)",
+          "text": "syncerus_caffer: very many records (1,000+) of wild sightings in Africa since 2015"
+        }
+      ]
+    },
+    "category": "confident",
+    "rationale": "Classified as **syncerus_caffer** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.986, known if at least 0.632). Runner-up was madoqua_guentheri (0.00). The model focused on the middle-centre of the crop (16% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.99). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Bovidae (0.97), genus Syncerus (0.96). Ecological check (GBIF range): syncerus_caffer: very many records (1,000+) of wild sightings in Africa since 2015.",
+    "rationale_main": "Classified as **syncerus_caffer** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.986, known if at least 0.632). Runner-up was madoqua_guentheri (0.00). The model focused on the middle-centre of the crop (16% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.99). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Bovidae (0.97), genus Syncerus (0.96).",
+    "panel": "/kaggle/working/work/explain/000_94babcb6-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/cephalophus_nigrifrons/8ee15836-21bc-11ea-a13a-137349068a90_2.jpg",
+    "label_gt": "cephalophus_nigrifrons",
+    "pred": "urocyon_cinereoargenteus",
+    "msp": 0.16665039956569672,
+    "is_known": false,
+    "final_label": "unknown",
+    "knn_sim": 0.23173585534095764,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "urocyon_cinereoargenteus",
+        "prob": 0.16665039956569672
+      },
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.15560396015644073
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "prob": 0.09090721607208252
+      },
+      {
+        "label": "panthera_onca",
+        "prob": 0.08951475471258163
+      },
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.07075586915016174
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "meleagris_ocellata",
+        "sim": 0.24875563383102417,
+        "path": "/kaggle/working/work/crops/meleagris_ocellata/8bc4f3a6-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.2416788637638092,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/9244d0b6-21bc-11ea-a13a-137349068a90_5.jpg"
+      },
+      {
+        "label": "panthera_onca",
+        "sim": 0.24026018381118774,
+        "path": "/kaggle/working/work/crops/panthera_onca/885f5314-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.21433457732200623,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/8b0209fe-21bc-11ea-a13a-137349068a90_2.jpg"
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "sim": 0.21365006268024445,
+        "path": "/kaggle/working/work/crops/dasyprocta_punctata/8b641b9e-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "upper-right of the crop (1% of the area)",
+    "cluster": 0,
+    "cluster_size": 149,
+    "cluster_nearest_known": "mazama_temama",
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.3570552468299866
+      },
+      "family": {
+        "taxon": "Bovidae",
+        "prob": 0.2416805736720562
+      },
+      "genus": {
+        "taxon": "Aepyceros",
+        "prob": 0.15560396015644073
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "not checked",
+      "checks": []
+    },
+    "category": "unknown_far",
+    "rationale": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.232, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been urocyon_cinereoargenteus (0.17). The model focused on the upper-right of the crop (1% of the area). 0 of its 5 most similar reference images are urocyon_cinereoargenteus (mean similarity 0.23). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.36), family Bovidae (0.24), genus Aepyceros (0.16); the genus is only the closest KNOWN relative, not a claim about this animal. Ecological check (GBIF range): not applicable: no species was named.",
+    "rationale_main": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.232, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been urocyon_cinereoargenteus (0.17). The model focused on the upper-right of the crop (1% of the area). 0 of its 5 most similar reference images are urocyon_cinereoargenteus (mean similarity 0.23). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.36), family Bovidae (0.24), genus Aepyceros (0.16); the genus is only the closest KNOWN relative, not a claim about this animal.",
+    "panel": "/kaggle/working/work/explain/001_8ee15836-21bc-11ea-a13a-137349068a90_2.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/bos_taurus/900a5b22-21bc-11ea-a13a-137349068a90_2.jpg",
+    "label_gt": "bos_taurus",
+    "pred": "syncerus_caffer",
+    "msp": 0.6783415675163269,
+    "is_known": true,
+    "final_label": "syncerus_caffer",
+    "knn_sim": 0.6327022314071655,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "syncerus_caffer",
+        "prob": 0.6783415675163269
+      },
+      {
+        "label": "equus_quagga",
+        "prob": 0.10016267746686935
+      },
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.08171484619379044
+      },
+      {
+        "label": "mazama_temama",
+        "prob": 0.016060244292020798
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "prob": 0.015096123330295086
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.635364294052124,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/95983226-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6327769160270691,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/900fcf94-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6325074434280396,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/89edfb36-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6318360567092896,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/88c74e60-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6310266256332397,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/96889bbc-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (22% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.7932201260700822
+      },
+      "family": {
+        "taxon": "Bovidae",
+        "prob": 0.7700210101902485
+      },
+      "genus": {
+        "taxon": "Syncerus",
+        "prob": 0.6783415675163269
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "AFRICA",
+          "gbif_records": 14246,
+          "band": "very many records (1,000+)",
+          "text": "syncerus_caffer: very many records (1,000+) of wild sightings in Africa since 2015"
+        }
+      ]
+    },
+    "category": "borderline",
+    "rationale": "Classified as **syncerus_caffer** with calibrated confidence 0.68. It closely resembles the training photos (similarity 0.633, known if at least 0.632). Runner-up was equus_quagga (0.10). The model focused on the lower-centre of the crop (22% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.63). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.79), family Bovidae (0.77), genus Syncerus (0.68). Ecological check (GBIF range): syncerus_caffer: very many records (1,000+) of wild sightings in Africa since 2015.",
+    "rationale_main": "Classified as **syncerus_caffer** with calibrated confidence 0.68. It closely resembles the training photos (similarity 0.633, known if at least 0.632). Runner-up was equus_quagga (0.10). The model focused on the lower-centre of the crop (22% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.63). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.79), family Bovidae (0.77), genus Syncerus (0.68).",
+    "panel": "/kaggle/working/work/explain/002_900a5b22-21bc-11ea-a13a-137349068a90_2.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/bos_taurus/895ca690-21bc-11ea-a13a-137349068a90_5.jpg",
+    "label_gt": "bos_taurus",
+    "pred": "loxodonta_africana",
+    "msp": 0.9175031185150146,
+    "is_known": false,
+    "final_label": "unknown",
+    "knn_sim": 0.632210373878479,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.9175031185150146
+      },
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.06142603978514671
+      },
+      {
+        "label": "equus_quagga",
+        "prob": 0.0026998654939234257
+      },
+      {
+        "label": "panthera_onca",
+        "prob": 0.001982248853892088
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.001693137688562274
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.6431576609611511,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/9125318a-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.6332367658615112,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/90ca1b7e-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.6290318965911865,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/8ce9c554-21bc-11ea-a13a-137349068a90_6.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.6287580728530884,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/8f7c50d4-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.6268672943115234,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/931f93c2-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (15% of the area)",
+    "cluster": 2,
+    "cluster_size": 729,
+    "cluster_nearest_known": "syncerus_caffer",
+    "taxonomy": {
+      "order": {
+        "taxon": "Proboscidea",
+        "prob": 0.9175031185150146
+      },
+      "family": {
+        "taxon": "Elephantidae",
+        "prob": 0.9175031185150146
+      },
+      "genus": {
+        "taxon": "Loxodonta",
+        "prob": 0.9175031185150146
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "not checked",
+      "checks": []
+    },
+    "category": "unknown_near",
+    "rationale": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.632, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been loxodonta_africana (0.92). The model focused on the lower-centre of the crop (15% of the area). 5 of its 5 most similar reference images are loxodonta_africana (mean similarity 0.63). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Proboscidea (0.92), family Elephantidae (0.92), genus Loxodonta (0.92); the genus is only the closest KNOWN relative, not a claim about this animal. Ecological check (GBIF range): not applicable: no species was named.",
+    "rationale_main": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.632, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been loxodonta_africana (0.92). The model focused on the lower-centre of the crop (15% of the area). 5 of its 5 most similar reference images are loxodonta_africana (mean similarity 0.63). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Proboscidea (0.92), family Elephantidae (0.92), genus Loxodonta (0.92); the genus is only the closest KNOWN relative, not a claim about this animal.",
+    "panel": "/kaggle/working/work/explain/003_895ca690-21bc-11ea-a13a-137349068a90_5.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/agouti_paca/87be784a-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "agouti_paca",
+    "pred": "tapirus_bairdii",
+    "msp": 0.3459373712539673,
+    "is_known": false,
+    "final_label": "unknown",
+    "knn_sim": 0.43109387159347534,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "tapirus_bairdii",
+        "prob": 0.3459373712539673
+      },
+      {
+        "label": "agouti_paca",
+        "prob": 0.2124922126531601
+      },
+      {
+        "label": "puma_concolor",
+        "prob": 0.0914737731218338
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.06422801315784454
+      },
+      {
+        "label": "leopardus_pardalis",
+        "prob": 0.03710636869072914
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "tapirus_bairdii",
+        "sim": 0.45211827754974365,
+        "path": "/kaggle/working/work/crops/tapirus_bairdii/86d53216-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "tapirus_bairdii",
+        "sim": 0.43910205364227295,
+        "path": "/kaggle/working/work/crops/tapirus_bairdii/97fb3266-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "sim": 0.424933522939682,
+        "path": "/kaggle/working/work/crops/cricetomys_gambianus/9275a57e-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "tapirus_bairdii",
+        "sim": 0.4239690899848938,
+        "path": "/kaggle/working/work/crops/tapirus_bairdii/97f6265e-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "tapirus_bairdii",
+        "sim": 0.415346622467041,
+        "path": "/kaggle/working/work/crops/tapirus_bairdii/9474745e-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (22% of the area)",
+    "cluster": 0,
+    "cluster_size": 149,
+    "cluster_nearest_known": "mazama_temama",
+    "taxonomy": {
+      "order": {
+        "taxon": "Perissodactyla",
+        "prob": 0.3784361071884632
+      },
+      "family": {
+        "taxon": "Tapiridae",
+        "prob": 0.3459373712539673
+      },
+      "genus": {
+        "taxon": "Tapirella",
+        "prob": 0.3459373712539673
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "not checked",
+      "checks": []
+    },
+    "category": "cluster",
+    "rationale": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.431, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been tapirus_bairdii (0.35). The model focused on the middle-centre of the crop (22% of the area). 4 of its 5 most similar reference images are tapirus_bairdii (mean similarity 0.43). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Perissodactyla (0.38), family Tapiridae (0.35), genus Tapirella (0.35); the genus is only the closest KNOWN relative, not a claim about this animal. Ecological check (GBIF range): not applicable: no species was named.",
+    "rationale_main": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.431, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been tapirus_bairdii (0.35). The model focused on the middle-centre of the crop (22% of the area). 4 of its 5 most similar reference images are tapirus_bairdii (mean similarity 0.43). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Perissodactyla (0.38), family Tapiridae (0.35), genus Tapirella (0.35); the genus is only the closest KNOWN relative, not a claim about this animal.",
+    "panel": "/kaggle/working/work/explain/004_87be784a-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/cephalophus_nigrifrons/91b4aae0-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "cephalophus_nigrifrons",
+    "pred": "mazama_temama",
+    "msp": 0.9562515020370483,
+    "is_known": true,
+    "final_label": "mazama_temama",
+    "knn_sim": 0.9320687055587769,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "mazama_temama",
+        "prob": 0.9562515020370483
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "prob": 0.003942709416151047
+      },
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.003259871853515506
+      },
+      {
+        "label": "madoqua_guentheri",
+        "prob": 0.003138037631288171
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.0030932871159166098
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "mazama_temama",
+        "sim": 0.9370864629745483,
+        "path": "/kaggle/working/work/crops/mazama_temama/977fb0f0-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9314598441123962,
+        "path": "/kaggle/working/work/crops/mazama_temama/892b1968-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9311825037002563,
+        "path": "/kaggle/working/work/crops/mazama_temama/96f4d408-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9306390285491943,
+        "path": "/kaggle/working/work/crops/mazama_temama/8ff16068-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9299756288528442,
+        "path": "/kaggle/working/work/crops/mazama_temama/8eed4ba0-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (14% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.9674318653997034
+      },
+      "family": {
+        "taxon": "Cervidae",
+        "prob": 0.9562515020370483
+      },
+      "genus": {
+        "taxon": "Mazama",
+        "prob": 0.9562515020370483
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "implausible",
+      "checks": [
+        {
+          "check": "range",
+          "status": "implausible",
+          "continent": "AFRICA",
+          "gbif_records": 0,
+          "band": "no records",
+          "text": "mazama_temama: no wild records in Africa (checked back to 2000): outside its known range"
+        }
+      ]
+    },
+    "category": "eco_flag",
+    "rationale": "Classified as **mazama_temama** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.932, known if at least 0.632). Runner-up was dasyprocta_punctata (0.00). The model focused on the lower-centre of the crop (14% of the area). 5 of its 5 most similar reference images are mazama_temama (mean similarity 0.93). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Cervidae (0.96), genus Mazama (0.96). Ecological check (GBIF range): mazama_temama: no wild records in Africa (checked back to 2000): outside its known range.",
+    "rationale_main": "Classified as **mazama_temama** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.932, known if at least 0.632). Runner-up was dasyprocta_punctata (0.00). The model focused on the lower-centre of the crop (14% of the area). 5 of its 5 most similar reference images are mazama_temama (mean similarity 0.93). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Cervidae (0.96), genus Mazama (0.96).",
+    "panel": "/kaggle/working/work/explain/005_91b4aae0-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/mazama_temama/8775bfc4-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "mazama_temama",
+    "pred": "mazama_temama",
+    "msp": 0.9633736610412598,
+    "is_known": true,
+    "final_label": "mazama_temama",
+    "knn_sim": 0.9826992154121399,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "mazama_temama",
+        "prob": 0.9633736610412598
+      },
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.0032555158250033855
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.0025568814016878605
+      },
+      {
+        "label": "puma_concolor",
+        "prob": 0.002514314604923129
+      },
+      {
+        "label": "agouti_paca",
+        "prob": 0.0025011682882905006
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "mazama_temama",
+        "sim": 0.9920845627784729,
+        "path": "/kaggle/working/work/crops/mazama_temama/97f32170-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9821619987487793,
+        "path": "/kaggle/working/work/crops/mazama_temama/9423b712-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9812941551208496,
+        "path": "/kaggle/working/work/crops/mazama_temama/894e5478-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9791384935379028,
+        "path": "/kaggle/working/work/crops/mazama_temama/892b1968-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.9788166284561157,
+        "path": "/kaggle/working/work/crops/mazama_temama/8eed4ba0-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (20% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.9722679548431188
+      },
+      "family": {
+        "taxon": "Cervidae",
+        "prob": 0.9633736610412598
+      },
+      "genus": {
+        "taxon": "Mazama",
+        "prob": 0.9633736610412598
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "NORTH_AMERICA",
+          "gbif_records": 3178,
+          "band": "very many records (1,000+)",
+          "text": "mazama_temama: very many records (1,000+) of wild sightings in North & Central America since 2015"
+        }
+      ]
+    },
+    "category": "confident",
+    "rationale": "Classified as **mazama_temama** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.983, known if at least 0.632). Runner-up was loxodonta_africana (0.00). The model focused on the lower-centre of the crop (20% of the area). 5 of its 5 most similar reference images are mazama_temama (mean similarity 0.98). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Cervidae (0.96), genus Mazama (0.96). Ecological check (GBIF range): mazama_temama: very many records (1,000+) of wild sightings in North & Central America since 2015.",
+    "rationale_main": "Classified as **mazama_temama** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.983, known if at least 0.632). Runner-up was loxodonta_africana (0.00). The model focused on the lower-centre of the crop (20% of the area). 5 of its 5 most similar reference images are mazama_temama (mean similarity 0.98). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Cervidae (0.96), genus Mazama (0.96).",
+    "panel": "/kaggle/working/work/explain/006_8775bfc4-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/dasyprocta_punctata/964631a0-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "dasyprocta_punctata",
+    "pred": "dasyprocta_punctata",
+    "msp": 0.12025562673807144,
+    "is_known": false,
+    "final_label": "unknown",
+    "knn_sim": 0.23269478976726532,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "dasyprocta_punctata",
+        "prob": 0.12025562673807144
+      },
+      {
+        "label": "meleagris_ocellata",
+        "prob": 0.11808435618877411
+      },
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.11576198041439056
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.10733016580343246
+      },
+      {
+        "label": "leopardus_pardalis",
+        "prob": 0.08329665660858154
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "tayassu_pecari",
+        "sim": 0.2480541169643402,
+        "path": "/kaggle/working/work/crops/tayassu_pecari/938fdc68-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "sim": 0.23148511350154877,
+        "path": "/kaggle/working/work/crops/dasyprocta_punctata/972d1f48-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "sim": 0.23133350908756256,
+        "path": "/kaggle/working/work/crops/dasyprocta_punctata/8f6de67a-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "sim": 0.22864419221878052,
+        "path": "/kaggle/working/work/crops/dasyprocta_punctata/882d71dc-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.22395703196525574,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/8b4ff254-21bc-11ea-a13a-137349068a90_2.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (28% of the area)",
+    "cluster": 1,
+    "cluster_size": 599,
+    "cluster_nearest_known": "syncerus_caffer",
+    "taxonomy": {
+      "order": {
+        "taxon": "Rodentia",
+        "prob": 0.2759949527680874
+      },
+      "family": {
+        "taxon": "Dasyproctidae",
+        "prob": 0.12025562673807144
+      },
+      "genus": {
+        "taxon": "Dasyprocta",
+        "prob": 0.12025562673807144
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "not checked",
+      "checks": []
+    },
+    "category": "unknown_far",
+    "rationale": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.233, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been dasyprocta_punctata (0.12). The model focused on the middle-centre of the crop (28% of the area). 3 of its 5 most similar reference images are dasyprocta_punctata (mean similarity 0.23). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Rodentia (0.28), family Dasyproctidae (0.12), genus Dasyprocta (0.12); the genus is only the closest KNOWN relative, not a claim about this animal. Ecological check (GBIF range): not applicable: no species was named.",
+    "rationale_main": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.233, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been dasyprocta_punctata (0.12). The model focused on the middle-centre of the crop (28% of the area). 3 of its 5 most similar reference images are dasyprocta_punctata (mean similarity 0.23). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Rodentia (0.28), family Dasyproctidae (0.12), genus Dasyprocta (0.12); the genus is only the closest KNOWN relative, not a claim about this animal.",
+    "panel": "/kaggle/working/work/explain/007_964631a0-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/urocyon_cinereoargenteus/8e1d231c-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "urocyon_cinereoargenteus",
+    "pred": "urocyon_cinereoargenteus",
+    "msp": 0.7652440071105957,
+    "is_known": true,
+    "final_label": "urocyon_cinereoargenteus",
+    "knn_sim": 0.6334750056266785,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "urocyon_cinereoargenteus",
+        "prob": 0.7652440071105957
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.06257610023021698
+      },
+      {
+        "label": "leopardus_pardalis",
+        "prob": 0.02756510302424431
+      },
+      {
+        "label": "madoqua_guentheri",
+        "prob": 0.021016782149672508
+      },
+      {
+        "label": "meleagris_ocellata",
+        "prob": 0.020163454115390778
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "urocyon_cinereoargenteus",
+        "sim": 0.6585535407066345,
+        "path": "/kaggle/working/work/crops/urocyon_cinereoargenteus/956e92cc-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "urocyon_cinereoargenteus",
+        "sim": 0.6452035903930664,
+        "path": "/kaggle/working/work/crops/urocyon_cinereoargenteus/967a9a80-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "urocyon_cinereoargenteus",
+        "sim": 0.6448943614959717,
+        "path": "/kaggle/working/work/crops/urocyon_cinereoargenteus/8fd48a38-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "urocyon_cinereoargenteus",
+        "sim": 0.6098384857177734,
+        "path": "/kaggle/working/work/crops/urocyon_cinereoargenteus/94bdb592-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "urocyon_cinereoargenteus",
+        "sim": 0.6088851690292358,
+        "path": "/kaggle/working/work/crops/urocyon_cinereoargenteus/96474be4-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (30% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Carnivora",
+        "prob": 0.810991644859314
+      },
+      "family": {
+        "taxon": "Canidae",
+        "prob": 0.7652440071105957
+      },
+      "genus": {
+        "taxon": "Urocyon",
+        "prob": 0.7652440071105957
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "NORTH_AMERICA",
+          "gbif_records": 31518,
+          "band": "very many records (1,000+)",
+          "text": "urocyon_cinereoargenteus: very many records (1,000+) of wild sightings in North & Central America since 2015"
+        }
+      ]
+    },
+    "category": "borderline",
+    "rationale": "Classified as **urocyon_cinereoargenteus** with calibrated confidence 0.77. It closely resembles the training photos (similarity 0.633, known if at least 0.632). Runner-up was cricetomys_gambianus (0.06). The model focused on the middle-centre of the crop (30% of the area). 5 of its 5 most similar reference images are urocyon_cinereoargenteus (mean similarity 0.63). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Carnivora (0.81), family Canidae (0.77), genus Urocyon (0.77). Ecological check (GBIF range): urocyon_cinereoargenteus: very many records (1,000+) of wild sightings in North & Central America since 2015.",
+    "rationale_main": "Classified as **urocyon_cinereoargenteus** with calibrated confidence 0.77. It closely resembles the training photos (similarity 0.633, known if at least 0.632). Runner-up was cricetomys_gambianus (0.06). The model focused on the middle-centre of the crop (30% of the area). 5 of its 5 most similar reference images are urocyon_cinereoargenteus (mean similarity 0.63). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Carnivora (0.81), family Canidae (0.77), genus Urocyon (0.77).",
+    "panel": "/kaggle/working/work/explain/008_8e1d231c-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/bos_taurus/873b076c-21bc-11ea-a13a-137349068a90_7.jpg",
+    "label_gt": "bos_taurus",
+    "pred": "syncerus_caffer",
+    "msp": 0.7693257331848145,
+    "is_known": false,
+    "final_label": "unknown",
+    "knn_sim": 0.6320747137069702,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "syncerus_caffer",
+        "prob": 0.7693257331848145
+      },
+      {
+        "label": "equus_quagga",
+        "prob": 0.035690613090991974
+      },
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.023789867758750916
+      },
+      {
+        "label": "urocyon_cinereoargenteus",
+        "prob": 0.01990479789674282
+      },
+      {
+        "label": "agouti_paca",
+        "prob": 0.01874217949807644
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6404068470001221,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/92a13d9c-21bc-11ea-a13a-137349068a90_3.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.638978898525238,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/881d82fe-21bc-11ea-a13a-137349068a90_4.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6342106461524963,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/95b903ca-21bc-11ea-a13a-137349068a90_3.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6327754259109497,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/92a13d9c-21bc-11ea-a13a-137349068a90_2.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.6140017509460449,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/95983226-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "middle-left of the crop (7% of the area)",
+    "cluster": 1,
+    "cluster_size": 599,
+    "cluster_nearest_known": "syncerus_caffer",
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.8168501509353518
+      },
+      "family": {
+        "taxon": "Bovidae",
+        "prob": 0.803254147991538
+      },
+      "genus": {
+        "taxon": "Syncerus",
+        "prob": 0.7693257331848145
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "not checked",
+      "checks": []
+    },
+    "category": "unknown_near",
+    "rationale": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.632, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been syncerus_caffer (0.77). The model focused on the middle-left of the crop (7% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.63). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.82), family Bovidae (0.80), genus Syncerus (0.77); the genus is only the closest KNOWN relative, not a claim about this animal. Ecological check (GBIF range): not applicable: no species was named.",
+    "rationale_main": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.632, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been syncerus_caffer (0.77). The model focused on the middle-left of the crop (7% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.63). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.82), family Bovidae (0.80), genus Syncerus (0.77); the genus is only the closest KNOWN relative, not a claim about this animal.",
+    "panel": "/kaggle/working/work/explain/009_873b076c-21bc-11ea-a13a-137349068a90_7.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/syncerus_caffer/93bd6430-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "syncerus_caffer",
+    "pred": "syncerus_caffer",
+    "msp": 0.6614037752151489,
+    "is_known": false,
+    "final_label": "unknown",
+    "knn_sim": 0.5799248814582825,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "syncerus_caffer",
+        "prob": 0.6614037752151489
+      },
+      {
+        "label": "tapirus_bairdii",
+        "prob": 0.08869284391403198
+      },
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.04631669074296951
+      },
+      {
+        "label": "panthera_onca",
+        "prob": 0.023792171850800514
+      },
+      {
+        "label": "tayassu_pecari",
+        "prob": 0.022125957533717155
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.5894812345504761,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/9851d49a-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.5862308740615845,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/8f7ffe50-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.5821254253387451,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/9178a0ae-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.5725301504135132,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/90c6b0c4-21bc-11ea-a13a-137349068a90_3.jpg"
+      },
+      {
+        "label": "syncerus_caffer",
+        "sim": 0.5692564249038696,
+        "path": "/kaggle/working/work/crops/syncerus_caffer/927ad3fa-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (5% of the area)",
+    "cluster": 1,
+    "cluster_size": 599,
+    "cluster_nearest_known": "syncerus_caffer",
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.7172556249424815
+      },
+      "family": {
+        "taxon": "Bovidae",
+        "prob": 0.6826516380533576
+      },
+      "genus": {
+        "taxon": "Syncerus",
+        "prob": 0.6614037752151489
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "not checked",
+      "checks": []
+    },
+    "category": "cluster",
+    "rationale": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.580, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been syncerus_caffer (0.66). The model focused on the middle-centre of the crop (5% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.58). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.72), family Bovidae (0.68), genus Syncerus (0.66); the genus is only the closest KNOWN relative, not a claim about this animal. Ecological check (GBIF range): not applicable: no species was named.",
+    "rationale_main": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.580, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been syncerus_caffer (0.66). The model focused on the middle-centre of the crop (5% of the area). 5 of its 5 most similar reference images are syncerus_caffer (mean similarity 0.58). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.72), family Bovidae (0.68), genus Syncerus (0.66); the genus is only the closest KNOWN relative, not a claim about this animal.",
+    "panel": "/kaggle/working/work/explain/010_93bd6430-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/agouti_paca/98bc2af2-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "agouti_paca",
+    "pred": "cricetomys_gambianus",
+    "msp": 0.8647435307502747,
+    "is_known": true,
+    "final_label": "cricetomys_gambianus",
+    "knn_sim": 0.828652560710907,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.8647435307502747
+      },
+      {
+        "label": "agouti_paca",
+        "prob": 0.05788419395685196
+      },
+      {
+        "label": "urocyon_cinereoargenteus",
+        "prob": 0.007429133169353008
+      },
+      {
+        "label": "puma_concolor",
+        "prob": 0.006415683310478926
+      },
+      {
+        "label": "dasyprocta_punctata",
+        "prob": 0.005642259493470192
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "cricetomys_gambianus",
+        "sim": 0.8309470415115356,
+        "path": "/kaggle/working/work/crops/cricetomys_gambianus/8cfd36de-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "sim": 0.8308509588241577,
+        "path": "/kaggle/working/work/crops/cricetomys_gambianus/92e8efde-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "sim": 0.8279728889465332,
+        "path": "/kaggle/working/work/crops/cricetomys_gambianus/8cefcb5c-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "sim": 0.8273903131484985,
+        "path": "/kaggle/working/work/crops/cricetomys_gambianus/8c0c34d2-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "sim": 0.8261018991470337,
+        "path": "/kaggle/working/work/crops/cricetomys_gambianus/9341cf00-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (11% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Rodentia",
+        "prob": 0.9282699842005968
+      },
+      "family": {
+        "taxon": "Nesomyidae",
+        "prob": 0.8647435307502747
+      },
+      "genus": {
+        "taxon": "Cricetomys",
+        "prob": 0.8647435307502747
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "implausible",
+      "checks": [
+        {
+          "check": "range",
+          "status": "implausible",
+          "continent": "NORTH_AMERICA",
+          "gbif_records": 0,
+          "band": "no records",
+          "text": "cricetomys_gambianus: no wild records in North & Central America (checked back to 2000): outside its known range"
+        }
+      ]
+    },
+    "category": "eco_flag",
+    "rationale": "Classified as **cricetomys_gambianus** with calibrated confidence 0.86. It closely resembles the training photos (similarity 0.829, known if at least 0.632). Runner-up was agouti_paca (0.06). The model focused on the lower-centre of the crop (11% of the area). 5 of its 5 most similar reference images are cricetomys_gambianus (mean similarity 0.83). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Rodentia (0.93), family Nesomyidae (0.86), genus Cricetomys (0.86). Ecological check (GBIF range): cricetomys_gambianus: no wild records in North & Central America (checked back to 2000): outside its known range.",
+    "rationale_main": "Classified as **cricetomys_gambianus** with calibrated confidence 0.86. It closely resembles the training photos (similarity 0.829, known if at least 0.632). Runner-up was agouti_paca (0.06). The model focused on the lower-centre of the crop (11% of the area). 5 of its 5 most similar reference images are cricetomys_gambianus (mean similarity 0.83). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Rodentia (0.93), family Nesomyidae (0.86), genus Cricetomys (0.86).",
+    "panel": "/kaggle/working/work/explain/011_98bc2af2-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/loxodonta_africana/8d7efb1a-21bc-11ea-a13a-137349068a90_5.jpg",
+    "label_gt": "loxodonta_africana",
+    "pred": "loxodonta_africana",
+    "msp": 0.9553683400154114,
+    "is_known": true,
+    "final_label": "loxodonta_africana",
+    "knn_sim": 0.9740132093429565,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.9553683400154114
+      },
+      {
+        "label": "syncerus_caffer",
+        "prob": 0.004240605980157852
+      },
+      {
+        "label": "tapirus_bairdii",
+        "prob": 0.0041131689213216305
+      },
+      {
+        "label": "panthera_onca",
+        "prob": 0.003459197236225009
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.003100409870967269
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.9786556363105774,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/88282ef2-21bc-11ea-a13a-137349068a90_8.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.97784823179245,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/88282ef2-21bc-11ea-a13a-137349068a90_4.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.9720696210861206,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/88282ef2-21bc-11ea-a13a-137349068a90_5.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.9708336591720581,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/88282ef2-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.9706590175628662,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/8abc4ed2-21bc-11ea-a13a-137349068a90_4.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (5% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Proboscidea",
+        "prob": 0.9553683400154114
+      },
+      "family": {
+        "taxon": "Elephantidae",
+        "prob": 0.9553683400154114
+      },
+      "genus": {
+        "taxon": "Loxodonta",
+        "prob": 0.9553683400154114
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "AFRICA",
+          "gbif_records": 21625,
+          "band": "very many records (1,000+)",
+          "text": "loxodonta_africana: very many records (1,000+) of wild sightings in Africa since 2015"
+        }
+      ]
+    },
+    "category": "confident",
+    "rationale": "Classified as **loxodonta_africana** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.974, known if at least 0.632). Runner-up was syncerus_caffer (0.00). The model focused on the lower-centre of the crop (5% of the area). 5 of its 5 most similar reference images are loxodonta_africana (mean similarity 0.97). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Proboscidea (0.96), family Elephantidae (0.96), genus Loxodonta (0.96). Ecological check (GBIF range): loxodonta_africana: very many records (1,000+) of wild sightings in Africa since 2015.",
+    "rationale_main": "Classified as **loxodonta_africana** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.974, known if at least 0.632). Runner-up was syncerus_caffer (0.00). The model focused on the lower-centre of the crop (5% of the area). 5 of its 5 most similar reference images are loxodonta_africana (mean similarity 0.97). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Proboscidea (0.96), family Elephantidae (0.96), genus Loxodonta (0.96).",
+    "panel": "/kaggle/working/work/explain/012_8d7efb1a-21bc-11ea-a13a-137349068a90_5.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/cephalophus_nigrifrons/98c69348-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "cephalophus_nigrifrons",
+    "pred": "mazama_temama",
+    "msp": 0.5522968173027039,
+    "is_known": true,
+    "final_label": "mazama_temama",
+    "knn_sim": 0.6348549127578735,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "mazama_temama",
+        "prob": 0.5522968173027039
+      },
+      {
+        "label": "tapirus_bairdii",
+        "prob": 0.20711693167686462
+      },
+      {
+        "label": "madoqua_guentheri",
+        "prob": 0.08114521205425262
+      },
+      {
+        "label": "agouti_paca",
+        "prob": 0.01947225071489811
+      },
+      {
+        "label": "crax_rubra",
+        "prob": 0.016105197370052338
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "mazama_temama",
+        "sim": 0.657952606678009,
+        "path": "/kaggle/working/work/crops/mazama_temama/917927f4-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.6454972624778748,
+        "path": "/kaggle/working/work/crops/mazama_temama/86bad164-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.6323646903038025,
+        "path": "/kaggle/working/work/crops/mazama_temama/97b8997e-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.6310277581214905,
+        "path": "/kaggle/working/work/crops/mazama_temama/97d498b8-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "mazama_temama",
+        "sim": 0.6074320673942566,
+        "path": "/kaggle/working/work/crops/mazama_temama/98bb8b1a-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (9% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.6549512995406985
+      },
+      "family": {
+        "taxon": "Cervidae",
+        "prob": 0.5522968173027039
+      },
+      "genus": {
+        "taxon": "Mazama",
+        "prob": 0.5522968173027039
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "implausible",
+      "checks": [
+        {
+          "check": "range",
+          "status": "implausible",
+          "continent": "AFRICA",
+          "gbif_records": 0,
+          "band": "no records",
+          "text": "mazama_temama: no wild records in Africa (checked back to 2000): outside its known range"
+        }
+      ]
+    },
+    "category": "borderline",
+    "rationale": "Classified as **mazama_temama** with calibrated confidence 0.55. It closely resembles the training photos (similarity 0.635, known if at least 0.632). Runner-up was tapirus_bairdii (0.21). The model focused on the lower-centre of the crop (9% of the area). 5 of its 5 most similar reference images are mazama_temama (mean similarity 0.63). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.65), family Cervidae (0.55), genus Mazama (0.55). Ecological check (GBIF range): mazama_temama: no wild records in Africa (checked back to 2000): outside its known range.",
+    "rationale_main": "Classified as **mazama_temama** with calibrated confidence 0.55. It closely resembles the training photos (similarity 0.635, known if at least 0.632). Runner-up was tapirus_bairdii (0.21). The model focused on the lower-centre of the crop (9% of the area). 5 of its 5 most similar reference images are mazama_temama (mean similarity 0.63). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.65), family Cervidae (0.55), genus Mazama (0.55).",
+    "panel": "/kaggle/working/work/explain/013_98c69348-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/loxodonta_africana/879f58a2-21bc-11ea-a13a-137349068a90_4.jpg",
+    "label_gt": "loxodonta_africana",
+    "pred": "loxodonta_africana",
+    "msp": 0.678673505783081,
+    "is_known": false,
+    "final_label": "unknown",
+    "knn_sim": 0.5086158514022827,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.678673505783081
+      },
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.1942121982574463
+      },
+      {
+        "label": "syncerus_caffer",
+        "prob": 0.04454340785741806
+      },
+      {
+        "label": "equus_quagga",
+        "prob": 0.011726167984306812
+      },
+      {
+        "label": "panthera_onca",
+        "prob": 0.00884099118411541
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.5454805493354797,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/876dfe60-21bc-11ea-a13a-137349068a90_5.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.5086613893508911,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/8b1306b4-21bc-11ea-a13a-137349068a90_3.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.5017744898796082,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/92a3c7ba-21bc-11ea-a13a-137349068a90_3.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.49861907958984375,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/86ef4dcc-21bc-11ea-a13a-137349068a90_7.jpg"
+      },
+      {
+        "label": "loxodonta_africana",
+        "sim": 0.4885435700416565,
+        "path": "/kaggle/working/work/crops/loxodonta_africana/88fd48a8-21bc-11ea-a13a-137349068a90_5.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (24% of the area)",
+    "cluster": 2,
+    "cluster_size": 729,
+    "cluster_nearest_known": "syncerus_caffer",
+    "taxonomy": {
+      "order": {
+        "taxon": "Proboscidea",
+        "prob": 0.678673505783081
+      },
+      "family": {
+        "taxon": "Elephantidae",
+        "prob": 0.678673505783081
+      },
+      "genus": {
+        "taxon": "Loxodonta",
+        "prob": 0.678673505783081
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "not checked",
+      "checks": []
+    },
+    "category": "cluster",
+    "rationale": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.509, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been loxodonta_africana (0.68). The model focused on the middle-centre of the crop (24% of the area). 3 of its 5 most similar reference images are loxodonta_africana (mean similarity 0.51). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Proboscidea (0.68), family Elephantidae (0.68), genus Loxodonta (0.68); the genus is only the closest KNOWN relative, not a claim about this animal. Ecological check (GBIF range): not applicable: no species was named.",
+    "rationale_main": "Flagged **unknown**: it does not closely resemble any training photo (similarity 0.509, below the 0.632 needed for a known species), so the model refuses to name it. Its closest guess would have been loxodonta_africana (0.68). The model focused on the middle-centre of the crop (24% of the area). 3 of its 5 most similar reference images are loxodonta_africana (mean similarity 0.51). Where it probably sits in the tree of life (fine-tuned model, probabilities summed up the tree): order Proboscidea (0.68), family Elephantidae (0.68), genus Loxodonta (0.68); the genus is only the closest KNOWN relative, not a claim about this animal.",
+    "panel": "/kaggle/working/work/explain/014_879f58a2-21bc-11ea-a13a-137349068a90_4.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/tayassu_pecari/8ee7d648-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "tayassu_pecari",
+    "pred": "tayassu_pecari",
+    "msp": 0.9626440405845642,
+    "is_known": true,
+    "final_label": "tayassu_pecari",
+    "knn_sim": 0.97998046875,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "tayassu_pecari",
+        "prob": 0.9626440405845642
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.002946255262941122
+      },
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.0025730947963893414
+      },
+      {
+        "label": "crax_rubra",
+        "prob": 0.0025494927540421486
+      },
+      {
+        "label": "leopardus_pardalis",
+        "prob": 0.0023952710907906294
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "tayassu_pecari",
+        "sim": 0.988472580909729,
+        "path": "/kaggle/working/work/crops/tayassu_pecari/8ec823c0-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "tayassu_pecari",
+        "sim": 0.9846185445785522,
+        "path": "/kaggle/working/work/crops/tayassu_pecari/941e905c-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "tayassu_pecari",
+        "sim": 0.9800137877464294,
+        "path": "/kaggle/working/work/crops/tayassu_pecari/9392f902-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "tayassu_pecari",
+        "sim": 0.9767687320709229,
+        "path": "/kaggle/working/work/crops/tayassu_pecari/8ec823c0-21bc-11ea-a13a-137349068a90_3.jpg"
+      },
+      {
+        "label": "tayassu_pecari",
+        "sim": 0.9700288772583008,
+        "path": "/kaggle/working/work/crops/tayassu_pecari/941e905c-21bc-11ea-a13a-137349068a90_1.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (12% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.9715664472896606
+      },
+      "family": {
+        "taxon": "Tayassuidae",
+        "prob": 0.9626440405845642
+      },
+      "genus": {
+        "taxon": "Tayassu",
+        "prob": 0.9626440405845642
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "NORTH_AMERICA",
+          "gbif_records": 1798,
+          "band": "very many records (1,000+)",
+          "text": "tayassu_pecari: very many records (1,000+) of wild sightings in North & Central America since 2015"
+        }
+      ]
+    },
+    "category": "confident",
+    "rationale": "Classified as **tayassu_pecari** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.980, known if at least 0.632). Runner-up was cricetomys_gambianus (0.00). The model focused on the middle-centre of the crop (12% of the area). 5 of its 5 most similar reference images are tayassu_pecari (mean similarity 0.98). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Tayassuidae (0.96), genus Tayassu (0.96). Ecological check (GBIF range): tayassu_pecari: very many records (1,000+) of wild sightings in North & Central America since 2015.",
+    "rationale_main": "Classified as **tayassu_pecari** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.980, known if at least 0.632). Runner-up was cricetomys_gambianus (0.00). The model focused on the middle-centre of the crop (12% of the area). 5 of its 5 most similar reference images are tayassu_pecari (mean similarity 0.98). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.97), family Tayassuidae (0.96), genus Tayassu (0.96).",
+    "panel": "/kaggle/working/work/explain/015_8ee7d648-21bc-11ea-a13a-137349068a90_0.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/aepyceros_melampus/8f361ede-21bc-11ea-a13a-137349068a90_1.jpg",
+    "label_gt": "aepyceros_melampus",
+    "pred": "aepyceros_melampus",
+    "msp": 0.9400668740272522,
+    "is_known": true,
+    "final_label": "aepyceros_melampus",
+    "knn_sim": 0.9102388620376587,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "aepyceros_melampus",
+        "prob": 0.9400668740272522
+      },
+      {
+        "label": "crax_rubra",
+        "prob": 0.0049042305909097195
+      },
+      {
+        "label": "panthera_onca",
+        "prob": 0.004878067411482334
+      },
+      {
+        "label": "cricetomys_gambianus",
+        "prob": 0.004593275021761656
+      },
+      {
+        "label": "tapirus_bairdii",
+        "prob": 0.004404494073241949
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.925274133682251,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/8fdd7a1c-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.9098072052001953,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/9253a6fe-21bc-11ea-a13a-137349068a90_4.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.9085718393325806,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/944d81e6-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.9047303199768066,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/8b4ff254-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "aepyceros_melampus",
+        "sim": 0.90281081199646,
+        "path": "/kaggle/working/work/crops/aepyceros_melampus/95c49514-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "lower-centre of the crop (11% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Artiodactyla",
+        "prob": 0.9529697387479246
+      },
+      "family": {
+        "taxon": "Bovidae",
+        "prob": 0.9453522751573473
+      },
+      "genus": {
+        "taxon": "Aepyceros",
+        "prob": 0.9400668740272522
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "AFRICA",
+          "gbif_records": 20224,
+          "band": "very many records (1,000+)",
+          "text": "aepyceros_melampus: very many records (1,000+) of wild sightings in Africa since 2015"
+        }
+      ]
+    },
+    "category": "confident",
+    "rationale": "Classified as **aepyceros_melampus** with calibrated confidence 0.94. It closely resembles the training photos (similarity 0.910, known if at least 0.632). Runner-up was crax_rubra (0.00). The model focused on the lower-centre of the crop (11% of the area). 5 of its 5 most similar reference images are aepyceros_melampus (mean similarity 0.91). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.95), family Bovidae (0.95), genus Aepyceros (0.94). Ecological check (GBIF range): aepyceros_melampus: very many records (1,000+) of wild sightings in Africa since 2015.",
+    "rationale_main": "Classified as **aepyceros_melampus** with calibrated confidence 0.94. It closely resembles the training photos (similarity 0.910, known if at least 0.632). Runner-up was crax_rubra (0.00). The model focused on the lower-centre of the crop (11% of the area). 5 of its 5 most similar reference images are aepyceros_melampus (mean similarity 0.91). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Artiodactyla (0.95), family Bovidae (0.95), genus Aepyceros (0.94).",
+    "panel": "/kaggle/working/work/explain/016_8f361ede-21bc-11ea-a13a-137349068a90_1.jpg"
+  },
+  {
+    "path": "/kaggle/working/work/crops/equus_quagga/985cdf20-21bc-11ea-a13a-137349068a90_0.jpg",
+    "label_gt": "equus_quagga",
+    "pred": "equus_quagga",
+    "msp": 0.9632095098495483,
+    "is_known": true,
+    "final_label": "equus_quagga",
+    "knn_sim": 0.9934471249580383,
+    "gate": "knn",
+    "top5": [
+      {
+        "label": "equus_quagga",
+        "prob": 0.9632095098495483
+      },
+      {
+        "label": "loxodonta_africana",
+        "prob": 0.0039361766539514065
+      },
+      {
+        "label": "tayassu_pecari",
+        "prob": 0.002437493996694684
+      },
+      {
+        "label": "mazama_temama",
+        "prob": 0.0024309358559548855
+      },
+      {
+        "label": "crax_rubra",
+        "prob": 0.0024050606880337
+      }
+    ],
+    "neighbours": [
+      {
+        "label": "equus_quagga",
+        "sim": 0.9946739077568054,
+        "path": "/kaggle/working/work/crops/equus_quagga/95888182-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "equus_quagga",
+        "sim": 0.9944889545440674,
+        "path": "/kaggle/working/work/crops/equus_quagga/90213590-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "equus_quagga",
+        "sim": 0.9941302537918091,
+        "path": "/kaggle/working/work/crops/equus_quagga/8c21e84a-21bc-11ea-a13a-137349068a90_0.jpg"
+      },
+      {
+        "label": "equus_quagga",
+        "sim": 0.9920170903205872,
+        "path": "/kaggle/working/work/crops/equus_quagga/8c21e84a-21bc-11ea-a13a-137349068a90_1.jpg"
+      },
+      {
+        "label": "equus_quagga",
+        "sim": 0.9919255375862122,
+        "path": "/kaggle/working/work/crops/equus_quagga/98fd7570-21bc-11ea-a13a-137349068a90_0.jpg"
+      }
+    ],
+    "attention": "middle-centre of the crop (1% of the area)",
+    "cluster": -2,
+    "taxonomy": {
+      "order": {
+        "taxon": "Perissodactyla",
+        "prob": 0.9654869434889406
+      },
+      "family": {
+        "taxon": "Equidae",
+        "prob": 0.9632095098495483
+      },
+      "genus": {
+        "taxon": "Equus",
+        "prob": 0.9632095098495483
+      }
+    },
+    "taxonomy_source": "fine-tuned model, probabilities summed up the tree",
+    "plausibility": {
+      "status": "ok",
+      "checks": [
+        {
+          "check": "range",
+          "status": "ok",
+          "continent": "AFRICA",
+          "gbif_records": 19567,
+          "band": "very many records (1,000+)",
+          "text": "equus_quagga: very many records (1,000+) of wild sightings in Africa since 2015"
+        }
+      ]
+    },
+    "category": "confident",
+    "rationale": "Classified as **equus_quagga** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.993, known if at least 0.632). Runner-up was loxodonta_africana (0.00). The model focused on the middle-centre of the crop (1% of the area). 5 of its 5 most similar reference images are equus_quagga (mean similarity 0.99). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Perissodactyla (0.97), family Equidae (0.96), genus Equus (0.96). Ecological check (GBIF range): equus_quagga: very many records (1,000+) of wild sightings in Africa since 2015.",
+    "rationale_main": "Classified as **equus_quagga** with calibrated confidence 0.96. It closely resembles the training photos (similarity 0.993, known if at least 0.632). Runner-up was loxodonta_africana (0.00). The model focused on the middle-centre of the crop (1% of the area). 5 of its 5 most similar reference images are equus_quagga (mean similarity 0.99). Taxonomic placement (fine-tuned model, probabilities summed up the tree): order Perissodactyla (0.97), family Equidae (0.96), genus Equus (0.96).",
+    "panel": "/kaggle/working/work/explain/017_985cdf20-21bc-11ea-a13a-137349068a90_0.jpg"
+  }
+]

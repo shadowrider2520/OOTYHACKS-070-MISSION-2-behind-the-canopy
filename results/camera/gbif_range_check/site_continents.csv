@@ -1,0 +1,150 @@
+site,photos,continent,share,species
+1,15,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, syncerus_caffer"
+2,83,NORTH_AMERICA,0.717,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tayassu_pecari, urocyon_cinereoargenteus"
+3,15,NORTH_AMERICA,0.667,"agouti_paca, crax_rubra, leopardus_pardalis, panthera_onca, urocyon_cinereoargenteus"
+5,44,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana"
+6,31,,0.597,"crax_rubra, dasyprocta_punctata, leopardus_pardalis, panthera_onca, puma_concolor, tapirus_bairdii"
+10,4,,1.0,"madoqua_guentheri, syncerus_caffer"
+12,2,,1.0,"madoqua_guentheri, syncerus_caffer"
+13,4,,1.0,cricetomys_gambianus
+14,9,AFRICA,1.0,"loxodonta_africana, madoqua_guentheri"
+21,2,,0.5,tayassu_pecari
+23,34,AFRICA,1.0,"aepyceros_melampus, loxodonta_africana, madoqua_guentheri"
+24,6,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana"
+26,111,NORTH_AMERICA,0.752,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+27,45,NORTH_AMERICA,0.667,"agouti_paca, crax_rubra, dasyprocta_punctata, meleagris_ocellata, panthera_onca, tapirus_bairdii, urocyon_cinereoargenteus"
+29,4,,0.5,"leopardus_pardalis, panthera_onca, puma_concolor"
+30,7,AFRICA,1.0,"madoqua_guentheri, syncerus_caffer"
+35,5,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri"
+41,4,,1.0,"equus_quagga, madoqua_guentheri"
+47,20,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri"
+48,11,NORTH_AMERICA,0.818,"agouti_paca, crax_rubra, dasyprocta_punctata, urocyon_cinereoargenteus"
+50,2,,1.0,"aepyceros_melampus, madoqua_guentheri"
+52,21,AFRICA,1.0,"equus_quagga, madoqua_guentheri"
+54,120,NORTH_AMERICA,0.667,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+56,13,AFRICA,1.0,"aepyceros_melampus, loxodonta_africana, syncerus_caffer"
+57,26,NORTH_AMERICA,0.75,"agouti_paca, crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii"
+58,12,AFRICA,1.0,cricetomys_gambianus
+61,5,AFRICA,1.0,"aepyceros_melampus, madoqua_guentheri"
+63,51,,0.598,"crax_rubra, leopardus_pardalis, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, tayassu_pecari, urocyon_cinereoargenteus"
+64,2,,0.5,panthera_onca
+66,6,AFRICA,1.0,cricetomys_gambianus
+67,1,,1.0,loxodonta_africana
+70,10,AFRICA,1.0,"aepyceros_melampus, madoqua_guentheri"
+72,9,AFRICA,1.0,equus_quagga
+73,28,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri, syncerus_caffer"
+74,1,,1.0,loxodonta_africana
+76,1,,1.0,equus_quagga
+77,1,,1.0,equus_quagga
+78,9,AFRICA,1.0,"aepyceros_melampus, madoqua_guentheri"
+81,1,,1.0,cricetomys_gambianus
+84,18,NORTH_AMERICA,0.694,"crax_rubra, meleagris_ocellata, panthera_onca, puma_concolor, tayassu_pecari"
+85,3,,1.0,"equus_quagga, madoqua_guentheri"
+86,5,AFRICA,1.0,"loxodonta_africana, madoqua_guentheri"
+90,7,AFRICA,1.0,"equus_quagga, loxodonta_africana, madoqua_guentheri"
+91,8,AFRICA,1.0,"aepyceros_melampus, equus_quagga, syncerus_caffer"
+96,9,AFRICA,1.0,"equus_quagga, madoqua_guentheri"
+97,40,AFRICA,1.0,"equus_quagga, loxodonta_africana"
+101,60,NORTH_AMERICA,0.85,"agouti_paca, crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, tapirus_bairdii, urocyon_cinereoargenteus"
+102,36,NORTH_AMERICA,0.792,"crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, tayassu_pecari, urocyon_cinereoargenteus"
+104,7,AFRICA,1.0,"loxodonta_africana, madoqua_guentheri"
+110,2,,1.0,"equus_quagga, syncerus_caffer"
+115,4,,1.0,"aepyceros_melampus, madoqua_guentheri, syncerus_caffer"
+117,62,NORTH_AMERICA,0.742,"crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, urocyon_cinereoargenteus"
+118,91,NORTH_AMERICA,0.648,"crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, tapirus_bairdii, tayassu_pecari"
+120,78,NORTH_AMERICA,0.744,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+121,10,AFRICA,1.0,"aepyceros_melampus, equus_quagga"
+122,3,,1.0,cricetomys_gambianus
+123,22,AFRICA,1.0,cricetomys_gambianus
+124,5,AFRICA,1.0,"equus_quagga, syncerus_caffer"
+125,13,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri"
+127,3,,1.0,cricetomys_gambianus
+131,11,AFRICA,1.0,"equus_quagga, syncerus_caffer"
+133,20,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri"
+134,3,,1.0,"meleagris_ocellata, tapirus_bairdii"
+135,28,AFRICA,1.0,"aepyceros_melampus, loxodonta_africana, madoqua_guentheri"
+136,1,,1.0,loxodonta_africana
+137,23,AFRICA,1.0,"madoqua_guentheri, syncerus_caffer"
+138,11,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, madoqua_guentheri, syncerus_caffer"
+140,5,AFRICA,1.0,"aepyceros_melampus, loxodonta_africana, madoqua_guentheri"
+141,23,AFRICA,1.0,"aepyceros_melampus, equus_quagga"
+142,10,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, syncerus_caffer"
+152,1,,1.0,syncerus_caffer
+154,3,,1.0,"aepyceros_melampus, loxodonta_africana"
+160,39,NORTH_AMERICA,0.756,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, tapirus_bairdii, tayassu_pecari, urocyon_cinereoargenteus"
+161,1,,1.0,loxodonta_africana
+162,19,NORTH_AMERICA,0.737,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, meleagris_ocellata, panthera_onca, puma_concolor, urocyon_cinereoargenteus"
+163,12,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri, syncerus_caffer"
+164,1,,1.0,cricetomys_gambianus
+166,5,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana"
+168,49,NORTH_AMERICA,0.939,"agouti_paca, crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+169,8,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri, syncerus_caffer"
+171,36,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, madoqua_guentheri"
+178,4,,1.0,"aepyceros_melampus, equus_quagga"
+179,18,,0.528,"leopardus_pardalis, puma_concolor, tayassu_pecari, urocyon_cinereoargenteus"
+180,4,,1.0,"equus_quagga, loxodonta_africana"
+183,7,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri"
+184,7,AFRICA,1.0,"madoqua_guentheri, syncerus_caffer"
+186,55,AFRICA,1.0,cricetomys_gambianus
+189,14,NORTH_AMERICA,0.821,"crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, puma_concolor, tapirus_bairdii"
+198,1,,1.0,loxodonta_africana
+200,10,AFRICA,1.0,cricetomys_gambianus
+201,16,AFRICA,1.0,"equus_quagga, loxodonta_africana, madoqua_guentheri"
+205,114,AFRICA,1.0,"aepyceros_melampus, loxodonta_africana, madoqua_guentheri, syncerus_caffer"
+206,10,AFRICA,1.0,"equus_quagga, madoqua_guentheri, syncerus_caffer"
+208,4,,1.0,"aepyceros_melampus, madoqua_guentheri"
+209,9,AFRICA,1.0,equus_quagga
+211,8,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, madoqua_guentheri"
+213,26,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri, syncerus_caffer"
+215,13,AFRICA,1.0,"equus_quagga, madoqua_guentheri"
+217,4,,1.0,cricetomys_gambianus
+219,8,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana"
+220,2,,1.0,cricetomys_gambianus
+221,87,NORTH_AMERICA,0.609,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, meleagris_ocellata, panthera_onca, puma_concolor, urocyon_cinereoargenteus"
+223,30,NORTH_AMERICA,0.983,"crax_rubra, dasyprocta_punctata, mazama_temama, tapirus_bairdii"
+227,1,,0.5,leopardus_pardalis
+230,108,NORTH_AMERICA,0.926,"crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii"
+232,8,AFRICA,1.0,"aepyceros_melampus, madoqua_guentheri"
+233,13,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, madoqua_guentheri"
+234,4,,1.0,equus_quagga
+235,22,AFRICA,1.0,syncerus_caffer
+236,53,AFRICA,1.0,cricetomys_gambianus
+240,6,,0.5,panthera_onca
+243,29,NORTH_AMERICA,0.845,"agouti_paca, crax_rubra, leopardus_pardalis, mazama_temama, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+247,10,AFRICA,1.0,loxodonta_africana
+249,20,NORTH_AMERICA,0.8,"agouti_paca, crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, tapirus_bairdii, urocyon_cinereoargenteus"
+250,1,,0.5,leopardus_pardalis
+252,15,AFRICA,1.0,"loxodonta_africana, madoqua_guentheri, syncerus_caffer"
+253,34,NORTH_AMERICA,0.794,"crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, tayassu_pecari, urocyon_cinereoargenteus"
+255,77,NORTH_AMERICA,0.89,"crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+256,19,AFRICA,1.0,"aepyceros_melampus, loxodonta_africana, syncerus_caffer"
+259,48,NORTH_AMERICA,0.823,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+260,56,,0.527,"dasyprocta_punctata, leopardus_pardalis, meleagris_ocellata, panthera_onca, puma_concolor, tayassu_pecari, urocyon_cinereoargenteus"
+261,1,,0.5,puma_concolor
+262,50,,0.56,"agouti_paca, dasyprocta_punctata, leopardus_pardalis, mazama_temama, tayassu_pecari"
+270,57,NORTH_AMERICA,0.772,"crax_rubra, leopardus_pardalis, meleagris_ocellata, panthera_onca, puma_concolor, urocyon_cinereoargenteus"
+271,11,AFRICA,1.0,"loxodonta_africana, madoqua_guentheri"
+275,10,AFRICA,1.0,"aepyceros_melampus, equus_quagga, madoqua_guentheri"
+278,2,,0.5,"leopardus_pardalis, puma_concolor"
+286,83,NORTH_AMERICA,0.639,"agouti_paca, crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, tapirus_bairdii, tayassu_pecari"
+287,35,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, madoqua_guentheri, syncerus_caffer"
+288,294,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, madoqua_guentheri, syncerus_caffer"
+289,25,NORTH_AMERICA,0.82,"leopardus_pardalis, puma_concolor, urocyon_cinereoargenteus"
+290,8,AFRICA,1.0,"loxodonta_africana, madoqua_guentheri"
+293,16,AFRICA,1.0,"aepyceros_melampus, madoqua_guentheri"
+294,73,NORTH_AMERICA,1.0,"crax_rubra, mazama_temama, tapirus_bairdii, urocyon_cinereoargenteus"
+295,47,NORTH_AMERICA,0.66,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor"
+296,62,NORTH_AMERICA,0.806,"crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+298,1,,1.0,cricetomys_gambianus
+300,27,AFRICA,1.0,"loxodonta_africana, syncerus_caffer"
+301,60,NORTH_AMERICA,0.717,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+304,25,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana, madoqua_guentheri, syncerus_caffer"
+307,67,NORTH_AMERICA,0.888,"crax_rubra, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+309,54,NORTH_AMERICA,0.833,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, mazama_temama, meleagris_ocellata, panthera_onca, puma_concolor, tapirus_bairdii, urocyon_cinereoargenteus"
+310,1,,1.0,cricetomys_gambianus
+311,67,NORTH_AMERICA,0.604,"agouti_paca, crax_rubra, dasyprocta_punctata, leopardus_pardalis, meleagris_ocellata, panthera_onca"
+312,14,AFRICA,1.0,"equus_quagga, madoqua_guentheri"
+315,1,,1.0,loxodonta_africana
+316,48,AFRICA,1.0,cricetomys_gambianus
+320,29,,0.586,"agouti_paca, crax_rubra, leopardus_pardalis, panthera_onca, urocyon_cinereoargenteus"
+322,5,AFRICA,1.0,"aepyceros_melampus, equus_quagga, loxodonta_africana"

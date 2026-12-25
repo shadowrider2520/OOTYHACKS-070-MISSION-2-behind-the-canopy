@@ -1,0 +1,121 @@
+{
+  "test_acc": 0.9458646616541353,
+  "test_macro_f1": 0.950987504706778,
+  "per_class": {
+    "aepyceros_melampus": {
+      "precision": 0.8908045977011494,
+      "recall": 0.8707865168539326,
+      "f1-score": 0.8806818181818182,
+      "support": 178.0
+    },
+    "agouti_paca": {
+      "precision": 0.975609756097561,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9302325581395349,
+      "support": 45.0
+    },
+    "crax_rubra": {
+      "precision": 0.9552238805970149,
+      "recall": 0.9696969696969697,
+      "f1-score": 0.9624060150375939,
+      "support": 66.0
+    },
+    "cricetomys_gambianus": {
+      "precision": 0.9285714285714286,
+      "recall": 1.0,
+      "f1-score": 0.9629629629629629,
+      "support": 52.0
+    },
+    "dasyprocta_punctata": {
+      "precision": 0.9473684210526315,
+      "recall": 0.972972972972973,
+      "f1-score": 0.96,
+      "support": 37.0
+    },
+    "equus_quagga": {
+      "precision": 0.983739837398374,
+      "recall": 0.952755905511811,
+      "f1-score": 0.968,
+      "support": 127.0
+    },
+    "leopardus_pardalis": {
+      "precision": 0.9722222222222222,
+      "recall": 0.8974358974358975,
+      "f1-score": 0.9333333333333333,
+      "support": 39.0
+    },
+    "loxodonta_africana": {
+      "precision": 0.9139784946236559,
+      "recall": 0.9042553191489362,
+      "f1-score": 0.9090909090909091,
+      "support": 188.0
+    },
+    "madoqua_guentheri": {
+      "precision": 0.8533333333333334,
+      "recall": 0.9696969696969697,
+      "f1-score": 0.9078014184397163,
+      "support": 66.0
+    },
+    "mazama_temama": {
+      "precision": 1.0,
+      "recall": 0.9791666666666666,
+      "f1-score": 0.9894736842105263,
+      "support": 48.0
+    },
+    "meleagris_ocellata": {
+      "precision": 0.9846153846153847,
+      "recall": 0.9696969696969697,
+      "f1-score": 0.9770992366412213,
+      "support": 66.0
+    },
+    "panthera_onca": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 33.0
+    },
+    "puma_concolor": {
+      "precision": 0.9714285714285714,
+      "recall": 0.8717948717948718,
+      "f1-score": 0.918918918918919,
+      "support": 39.0
+    },
+    "syncerus_caffer": {
+      "precision": 0.9651162790697675,
+      "recall": 1.0,
+      "f1-score": 0.9822485207100592,
+      "support": 83.0
+    },
+    "tapirus_bairdii": {
+      "precision": 0.94,
+      "recall": 1.0,
+      "f1-score": 0.9690721649484536,
+      "support": 47.0
+    },
+    "tayassu_pecari": {
+      "precision": 0.994413407821229,
+      "recall": 0.994413407821229,
+      "f1-score": 0.994413407821229,
+      "support": 179.0
+    },
+    "urocyon_cinereoargenteus": {
+      "precision": 0.8974358974358975,
+      "recall": 0.9459459459459459,
+      "f1-score": 0.9210526315789473,
+      "support": 37.0
+    },
+    "accuracy": 0.9458646616541353,
+    "macro avg": {
+      "precision": 0.9514036183510719,
+      "recall": 0.9522063118901213,
+      "f1-score": 0.950987504706778,
+      "support": 1330.0
+    },
+    "weighted avg": {
+      "precision": 0.9467732867992598,
+      "recall": 0.9458646616541353,
+      "f1-score": 0.9457652443485016,
+      "support": 1330.0
+    }
+  }
+}
