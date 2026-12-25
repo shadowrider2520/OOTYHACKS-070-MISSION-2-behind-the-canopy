@@ -1,0 +1,29 @@
+label,common_name,kingdom,phylum,class,order,family,genus,species,description
+tiger,Bengal tiger,Animalia,Chordata,Mammalia,Carnivora,Felidae,Panthera,tigris,large orange cat with black vertical stripes
+leopard,Indian leopard,Animalia,Chordata,Mammalia,Carnivora,Felidae,Panthera,pardus,golden cat covered in black rosettes
+jungle_cat,jungle cat,Animalia,Chordata,Mammalia,Carnivora,Felidae,Felis,chaus,plain sandy-grey slender cat with long legs and short tail
+leopard_cat,leopard cat,Animalia,Chordata,Mammalia,Carnivora,Felidae,Prionailurus,bengalensis,small domestic-cat-sized cat with black spots
+dhole,dhole,Animalia,Chordata,Mammalia,Carnivora,Canidae,Cuon,alpinus,rusty red wild dog with a bushy black-tipped tail
+golden_jackal,golden jackal,Animalia,Chordata,Mammalia,Carnivora,Canidae,Canis,aureus,slim golden-grey dog with pointed ears
+sloth_bear,sloth bear,Animalia,Chordata,Mammalia,Carnivora,Ursidae,Melursus,ursinus,shaggy black bear with a pale snout and white chest V
+small_indian_civet,small Indian civet,Animalia,Chordata,Mammalia,Carnivora,Viverridae,Viverricula,indica,small grey civet with dark stripes and a ringed tail
+asian_palm_civet,Asian palm civet,Animalia,Chordata,Mammalia,Carnivora,Viverridae,Paradoxurus,hermaphroditus,dark grizzled civet with a facial mask and long tail
+brown_palm_civet,brown palm civet,Animalia,Chordata,Mammalia,Carnivora,Viverridae,Paradoxurus,jerdoni,uniform brown civet with long tail
+nilgiri_marten,Nilgiri marten,Animalia,Chordata,Mammalia,Carnivora,Mustelidae,Martes,gwatkinsii,dark brown marten with a bright yellow-orange throat
+ruddy_mongoose,ruddy mongoose,Animalia,Chordata,Mammalia,Carnivora,Herpestidae,Urva,smithii,grizzled reddish mongoose with a black-tipped tail
+asian_elephant,Asian elephant,Animalia,Chordata,Mammalia,Proboscidea,Elephantidae,Elephas,maximus,huge grey animal with trunk and small ears
+gaur,gaur,Animalia,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,gaurus,massive dark bovine with white stockings and a shoulder hump
+sambar,sambar,Animalia,Chordata,Mammalia,Artiodactyla,Cervidae,Rusa,unicolor,large dark brown deer with shaggy neck and three-tined antlers
+chital,chital,Animalia,Chordata,Mammalia,Artiodactyla,Cervidae,Axis,axis,reddish-brown deer with white spots
+barking_deer,Indian muntjac,Animalia,Chordata,Mammalia,Artiodactyla,Cervidae,Muntiacus,muntjak,small reddish deer with short antlers on long pedicels
+mouse_deer,Indian spotted chevrotain,Animalia,Chordata,Mammalia,Artiodactyla,Tragulidae,Moschiola,indica,tiny hare-sized deer-like animal with pale stripes and spots
+wild_boar,wild boar,Animalia,Chordata,Mammalia,Artiodactyla,Suidae,Sus,scrofa,dark bristly pig with a long snout
+nilgiri_tahr,Nilgiri tahr,Animalia,Chordata,Mammalia,Artiodactyla,Bovidae,Nilgiritragus,hylocrius,stocky goat-like animal with curved horns on grassy cliffs
+nilgiri_langur,Nilgiri langur,Animalia,Chordata,Mammalia,Primates,Cercopithecidae,Semnopithecus,johnii,glossy black monkey with a golden-brown head ruff
+bonnet_macaque,bonnet macaque,Animalia,Chordata,Mammalia,Primates,Cercopithecidae,Macaca,radiata,brown monkey with a cap of hair parted in the middle
+malabar_giant_squirrel,Malabar giant squirrel,Animalia,Chordata,Mammalia,Rodentia,Sciuridae,Ratufa,indica,large maroon and cream squirrel with a long bushy tail
+indian_porcupine,Indian crested porcupine,Animalia,Chordata,Mammalia,Rodentia,Hystricidae,Hystrix,indica,rodent covered in long black and white quills
+black_naped_hare,black-naped hare,Animalia,Chordata,Mammalia,Lagomorpha,Leporidae,Lepus,nigricollis,brown hare with a dark patch on the nape
+indian_pangolin,Indian pangolin,Animalia,Chordata,Mammalia,Pholidota,Manidae,Manis,crassicaudata,armoured mammal covered in overlapping scales
+indian_peafowl,Indian peafowl,Animalia,Chordata,Aves,Galliformes,Phasianidae,Pavo,cristatus,blue bird with a fan crest and long green train
+grey_junglefowl,grey junglefowl,Animalia,Chordata,Aves,Galliformes,Phasianidae,Gallus,sonneratii,chicken-like bird with grey speckled hackles

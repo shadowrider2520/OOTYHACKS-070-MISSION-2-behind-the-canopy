@@ -1,0 +1,21 @@
+# Core
+torch>=2.2
+torchvision>=0.17
+numpy
+pandas
+pillow
+scikit-learn>=1.3     # sklearn.cluster.HDBSCAN lives here (>=1.3)
+matplotlib
+tqdm
+
+# Layer 1: MegaDetector v6 checkpoints run with ultralytics (default backend)
+ultralytics
+# PytorchWildlife      # optional alternative backend (heavy: gradio, lightning, yolov5)
+
+# Layer 2: BioCLIP via open_clip (weights from Hugging Face hub)
+open_clip_torch>=2.24
+huggingface_hub
+
+# Optional
+umap-learn            # nicer 2-D maps / pre-clustering reduction (falls back to PCA/t-SNE)
+
